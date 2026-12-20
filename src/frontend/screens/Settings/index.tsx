@@ -197,7 +197,7 @@ function Settings() {
 
   const helpContent = t(
     'help.content.settingsDefault',
-    'Shows all settings of Heroic and defaults for games.'
+    'Shows all settings of MurgaGamesLauncher and defaults for games.'
   )
 
   hasHelp(
@@ -334,12 +334,15 @@ function Settings() {
     ),
     systeminfo: t(
       'settings.pageSubtitle.systeminfo',
-      'Your hardware and the versions Heroic runs'
+      'Your hardware and the versions MurgaGamesLauncher runs'
     ),
-    log: t('settings.pageSubtitle.log', 'Read and share Heroic logs'),
+    log: t(
+      'settings.pageSubtitle.log',
+      'Read and share MurgaGamesLauncher logs'
+    ),
     importexport: t(
       'settings.pageSubtitle.importExport',
-      'Back up or restore your Heroic setup'
+      'Back up or restore your MurgaGamesLauncher setup'
     )
   }
   const pageDescription = pageDescriptions[type]

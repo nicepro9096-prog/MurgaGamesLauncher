@@ -13,7 +13,7 @@ import {
   writeFileSync
 } from 'graceful-fs'
 import { readFileSync } from 'fs-extra'
-import { dirname, join } from 'path'
+import { basename, dirname, join } from 'path'
 import { ShortcutsResult } from '../types'
 import { getIcon } from '../utils'
 import {
@@ -316,20 +316,28 @@ async function buildShortcutEntryConfig(gameInfo: GameInfo): Promise<{
   const ourExePath = app.getPath('exe')
   let exe = `"${ourExePath}"`
   let startDir = `"${dirname(ourExePath)}"`
-  if (isLinux && !ourExePath.toLowerCase().endsWith('heroic')) {
-    // If we are on Linux and our executable path does not end with "heroic",
-    // we are running on a distribution packaging Electron and Heroic
-    // separately (e.g. Arch Linux). Launching our executable alone will only
-    // launch Electron, it will not know what to do (running Heroic).
+  // Both the current and the historical executable names are accepted here so
+  // shortcuts keep working for installs that still use the old Heroic binary.
+  const ourExecutableName = basename(ourExePath).toLowerCase()
+  if (
+    isLinux &&
+    !['heroic', 'murgagameslauncher'].includes(ourExecutableName)
+  ) {
+    // If we are on Linux and our executable path is not one of the launcher
+    // names above, we are running on a distribution packaging Electron and the
+    // launcher separately (e.g. Arch Linux). Launching our executable alone
+    // will only launch Electron, it will not know what to do (running the
+    // launcher).
     // A proper workaround for this is not easy (we would have to pull out
     // launch-relevant parameters from our argv while also leaving temporary
-    // parameters out). The best we can do here is search for an
-    // `heroic` wrapper executable (which these types of packages make
-    // available) and launch it
-    const heroicWrapper = await searchForExecutableOnPath('heroic')
-    if (heroicWrapper) {
-      exe = `"${heroicWrapper}"`
-      startDir = `"${dirname(heroicWrapper)}"`
+    // parameters out). The best we can do here is search for a launcher wrapper
+    // executable (which these types of packages make available) and launch it
+    const ourWrapper =
+      (await searchForExecutableOnPath('murgagameslauncher')) ??
+      (await searchForExecutableOnPath('heroic'))
+    if (ourWrapper) {
+      exe = `"${ourWrapper}"`
+      startDir = `"${dirname(ourWrapper)}"`
     }
   }
 

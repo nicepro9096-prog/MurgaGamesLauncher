@@ -34,8 +34,8 @@ jobs:
         with:
           name: unsigned-binaries
           path: |
-            dist/win-unpacked/Heroic.exe
-            dist/win-arm64-unpacked/Heroic.exe
+            dist/win-unpacked/MurgaGamesLauncher.exe
+            dist/win-arm64-unpacked/MurgaGamesLauncher.exe
           retention-days: 1
       - name: Sign binaries
         uses: signpath/github-action-submit-signing-request@v3
@@ -89,7 +89,7 @@ jobs:
       - name: Upload release files
         uses: actions/upload-artifact@v4
         with:
-          name: Heroic-Windows
+          name: MurgaGamesLauncher-Windows
           path: |
             dist/*.exe
             dist/*.blockmap

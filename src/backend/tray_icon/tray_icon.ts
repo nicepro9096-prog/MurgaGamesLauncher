@@ -2,6 +2,7 @@ import { app, BrowserWindow, Menu, nativeImage, Tray } from 'electron'
 import i18next from 'i18next'
 import { addListener } from 'backend/ipc'
 import { RecentGame } from 'common/types'
+import { APP_DISPLAY_NAME } from 'common/branding'
 import { logInfo, LogPrefix } from 'backend/logger'
 import { handleProtocol } from '../protocol'
 import {
@@ -39,7 +40,7 @@ export const initTrayIcon = async (mainWindow: BrowserWindow) => {
   }
   await loadContextMenu()
 
-  appIcon.setToolTip('Heroic')
+  appIcon.setToolTip(APP_DISPLAY_NAME)
 
   // event listeners
   appIcon.on('click', () => {

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic 缓存已清理。",
+            "message": "MurgaGamesLauncher 缓存已清理。",
             "title": "缓存已清理"
         },
         "choose": "选择",
@@ -143,8 +143,8 @@
                 "changelog": "打开更新日志",
                 "detail": "是否选择后台下载更新？",
                 "message": "有新版本可用！",
-                "message-finished": "是否立即重启 Heroic？",
-                "title": "Heroic 游戏启动器",
+                "message-finished": "是否立即重启 MurgaGamesLauncher？",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "更新已完成",
                 "detailNoAutoupdate": "您的打包格式不支持自动更新。请使用您的包管理器进行更新。"
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "确认要重置 Heroic 吗？这会删除所有设置和缓存，但不会影响已安装的游戏或你的 Epic 登录凭据。便携版 Heroic (AppImage，WinPortable 等) 需要稍后手动重启。",
-                "title": "重置 Heroic"
+                "message": "确认要重置 MurgaGamesLauncher 吗？这会删除所有设置和缓存，但不会影响已安装的游戏或你的 Epic 登录凭据。便携版 MurgaGamesLauncher (AppImage，WinPortable 等) 需要稍后手动重启。",
+                "title": "重置 MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -355,8 +355,8 @@
     },
     "Epic Games": "Epic 游戏",
     "error": {
-        "recovery": "刷新游戏库通常能解决问题。若问题依旧存在，请尝试清理缓存或重置 Heroic。",
-        "version-caption": "Heroic {{version}}",
+        "recovery": "刷新游戏库通常能解决问题。若问题依旧存在，请尝试清理缓存或重置 MurgaGamesLauncher。",
+        "version-caption": "MurgaGamesLauncher {{version}}",
         "context": {
             "error": "错误",
             "game": "游戏",
@@ -372,7 +372,7 @@
             "title": "安装信息不可用",
             "try-again": "重试"
         },
-        "reload": "重新加载 Heroic",
+        "reload": "重新加载 MurgaGamesLauncher",
         "more-actions": "更多",
         "unknown-runner": "未知 runner",
         "report-downloaded": "错误报告已下载。请将其附加到您在 GitHub 上反馈的问题中。",
@@ -380,21 +380,21 @@
         "report-copied": "错误报告已复制。请将其粘贴到您在 GitHub 上反馈的问题中。",
         "copy-failed": "",
         "reset-heroic": {
-            "message": "“重置 Heroic” 会移除 Heroic 的所有设置和游戏配置，然后重启应用。不过已安装的游戏、游戏前缀、下载的文件和商店登录信息都将被保留。"
+            "message": "“重置 MurgaGamesLauncher” 会移除 MurgaGamesLauncher 的所有设置和游戏配置，然后重启应用。不过已安装的游戏、游戏前缀、下载的文件和商店登录信息都将被保留。"
         },
         "copy-report": "",
         "unknown-game": "未知游戏",
         "boundary": {
-            "subtitle": "Heroic 无法加载当前页面。刷新页面通常可以解决问题。",
+            "subtitle": "MurgaGamesLauncher 无法加载当前页面。刷新页面通常可以解决问题。",
             "title": "遇到了某些问题"
         },
         "page": {
-            "subtitle": "Heroic 的其余部分仍在正常运行。请返回您的游戏库，或稍后重试此页面。",
+            "subtitle": "MurgaGamesLauncher 的其余部分仍在正常运行。请返回您的游戏库，或稍后重试此页面。",
             "title": "页面无法加载"
         },
         "report-download-failed": "错误报告下载失败，请重试。",
         "open-log-folder": "打开日志文件夹",
-        "report-copied-no-log": "错误报告已复制，但未包含 Heroic 日志（未发现日志）。",
+        "report-copied-no-log": "错误报告已复制，但未包含 MurgaGamesLauncher 日志（未发现日志）。",
         "technical-details": "技术细节",
         "unknown-store": "未知游戏商店",
         "show-full-message": "显示完整消息",
@@ -529,7 +529,7 @@
         },
         "content": {
             "defaultInstallPath": "这是安装游戏时预先选择的默认路径。",
-            "settingsDefault": "显示 Heroic 的所有设置及游戏的默认值。",
+            "settingsDefault": "显示 MurgaGamesLauncher 的所有设置及游戏的默认值。",
             "settingsGame": "显示游戏的全部设置。",
             "downloadManager": "显示正在下载/已完成的任务。",
             "wineManager": "安装不同版本的 Wine、Proton、Crossover 等。",
@@ -580,7 +580,7 @@
             "click-to-see-changelog": "单击查看变更日志",
             "newReleases": "有更新可用！",
             "stable": "稳定版",
-            "version": "Heroic 版本"
+            "version": "MurgaGamesLauncher 版本"
         },
         "save-sync": {
             "searching": "正在尝试检测正确的存档路径（单击取消）"
@@ -724,7 +724,7 @@
         },
         "moved": "迁移成功",
         "moving": "正在迁移游戏",
-        "new-heroic-version": "新的 Heroic 版本已发布！",
+        "new-heroic-version": "新的 MurgaGamesLauncher 版本已发布！",
         "refresh": {
             "error": "无法从上游获取发布信息，可能是由于 Github API 的限制！请稍后再试。"
         },
@@ -951,7 +951,7 @@
             "descriptiveNames": {
                 "game-log": "{{gameTitle}} 的游戏日志",
                 "gog": "GOG 日志",
-                "heroic": "常规 Heroic 日志",
+                "heroic": "常规 MurgaGamesLauncher 日志",
                 "legendary": "Epic Games / Legendary 日志",
                 "nile": "Amazon / Nile 日志",
                 "zoom": "Zoom 日志",
@@ -1174,7 +1174,7 @@
         },
         "enableFSRHack-description": "适用于 DirectX 游戏（仅支持 X11）的传统全屏超分功能",
         "offlinemode-description": "无需连接商店即可启动此游戏",
-        "checkForUpdatesOnStartup-description": "每次打开应用时，检查 Heroic 版本更新",
+        "checkForUpdatesOnStartup-description": "每次打开应用时，检查 MurgaGamesLauncher 版本更新",
         "disableUMU-description": "不再通过 UMU Launcher 启动，而是直接启动 Proton",
         "gamemode-description": "要求系统提高游戏运行优先级",
         "alt-aurelia-bin": "选择备选 Aurelia 二进制文件",
@@ -1323,7 +1323,7 @@
             "name": "BattlEye 反作弊运行时库（legacy）",
             "hint": ""
         },
-        "clear-cache": "清理 Heroic 缓存",
+        "clear-cache": "清理 MurgaGamesLauncher 缓存",
         "copiedToClipboard": "已复制到剪贴板！",
         "copyToClipboard": "复制所有设置到剪贴板",
         "default_hint": "本小节仅用于更改游戏安装时的默认设置。若您想更改已安装游戏的设置，请前往游戏页面进行设置。",
@@ -1363,7 +1363,7 @@
             "importExport": "导入 / 导出"
         },
         "open-config-file": "打开配置文件",
-        "reset-heroic": "重置 Heroic",
+        "reset-heroic": "重置 MurgaGamesLauncher",
         "saves": {
             "label": "存档位置：",
             "warning": "云存档功能处于测试期，请在同步前备份你的存档（以防出现问题）",
@@ -1425,7 +1425,7 @@
             },
             "title": {
                 "clearCache": "清理缓存",
-                "resetHeroic": "重置 Heroic",
+                "resetHeroic": "重置 MurgaGamesLauncher",
                 "clearImagesCache": "清理图片缓存"
             },
             "details": "详情",
@@ -1750,14 +1750,14 @@
             "stores": "浏览并购买 Epic、GOG 和 Amazon 等不同商店中的游戏。",
             "version": "点击版本号查看更新日志；点击旁边的问号按钮可以重新访问此入门指南。",
             "welcome": {
-                "intro": "欢迎来到 Heroic！这是您用来在不同界面之间切换的导航栏。",
+                "intro": "欢迎来到 MurgaGamesLauncher！这是您用来在不同界面之间切换的导航栏。",
                 "title": "侧边栏导航"
             },
             "accessibility": "访问无障碍功能定制体验。",
             "accounts": "管理已连接的商店账号（Epic、GOG、Amazon），退出登录或登录账号。",
             "wine": "管理或下载新版 Wine/Proton/GPTK 来在 Linux 或 macOS 上运行 Windows 游戏。",
             "generalTitle": "常规",
-            "welcomeTitle": "欢迎来到 Heroic",
+            "welcomeTitle": "欢迎来到 MurgaGamesLauncher",
             "communityIntro": "在“社区”分组可以查看 Heroic 使用文档、Discord 服务器和“支持我们”页面。",
             "general": "在“常规”分组可以查看游戏库、游戏商店、优惠信息、下载界面、辅助功能以及 Heroic 设置，底部有“退出”按钮。",
             "versionTitle": "版本更新与帮助",
@@ -2214,7 +2214,7 @@
             "pick-file": "选择备份文件"
         },
         "summaryValue": "值",
-        "version": "Heroic 版本",
+        "version": "MurgaGamesLauncher 版本",
         "wine-versions": "Wine 版本",
         "step7": {
             "applying": "正在恢复备份数据……",

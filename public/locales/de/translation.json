@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic-Cache wurde geleert.",
+            "message": "MurgaGamesLauncher-Cache wurde geleert.",
             "title": "Cache geleert"
         },
         "choose": "Auswählen",
@@ -143,8 +143,8 @@
                 "changelog": "Änderungsprotokoll öffnen",
                 "detail": "Möchtest du die Aktualisierung im Hintergrund herunterladen?",
                 "message": "Eine neue Version ist verfügbar!",
-                "message-finished": "Möchtest du Heroic jetzt neu starten?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Möchtest du MurgaGamesLauncher jetzt neu starten?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Aktualisierung abgeschlossen",
                 "detailNoAutoupdate": "Automatische Updates werden für das von dir gewählte Installationsverfahren nicht unterstützt. Bitte nutze deinen Paketmanager für Updates."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Möchtest du Heroic wirklich zurücksetzen? Dadurch werden alle Einstellungen und der Cache gelöscht, deine installierten Spiele und Epic-Anmeldedaten bleiben jedoch erhalten. Portable Versionen (AppImage, WinPortable, …) von Heroic müssen anschließend manuell neu gestartet werden.",
-                "title": "Heroic zurücksetzen"
+                "message": "Möchtest du MurgaGamesLauncher wirklich zurücksetzen? Dadurch werden alle Einstellungen und der Cache gelöscht, deine installierten Spiele und Epic-Anmeldedaten bleiben jedoch erhalten. Portable Versionen (AppImage, WinPortable, …) von MurgaGamesLauncher müssen anschließend manuell neu gestartet werden.",
+                "title": "MurgaGamesLauncher zurücksetzen"
             }
         },
         "runexe": {
@@ -354,9 +354,9 @@
     },
     "Epic Games": "Epic Games",
     "error": {
-        "recovery": "Aktualisieren der Bibliothek behebt gewöhnlich den Fehler. Wenn nicht, sind das Löschen des Caches oder das Zurücksetzen von Heroic die nächsten Schritte.",
+        "recovery": "Aktualisieren der Bibliothek behebt gewöhnlich den Fehler. Wenn nicht, sind das Löschen des Caches oder das Zurücksetzen von MurgaGamesLauncher die nächsten Schritte.",
         "back-to-library": "Zurück zur Bibliothek",
-        "version-caption": "Heroic-Version",
+        "version-caption": "MurgaGamesLauncher-Version",
         "context": {
             "error": "Fehler",
             "game": "Spiele",
@@ -540,7 +540,7 @@
             "downloadManager": "Zeigt aktuelle und vergangene Downloads.",
             "library": "Zeigt alle Spiele im Besitz.",
             "login": "An verschiedenen Plattformen anmelden.",
-            "settingsDefault": "Zeigt alle Einstellungen des Heroic Launchers und Standardwerte für Spiele.",
+            "settingsDefault": "Zeigt alle Einstellungen des MurgaGamesLauncher Launchers und Standardwerte für Spiele.",
             "settingsGame": "Zeigt alle Einstellungen für ein Spiel.",
             "wineManager": "Verschiedene Versionen für Wine, Proton, Crossover, usw. installieren.",
             "accessibility": "Zeigt Einstellungen zur Barrierefreiheit."
@@ -579,7 +579,7 @@
             "click-to-see-changelog": "Klicken, um das Änderungsprotokoll anzusehen",
             "newReleases": "Aktualisierung verfügbar!",
             "stable": "Stabil",
-            "version": "Heroic-Version"
+            "version": "MurgaGamesLauncher-Version"
         },
         "save-sync": {
             "searching": "Ordner für Spielstände wird ermittelt … (zum Abbrechen klicken)"
@@ -723,7 +723,7 @@
         },
         "moved": "Verschieben abgeschlossen",
         "moving": "Spiel wird verschoben",
-        "new-heroic-version": "Eine neue Heroic-Version wurde veröffentlicht!",
+        "new-heroic-version": "Eine neue MurgaGamesLauncher-Version wurde veröffentlicht!",
         "refresh": {
             "error": "Es konnten keine Veröffentlichungen von der Quelle abgerufen werden – möglicherweise aufgrund von Github-API-Einschränkungen! Versuche es später noch einmal."
         },
@@ -948,7 +948,7 @@
                 }
             },
             "descriptiveNames": {
-                "heroic": "Allgemeine Heroic-Logdatei",
+                "heroic": "Allgemeine MurgaGamesLauncher-Logdatei",
                 "game-log": "Logdatei von {{gameTitle}}",
                 "gog": "GOG-Log",
                 "legendary": "Epic Games / Legendary Log",
@@ -1315,7 +1315,7 @@
             "name": "BattlEye-AntiCheat-Runtime",
             "hint": ""
         },
-        "clear-cache": "Heroic-Cache leeren",
+        "clear-cache": "MurgaGamesLauncher-Cache leeren",
         "copiedToClipboard": "In die Zwischenablage kopiert!",
         "copyToClipboard": "Alle Einstellungen in die Zwischenablage kopieren",
         "default_hint": "Änderungen in diesem Bereich gelten nur für neu installierte Spiele. Die Einstellungen eines bereits installierten Spiels können über die „Einstellungen“-Schaltfläche der Spielseite angepasst werden.",
@@ -1355,7 +1355,7 @@
             "importExport": ""
         },
         "open-config-file": "Konfigurationsdatei öffnen",
-        "reset-heroic": "Heroic zurücksetzen",
+        "reset-heroic": "MurgaGamesLauncher zurücksetzen",
         "saves": {
             "label": "Speicherstand-Pfad:",
             "warning": "Die Cloudspeicher-Funktion befindet sich in der Beta-Phase. Bitte sichere deine Spielstände vor der Synchronisation (falls etwas schiefgeht)",
@@ -1413,7 +1413,7 @@
             },
             "details": "Details",
             "title": {
-                "resetHeroic": "Heroic zurücksetzen",
+                "resetHeroic": "MurgaGamesLauncher zurücksetzen",
                 "clearCache": "Cache löschen",
                 "clearImagesCache": ""
             },
@@ -1740,7 +1740,7 @@
             "version": "Überprüfe deine aktuelle Heroic-Version, um die neuesten Änderungen einzusehen und starte diese Tour über das Hilfesymbol.",
             "welcome": {
                 "title": "Seitenleiste",
-                "intro": "Willkommen in Heroic! Diese Seitenleiste beinhaltet alle wichtigen Navigationspunkte, um die App zu erkunden."
+                "intro": "Willkommen in MurgaGamesLauncher! Diese Seitenleiste beinhaltet alle wichtigen Navigationspunkte, um die App zu erkunden."
             },
             "docs": "Lese die Dokumentation für Hilfe, bei der Verwendung von Heroic.",
             "quit": "Verlasse die Applikation sicher.",
@@ -1752,7 +1752,7 @@
             "communityIntro": "",
             "general": "",
             "versionTitle": "",
-            "welcomeTitle": "Willkommen bei Heroic!",
+            "welcomeTitle": "Willkommen bei MurgaGamesLauncher!",
             "communitySectionTitle": "Community",
             "generalTitle": "Allgemein"
         },
@@ -2216,7 +2216,7 @@
             "pick-file": ""
         },
         "summaryValue": "Wert",
-        "version": "Heroic-Version",
+        "version": "MurgaGamesLauncher-Version",
         "wine-versions": "Wine-Version",
         "apply": "Sicherung anwenden",
         "applying": "Anwenden...",

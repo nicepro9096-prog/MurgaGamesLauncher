@@ -631,10 +631,10 @@ class GlobalState extends PureComponent<Props> {
 
   showResetDialog = (() => {
     this.handleShowDialogModal({
-      title: t('box.reset-heroic.question.title', 'Reset Heroic'),
+      title: t('box.reset-heroic.question.title', 'Reset MurgaGamesLauncher'),
       message: t(
         'box.reset-heroic.question.message',
-        "Are you sure you want to reset Heroic? This will remove all settings and caching but won't remove your installed games or your Epic credentials. Portable versions (AppImage, WinPortable, ...) of Heroic needs to be restarted manually afterwards."
+        "Are you sure you want to reset MurgaGamesLauncher? This will remove all settings and caching but won't remove your installed games or your Epic credentials. Portable versions (AppImage, WinPortable, ...) of MurgaGamesLauncher needs to be restarted manually afterwards."
       ),
       buttons: [
         {

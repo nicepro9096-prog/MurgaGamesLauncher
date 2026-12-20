@@ -6,6 +6,7 @@ import { showDialogBoxModalAuto } from './dialog/dialog'
 import { logError, LogPrefix } from './logger'
 import { windowIcon } from './constants/paths'
 import { autoUpdateSupported } from './constants/environment'
+import { APP_DISPLAY_NAME, APP_RELEASES_URL } from 'common/branding'
 
 autoUpdater.autoDownload = false
 autoUpdater.autoInstallOnAppQuit = false
@@ -33,7 +34,7 @@ async function showAutoupdateDialog() {
   }
 
   let { response } = await dialog.showMessageBox({
-    title: t('box.info.update.title', 'Heroic Games Launcher'),
+    title: t('box.info.update.title', APP_DISPLAY_NAME),
     message: t('box.info.update.message', 'There is a new version available!'),
     detail: messageDetail,
 
@@ -49,9 +50,7 @@ async function showAutoupdateDialog() {
     autoUpdater.downloadUpdate()
   }
   if (response === 2) {
-    shell.openExternal(
-      'https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases'
-    )
+    shell.openExternal(APP_RELEASES_URL)
     showAutoupdateDialog()
   }
 }

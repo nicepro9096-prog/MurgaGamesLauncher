@@ -1,0 +1,78 @@
+name: Build Windows
+
+# Builds the MurgaGamesLauncher Windows installer (NSIS) and portable
+# executable, then uploads both as a single downloadable artifact.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-windows-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: '22'
+  # Keep in sync with `packageManager` in package.json.
+  PNPM_VERSION: '12.5.1'
+
+jobs:
+  build-windows:
+    name: Windows installer & portable
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: ${{ env.PNPM_VERSION }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+
+      - name: Install Electron
+        run: pnpm exec install-electron
+
+      # Downloads legendary/gogdl/nile and the other helper binaries used by the
+      # Epic, GOG and Amazon integrations. They are gitignored, so the build
+      # needs them fetched before packaging.
+      - name: Download helper binaries
+        run: pnpm download-helper-binaries
+
+      - name: Type check
+        run: pnpm codecheck
+
+      - name: Build app (main, preload, renderer)
+        run: pnpm build
+
+      - name: Build Windows installer and portable executable
+        run: pnpm exec electron-builder --win nsis portable --x64 --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@v6
+        with:
+          name: MurgaGamesLauncher-Windows
+          path: |
+            dist/*-Setup-*.exe
+            dist/*-Portable-*.exe
+            dist/*.exe.blockmap
+            dist/latest.yml
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0

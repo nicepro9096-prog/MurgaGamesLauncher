@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "A cache do Heroic foi limpa.",
+            "message": "A cache do MurgaGamesLauncher foi limpa.",
             "title": "A cache foi limpa"
         },
         "choose": "Escolha",
@@ -143,8 +143,8 @@
                 "changelog": "Abrir registo de alterações",
                 "detail": "Pretende transferir a atualização em segundo plano?",
                 "message": "Há uma versão nova disponível!",
-                "message-finished": "Pretende reiniciar o Heroic agora?",
-                "title": "Lançador de Jogos Heroic",
+                "message-finished": "Pretende reiniciar o MurgaGamesLauncher agora?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Atualização Terminada",
                 "detailNoAutoupdate": "As atualizações automáticas não são suportadas pelo seu formato de pacote. Utilize, por favor, o seu gestor de pacotes para atualizar."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Tem a certeza de que pretende restaurar o Heroic? Isto irá remover todas as definições e o cache, mas não irá remover os jogos instalados nem as suas credenciais da Epic. As versões portáteis do Heroic (AppImage, WinPortable, ...) terão que ser reiniciadas posteriormente de forma manual.",
-                "title": "Restaurar Heroic"
+                "message": "Tem a certeza de que pretende restaurar o MurgaGamesLauncher? Isto irá remover todas as definições e o cache, mas não irá remover os jogos instalados nem as suas credenciais da Epic. As versões portáteis do MurgaGamesLauncher (AppImage, WinPortable, ...) terão que ser reiniciadas posteriormente de forma manual.",
+                "title": "Restaurar MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -357,7 +357,7 @@
     "error": {
         "recovery": "",
         "back-to-library": "Voltar à Biblioteca",
-        "version-caption": "Heroic Version",
+        "version-caption": "MurgaGamesLauncher Version",
         "context": {
             "error": "Erro",
             "game": "Games",
@@ -535,7 +535,7 @@
             "library": "Biblioteca"
         },
         "content": {
-            "settingsDefault": "Mostra todas as definições do Heroic e as suas predefinições para os jogos.",
+            "settingsDefault": "Mostra todas as definições do MurgaGamesLauncher e as suas predefinições para os jogos.",
             "customThemesPath": "Consulte a nossa wiki.",
             "defaultInstallPath": "Este é o caminho padrão pré-selecionado ao instalar jogos.",
             "library": "Mostra todos os jogos que tem.",
@@ -579,7 +579,7 @@
             "click-to-see-changelog": "Clique para ver o registo de alterações",
             "newReleases": "Atualizações Disponíveis!",
             "stable": "Estável",
-            "version": "Versão do Heroic"
+            "version": "Versão do MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "A tentar detetar a pasta de jogos guardados (saves) correta (clique para cancelar)"
@@ -723,7 +723,7 @@
         },
         "moved": "Movido com sucesso",
         "moving": "A Mover o Jogo",
-        "new-heroic-version": "Foi lançada uma nova versão do Heroic!",
+        "new-heroic-version": "Foi lançada uma nova versão do MurgaGamesLauncher!",
         "refresh": {
             "error": "Não foi possível procurar novas versões, talvez por restrições da API do Github! Tente novamente mais tarde."
         },
@@ -950,7 +950,7 @@
             "descriptiveNames": {
                 "nile": "Registo de eventos da Amazon / Nile",
                 "gog": "Registo de eventos da GOG",
-                "heroic": "Registo de eventos gerais do Heroic",
+                "heroic": "Registo de eventos gerais do MurgaGamesLauncher",
                 "game-log": "Registo de eventos do jogo {{gameTitle}}",
                 "legendary": "Registo de eventos da Epic Games / Legendary",
                 "zoom": "Registos do Zoom",
@@ -1317,7 +1317,7 @@
             "name": "Tempo de Execução do sistema Anti-Batota BattlEye",
             "hint": ""
         },
-        "clear-cache": "Limpar o Cache do Heroic",
+        "clear-cache": "Limpar o Cache do MurgaGamesLauncher",
         "copiedToClipboard": "Copiado para a Área de Transferência!",
         "copyToClipboard": "Copiar Todas as Definições para a Área de Transferência",
         "default_hint": "As alterações nesta secção só vão ser aplicadas como valores padrão quando fizer um nova instalação de um jogo. Se pretende fazer alterações ás definições de um jogo já instalado, use o botão 'Definições' na página do mesmo.",
@@ -1357,7 +1357,7 @@
             "importExport": ""
         },
         "open-config-file": "Abrir Ficheiro de Configuração",
-        "reset-heroic": "Restaurar o Heroic",
+        "reset-heroic": "Restaurar o MurgaGamesLauncher",
         "saves": {
             "label": "Save Location:",
             "warning": "A funcionalidade de enviar Jogos Gravados (Saves) para a Nuvem está em Beta. Crie, por favor, uma cópia de segurança dos seus jogos guardados antes de sincronizar (no caso de algo correr mal)",
@@ -1412,7 +1412,7 @@
             },
             "details": "Detalhes",
             "title": {
-                "resetHeroic": "Restaurar o Heroic",
+                "resetHeroic": "Restaurar o MurgaGamesLauncher",
                 "clearCache": "Limpar Cache",
                 "clearImagesCache": ""
             },
@@ -1747,14 +1747,14 @@
             "settings": "Configure as definições do Heroic, predefinições de jogos, consulte os registos de eventos e muito mais.",
             "stores": "Pesquise e compre jogos em lojas diferentes, incluindo Epic, GOG e Amazon.",
             "welcome": {
-                "intro": "Bem-vindo ao Heroic! Esta barra lateral contém todas as opções de navegação para explorar a aplicação.",
+                "intro": "Bem-vindo ao MurgaGamesLauncher! Esta barra lateral contém todas as opções de navegação para explorar a aplicação.",
                 "title": "Navegação pela Barra Lateral"
             },
             "communityIntro": "",
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Boas vindas ao Heroic!",
+            "welcomeTitle": "Boas vindas ao MurgaGamesLauncher!",
             "generalTitle": "Geral"
         },
         "done": "Concluído",
@@ -2208,7 +2208,7 @@
             "pick-file": ""
         },
         "summaryValue": "Value",
-        "version": "Heroic Version",
+        "version": "MurgaGamesLauncher Version",
         "wine-versions": "Versão do  Wine",
         "step7": {
             "applying": "",

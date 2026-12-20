@@ -1,9 +1,27 @@
-# Heroic Games Launcher
+# MurgaGamesLauncher
 
-[![GitHub release](https://img.shields.io/github/v/release/Heroic-Games-Launcher/HeroicGamesLauncher?style=for-the-badge)](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest)
-[![GitHub all releases](https://img.shields.io/github/downloads/Heroic-Games-Launcher/HeroicGamesLauncher/total?style=for-the-badge&color=00B000)](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/)
-[![Flathub](https://img.shields.io/flathub/downloads/com.heroicgameslauncher.hgl?label=flathub&logo=flathub&logoColor=white&style=for-the-badge&color=00B000)](https://flathub.org/apps/details/com.heroicgameslauncher.hgl)
-[![GPLv3 license](https://img.shields.io/github/license/Heroic-Games-Launcher/HeroicGamesLauncher?style=for-the-badge&color=blue)](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/blob/main/COPYING)  
+MurgaGamesLauncher is a rebranded fork of
+[Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher), an Open
+Source game launcher for Linux, Windows and macOS. Like the upstream project it is licensed under
+the GPL-3.0.
+
+[![GitHub release](https://img.shields.io/github/v/release/nicepro9096-prog/MurgaGamesLauncher?style=for-the-badge)](https://github.com/nicepro9096-prog/MurgaGamesLauncher/releases/latest)
+[![GPLv3 license](https://img.shields.io/github/license/nicepro9096-prog/MurgaGamesLauncher?style=for-the-badge&color=blue)](https://github.com/nicepro9096-prog/MurgaGamesLauncher/blob/main/COPYING)
+
+## Windows builds
+
+Windows installers and portable executables are built by GitHub Actions in
+[`.github/workflows/build-windows.yml`](.github/workflows/build-windows.yml). The workflow runs on
+every push to `main` and can be started manually (`workflow_dispatch`). Each run uploads a single
+downloadable artifact named **MurgaGamesLauncher-Windows** containing:
+
+- `MurgaGamesLauncher-<version>-Setup-x64.exe` — the NSIS installer
+- `MurgaGamesLauncher-<version>-Portable-x64.exe` — the portable build
+
+> The rest of this document is inherited from upstream Heroic and also applies to this fork,
+> including the support channels, donation links and translation projects of the Heroic project.
+
+Upstream links: [![Flathub](https://img.shields.io/flathub/downloads/com.heroicgameslauncher.hgl?label=flathub&logo=flathub&logoColor=white&style=for-the-badge&color=00B000)](https://flathub.org/apps/details/com.heroicgameslauncher.hgl)
 [![Discord](https://img.shields.io/discord/812703221789097985?label=Discord%20Server&logo=discord&color=5865F2&style=for-the-badge)](https://discord.gg/rHJ2uqdquK)
 [![Patreon](https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Dheroicgameslauncher%26type%3Dpatrons&style=for-the-badge)](https://patreon.com/heroicgameslauncher)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-blue?style=for-the-badge&logo=paypal)](https://www.paypal.me/heroiclauncher)
@@ -28,7 +46,7 @@ Heroic is built with Web Technologies:
 
 ## Index
 
-- [Heroic Games Launcher](#heroic-games-launcher)
+- [MurgaGamesLauncher](#murgagameslauncher)
   - [Index](#index)
   - [Features available right now](#features-available-right-now)
   - [Planned features](#planned-features)

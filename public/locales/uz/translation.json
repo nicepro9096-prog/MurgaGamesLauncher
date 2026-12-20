@@ -127,8 +127,8 @@
                 "changelog": "O'zgarishlar jurnalini oching",
                 "detail": "Yangilanishni fonda yuklab olishni xohlaysizmi?",
                 "message": "Yangi versiya mavjud!",
-                "message-finished": "Endi Heroic-ni qayta ishga tushirmoqchimisiz?",
-                "title": "Qahramonlik o'yinlari ishga tushirgich",
+                "message-finished": "Endi MurgaGamesLauncher-ni qayta ishga tushirmoqchimisiz?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Yangilash tugallandi",
                 "detailNoAutoupdate": ""
             }
@@ -146,7 +146,7 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Haqiqatan ham Heroic sozlamalarini asliga qaytarmoqchimisiz? Bu barcha Sozlamalar va keshlashni olib tashlaydi, lekin oʻrnatilgan oʻyinlaringizni yoki Epic hisob maʼlumotlarini olib tashlamaydi. Heroic-ning portativ versiyalari (AppImage, WinPortable, ...) keyin qo'lda qayta ishga tushirilishi kerak.",
+                "message": "Haqiqatan ham MurgaGamesLauncher sozlamalarini asliga qaytarmoqchimisiz? Bu barcha Sozlamalar va keshlashni olib tashlaydi, lekin oʻrnatilgan oʻyinlaringizni yoki Epic hisob maʼlumotlarini olib tashlamaydi. MurgaGamesLauncher-ning portativ versiyalari (AppImage, WinPortable, ...) keyin qo'lda qayta ishga tushirilishi kerak.",
                 "title": "Qahramonlikni tiklash"
             }
         },
@@ -778,7 +778,7 @@
         },
         "moved": "Ko‘chirish tugallandi",
         "moving": "Harakatlanuvchi o'yin",
-        "new-heroic-version": "Yangi Heroic versiyasi chiqdi!",
+        "new-heroic-version": "Yangi MurgaGamesLauncher versiyasi chiqdi!",
         "refresh": {
             "error": "Relizlarni yuqori oqimdan olib bo'lmadi, ehtimol Github API cheklovlari tufayli! Keyinroq qayta urinib ko‘ring."
         },

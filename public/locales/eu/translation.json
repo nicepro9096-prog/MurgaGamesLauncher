@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic-en catxea garbitu da.",
+            "message": "MurgaGamesLauncher-en catxea garbitu da.",
             "title": "Cachea ezabatuta"
         },
         "choose": "Aukeratu",
@@ -140,8 +140,8 @@
                 "changelog": "Ireki aldaketa erregistroa",
                 "detail": "Eguneraketa atzeko planoan deskargatu nahi duzu?",
                 "message": "Bertsio berri bat eskuragarri dago!",
-                "message-finished": "Heroic berrabiarazi nahi duzu?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "MurgaGamesLauncher berrabiarazi nahi duzu?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Eguneraketa bukatu da",
                 "detailNoAutoupdate": ""
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Ziur zaude Heroic berrabiarazi nahi duzula? Horrek ezarpen guztiak eta cacheko biltegiratzea ezabatuko ditu, baina ez ditu zure instalatutako jokoak edo Epic-eko kredentzialak ezabatuko. Heroic-en bertsio eramangarriak (AppImage, WinPortable, ...) berrabiarazi egin behar dira.",
-                "title": "Berrezarri Heroic"
+                "message": "Ziur zaude MurgaGamesLauncher berrabiarazi nahi duzula? Horrek ezarpen guztiak eta cacheko biltegiratzea ezabatuko ditu, baina ez ditu zure instalatutako jokoak edo Epic-eko kredentzialak ezabatuko. MurgaGamesLauncher-en bertsio eramangarriak (AppImage, WinPortable, ...) berrabiarazi egin behar dira.",
+                "title": "Berrezarri MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -350,7 +350,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Heroic bertsioa",
+        "version-caption": "MurgaGamesLauncher bertsioa",
         "context": {
             "error": "Errorea",
             "store": "Store",
@@ -573,7 +573,7 @@
             "click-to-see-changelog": "Egin klik aldaketen erregistroa ikusteko",
             "newReleases": "Eguneraketa eskuragarri!",
             "stable": "Egonkorra",
-            "version": "Heroic bertsioa"
+            "version": "MurgaGamesLauncher bertsioa"
         },
         "save-sync": {
             "searching": "Trying to detect the correct save folder (click to cancel)"
@@ -1341,7 +1341,7 @@
             "importExport": ""
         },
         "open-config-file": "Ireki Konfigurazio fitxategia",
-        "reset-heroic": "Berrezarri Heroic",
+        "reset-heroic": "Berrezarri MurgaGamesLauncher",
         "saves": {
             "label": "Gorde kokapena:",
             "warning": "Hodeiko Gordeen eginbidea beta-n dago. Sinkronizatu aurretik gordetako babeskopiak egin behar dira (zerbait gaizki gertatzen bada)",
@@ -1351,7 +1351,7 @@
         "advanced": {
             "details": "Xehetasunak",
             "title": {
-                "resetHeroic": "Berrezarri Heroic",
+                "resetHeroic": "Berrezarri MurgaGamesLauncher",
                 "clearCache": "",
                 "clearImagesCache": ""
             },
@@ -2164,7 +2164,7 @@
             "pick-file": "",
             "per-game": ""
         },
-        "version": "Heroic bertsioa",
+        "version": "MurgaGamesLauncher bertsioa",
         "step7": {
             "applying": "",
             "wine-busy-hint": "",

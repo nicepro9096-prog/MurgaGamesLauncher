@@ -141,7 +141,7 @@
                 "detail": "هل تريد تحميل التحديث في الخلفية؟",
                 "message": "يتوفر إصدار جديد!",
                 "message-finished": "هل تريد إعادة تشغيل هِرُوِك الأن؟",
-                "title": "مشغل الألعاب هِرُوِك",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "انتهى التحديث",
                 "detailNoAutoupdate": "التنسيق الذي تستخدمه غير مدعوم في التحديث التلقائي، للتحديث استخدم مدير الحزم."
             }
@@ -532,7 +532,7 @@
         "content": {
             "wineManager": "قم بتثبيت إصدارات مختلفة من Wine وProton وCrossover وما إلى ذلك.",
             "login": "قم بتسجيل الدخول إلى المتاجر المختلفة.",
-            "settingsDefault": "يعرض جميع إعدادات Heroic والإعدادات الافتراضية للألعاب.",
+            "settingsDefault": "يعرض جميع إعدادات MurgaGamesLauncher والإعدادات الافتراضية للألعاب.",
             "accessibility": "عرض إعدادات إمكانية الوصول.",
             "customThemesPath": "تحقق من ويكيبيديا الخاص بنا.",
             "downloadManager": "عرض التنزيلات الحالية والسابقة.",

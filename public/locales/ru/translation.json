@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Кэш Heroic очищен.",
+            "message": "Кэш MurgaGamesLauncher очищен.",
             "title": "Кэш очищен"
         },
         "choose": "Выбрать",
@@ -143,8 +143,8 @@
                 "changelog": "Открыть список изменений",
                 "detail": "Загрузить обновление в фоновом режиме?",
                 "message": "Доступна новая версия!",
-                "message-finished": "Перезапустить Heroic сейчас?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Перезапустить MurgaGamesLauncher сейчас?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Обновление завершено",
                 "detailNoAutoupdate": "Автоматические обновления для вашего формата пакета не поддерживаются. Для обновления используйте менеджер пакетов."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Вы уверены, что хотите сбросить Heroic? Это удалит все настройки и кэширование, но не удалит установленные игры или учетные данные Epic. Портативные версии (AppImage, WinPortable, ...) Heroic после этого необходимо перезапустить вручную.",
-                "title": "Сброс Heroic"
+                "message": "Вы уверены, что хотите сбросить MurgaGamesLauncher? Это удалит все настройки и кэширование, но не удалит установленные игры или учетные данные Epic. Портативные версии (AppImage, WinPortable, ...) MurgaGamesLauncher после этого необходимо перезапустить вручную.",
+                "title": "Сброс MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -353,7 +353,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Версия Heroic",
+        "version-caption": "Версия MurgaGamesLauncher",
         "context": {
             "error": "Ошибка",
             "game": "Игры",
@@ -534,7 +534,7 @@
         },
         "content": {
             "defaultInstallPath": "Этот путь выбран по умолчанию для установки игр.",
-            "settingsDefault": "Показывает все настройки Heroic и настройки по умолчанию для игр.",
+            "settingsDefault": "Показывает все настройки MurgaGamesLauncher и настройки по умолчанию для игр.",
             "settingsGame": "Показывает все настройки игры.",
             "downloadManager": "Показывает текущие и предыдущие скачивания.",
             "wineManager": "Установка версий Wine, Proton, Crossover и пр.",
@@ -577,7 +577,7 @@
             "click-to-see-changelog": "Нажмите, чтобы посмотреть список изменений",
             "newReleases": "Доступно обновление!",
             "stable": "Стабильный",
-            "version": "Версия Heroic"
+            "version": "Версия MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Попытка определить правильную папку сохранения (нажмите для отмены)"
@@ -721,7 +721,7 @@
         },
         "moved": "Перемещение завершено",
         "moving": "Перемещение игры",
-        "new-heroic-version": "Вышла новая версия Heroic!",
+        "new-heroic-version": "Вышла новая версия MurgaGamesLauncher!",
         "refresh": {
             "error": "Не удалось получить выпуски из основной ветки разработки, возможно, из-за ограничений Github API! Попробуйте позже."
         },
@@ -948,7 +948,7 @@
             "descriptiveNames": {
                 "game-log": "Журнал игры {{gameTitle}}",
                 "gog": "Журнал GOG",
-                "heroic": "Общий журнал Heroic",
+                "heroic": "Общий журнал MurgaGamesLauncher",
                 "legendary": "Журнал Epic Games и Legendary",
                 "nile": "Журнал Amazon и Nile",
                 "zoom": "Логи Zoom",
@@ -1313,7 +1313,7 @@
             "name": "Среда выполнения BattlEye AntiCheat",
             "hint": ""
         },
-        "clear-cache": "Очистить кэш Heroic",
+        "clear-cache": "Очистить кэш MurgaGamesLauncher",
         "copiedToClipboard": "Скопировано в буфер обмена!",
         "copyToClipboard": "Копировать все настройки в буфер обмена",
         "default_hint": "Изменения в этом разделе применяются в качестве значений по умолчанию только при установке игр. Если вы хотите изменить настройки уже установленной игры, воспользуйтесь кнопкой Настройки на странице этой игры.",
@@ -1353,7 +1353,7 @@
             "importExport": ""
         },
         "open-config-file": "Открыть файл конфигурации",
-        "reset-heroic": "Сброс Heroic",
+        "reset-heroic": "Сброс MurgaGamesLauncher",
         "saves": {
             "label": "Место сохранения:",
             "warning": "Функция облачных сохранений находится в стадии бета-тестирования, сделайте резервную копию ваших сохранений перед синхронизацией (на случай, если что-то пойдет не так)",
@@ -1410,7 +1410,7 @@
                 "description": ""
             },
             "title": {
-                "resetHeroic": "Сброс Heroic",
+                "resetHeroic": "Сброс MurgaGamesLauncher",
                 "clearCache": "Очистить кэш",
                 "clearImagesCache": ""
             },
@@ -1743,7 +1743,7 @@
             "stores": "Просматривайте и покупайте игры в различных магазинах, включая Epic, GOG и Amazon.",
             "version": "Проверьте текущую версию Heroic, щелкните по ней, чтобы увидеть последний список изменений, и откройте этот тур с помощью значка справки.",
             "welcome": {
-                "intro": "Добро пожаловать в Heroic! Эта боковая панель содержит все возможности навигации для изучения приложения.",
+                "intro": "Добро пожаловать в MurgaGamesLauncher! Эта боковая панель содержит все возможности навигации для изучения приложения.",
                 "title": "Боковая панель навигации"
             },
             "wine": "Управляйте или загружайте новую версию Wine/Proton/GPTK для запуска игр Windows на Linux или macOS.",
@@ -1751,7 +1751,7 @@
             "general": "",
             "versionTitle": "Версия и помощь",
             "communitySectionTitle": "Сообщество",
-            "welcomeTitle": "Добро пожаловать в Heroic!",
+            "welcomeTitle": "Добро пожаловать в MurgaGamesLauncher!",
             "generalTitle": "Основные"
         },
         "skip": "Пропустить",
@@ -2212,7 +2212,7 @@
             "pick-file": ""
         },
         "summaryValue": "Значение",
-        "version": "Версия Heroic",
+        "version": "Версия MurgaGamesLauncher",
         "wine-versions": "Версия Wine",
         "step7": {
             "applying": "",

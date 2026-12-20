@@ -2,6 +2,7 @@ import { homedir } from 'os'
 import { join } from 'path'
 
 import { isMac, isWindows } from '../constants/environment'
+import { APP_DISPLAY_NAME } from 'common/branding'
 
 import type { Runner } from 'common/types'
 import type { RunnerOrComet } from './types'
@@ -13,14 +14,14 @@ function getBaseLogPath(): string {
   if (isWindows) {
     const localAppData =
       process.env.LOCALAPPDATA ?? join(homedir(), 'AppData', 'Local')
-    return join(localAppData, 'Heroic', 'logs')
+    return join(localAppData, APP_DISPLAY_NAME, 'logs')
   }
   if (isMac) {
-    return join(homedir(), 'Library', 'Logs', 'Heroic Games Launcher')
+    return join(homedir(), 'Library', 'Logs', APP_DISPLAY_NAME)
   }
   const stateHome =
     process.env.XDG_STATE_HOME ?? join(homedir(), '.local', 'state')
-  return join(stateHome, 'Heroic', 'logs')
+  return join(stateHome, APP_DISPLAY_NAME, 'logs')
 }
 
 // Which game log to return. By default, the launch log is returned.
@@ -46,7 +47,7 @@ type GetLogFileArgs =
 function getLogFilePath(args: GetLogFileArgs): string {
   let relativeFilePath: string
   if (!(args?.appName || args?.runner)) {
-    relativeFilePath = 'heroic'
+    relativeFilePath = 'murgagameslauncher'
   } else if (args.runner && !args.appName) {
     relativeFilePath = join('runners', args.runner)
   } else {

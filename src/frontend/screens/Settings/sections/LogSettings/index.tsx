@@ -33,6 +33,7 @@ import useGlobalState from 'frontend/state/GlobalStateV2'
 import classNames from 'classnames'
 
 import type { GetLogFileArgs } from 'backend/logger/paths'
+import { APP_DISPLAY_NAME } from 'common/branding'
 
 interface LogBoxProps {
   logFileContent: string
@@ -298,7 +299,7 @@ export default function LogSettings() {
 
   const logFilesToShow = useMemo(() => {
     const baseFiles: { title: string; args: GetLogFileArgs }[] = [
-      { title: 'Heroic', args: {} },
+      { title: APP_DISPLAY_NAME, args: {} },
       { title: 'Epic/Legendary', args: { runner: 'legendary' } },
       { title: 'GOG', args: { runner: 'gog' } },
       { title: 'Amazon/Nile', args: { runner: 'nile' } },

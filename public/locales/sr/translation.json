@@ -2,8 +2,8 @@
     "box": {
         "reset-heroic": {
             "question": {
-                "message": "Да ли сте сигурни да желите да ресетујете Heroic? Ово ће избрисати сва подешавања и кеширања али неће избрисати ваше инсталиране игре или ваше Epic податке за пријаву. Преносиве верзије Heroic-а (AppImage, WinPortable, итд.) се морају после ручно рестартовати.",
-                "title": "Ресетуј Heroic"
+                "message": "Да ли сте сигурни да желите да ресетујете MurgaGamesLauncher? Ово ће избрисати сва подешавања и кеширања али неће избрисати ваше инсталиране игре или ваше Epic податке за пријаву. Преносиве верзије MurgaGamesLauncher-а (AppImage, WinPortable, итд.) се морају после ручно рестартовати.",
+                "title": "Ресетуј MurgaGamesLauncher"
             }
         },
         "error": {
@@ -97,15 +97,15 @@
             "update": {
                 "detail": "Да ли желите да скинете ажурирање у позадини?",
                 "title-finished": "Ажурирање завршено",
-                "message-finished": "Да ли желите сад да поново покренете Heroic?",
+                "message-finished": "Да ли желите сад да поново покренете MurgaGamesLauncher?",
                 "changelog": "Отвори белешке промена",
                 "message": "Нова верзија је доступна!",
-                "title": "Heroic Games Launcher",
+                "title": "MurgaGamesLauncher",
                 "detailNoAutoupdate": ""
             }
         },
         "cache-cleared": {
-            "message": "Heroic кеш је очишћен.",
+            "message": "MurgaGamesLauncher кеш је очишћен.",
             "title": "Кеш очишћен"
         },
         "choose": "Изабери",
@@ -1268,7 +1268,7 @@
             "long-log-hint": "Дневник је скраћен, приказано је последњих 1000 редова!"
         },
         "open-config-file": "Отворите конфигурациони фајл",
-        "reset-heroic": "Ресетуј Heroic",
+        "reset-heroic": "Ресетуј MurgaGamesLauncher",
         "saves": {
             "label": "Сачувај локацију:",
             "warning": "Функција чувања у облаку је у бета верзији, направите резервну копију сачуваних података пре синхронизације (у случају да нешто крене наопако)",
@@ -1277,7 +1277,7 @@
         },
         "advanced": {
             "title": {
-                "resetHeroic": "Ресетуј Heroic",
+                "resetHeroic": "Ресетуј MurgaGamesLauncher",
                 "clearCache": "",
                 "clearImagesCache": ""
             },

@@ -60,11 +60,11 @@ export function AppErrorScreen({
         isPage
           ? t(
               'error.page.subtitle',
-              'The rest of Heroic is still working. Go back to your library, or try this page again.'
+              'The rest of MurgaGamesLauncher is still working. Go back to your library, or try this page again.'
             )
           : t(
               'error.boundary.subtitle',
-              "Heroic couldn't finish loading this screen. Reloading usually fixes it."
+              "MurgaGamesLauncher couldn't finish loading this screen. Reloading usually fixes it."
             )
       }
       error={error}
@@ -77,7 +77,7 @@ export function AppErrorScreen({
               onClick: onBackToLibrary
             }
           : {
-              label: t('error.reload', 'Reload Heroic'),
+              label: t('error.reload', 'Reload MurgaGamesLauncher'),
               icon: RefreshCw,
               onClick: onReload
             }

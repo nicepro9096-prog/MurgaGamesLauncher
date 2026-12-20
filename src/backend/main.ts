@@ -44,6 +44,7 @@ import 'source-map-support/register'
 import Backend from 'i18next-fs-backend/cjs'
 import i18next from 'i18next'
 import { join } from 'path'
+import { APP_DISPLAY_NAME } from 'common/branding'
 import { DXVK, Winetricks } from './tools'
 import { GameConfig } from './game_config'
 import { GlobalConfig } from './config'
@@ -361,7 +362,7 @@ const processZoomForScreen = (zoomFactor: number) => {
 }
 
 if (!gotTheLock) {
-  console.log('Heroic is already running, quitting this instance')
+  console.log(`${APP_DISPLAY_NAME} is already running, quitting this instance`)
   app.quit()
 } else {
   app.on('second-instance', (event, argv) => {
@@ -412,7 +413,7 @@ if (!gotTheLock) {
 
     // try to fix notification app name on windows
     if (isWindows) {
-      app.setAppUserModelId('Heroic Games Launcher')
+      app.setAppUserModelId(APP_DISPLAY_NAME)
     }
 
     runOnceWhenOnline(async () => {
@@ -801,7 +802,7 @@ addListener('clearCache', (event, showDialog, fromVersionChange = false) => {
       title: i18next.t('box.cache-cleared.title', 'Cache Cleared'),
       message: i18next.t(
         'box.cache-cleared.message',
-        'Heroic Cache Was Cleared!'
+        'MurgaGamesLauncher cache was cleared.'
       ),
       type: 'MESSAGE',
       buttons: [{ text: i18next.t('box.ok', 'Ok') }]

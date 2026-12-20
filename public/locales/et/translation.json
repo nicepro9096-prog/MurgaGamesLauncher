@@ -144,7 +144,7 @@
                 "detail": "Kas soovite uuenduse taustal alla laadida?",
                 "message": "There is a new Version available!",
                 "message-finished": "Kas soovite Heroicu nüüd taaskäivitada?",
-                "title": "Heroic Games Launcher",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Uuendus lõpetatud",
                 "detailNoAutoupdate": "Teie pakiformaat ei toeta automaatseid uuendusi. Palun kasutage uuendamiseks oma pakihaldurit."
             }
@@ -163,7 +163,7 @@
         "reset-heroic": {
             "question": {
                 "message": "Kas olete kindel, et soovite Heroicu lähtestada? See eemaldab kõik seaded ja vahemällu salvestamise, kuid ei eemalda teie paigaldatud mänge ega Epicu sisselogimise seisundit. Heroicu kompaktsed versioonid (AppImage, WinPortable jne.) peab pärast käsitsi taaskäivitama.",
-                "title": "Lähtesta Heroic"
+                "title": "Lähtesta MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -358,7 +358,7 @@
         "recovery": "Varamu värskendamine tavaliselt parandab selle. Muul juhul võivad aidata vahemälu tühjendamine või Heroicu lähtestamine.",
         "back-to-library": "Tagasi varamusse",
         "preparing-report": "Ette valmistumas…",
-        "version-caption": "Heroic {{version}}",
+        "version-caption": "MurgaGamesLauncher {{version}}",
         "context": {
             "error": "Error",
             "game": "Mängud",
@@ -374,7 +374,7 @@
             "title": "Paigaldusteave pole saadaval",
             "try-again": "Proovi uuesti"
         },
-        "reload": "Lae Heroic uuesti",
+        "reload": "Lae MurgaGamesLauncher uuesti",
         "more-actions": "Veel",
         "unknown-runner": "Tundmatu käitaja",
         "report-downloaded": "Veateade alla laetud. Lisage see oma probleemiteatesse GitHubis.",
@@ -382,16 +382,16 @@
         "report-copied": "Veateade kopeeritud. Kleepige see oma probleemiteatesse GitHubis.",
         "copy-failed": "Ei suutnud kopeerida. Proovige uuesti või avage logide kaust.",
         "reset-heroic": {
-            "message": "Lähtesta Heroic eemaldab Heroicu seaded ja mängudele spetsiifilised konfiguratsioonid ning käivitab äpi uuesti. Paigaldatud mängud, mängude prefiksid, allalaetud failid ja poodide sisselogimised jäävad alles."
+            "message": "Lähtesta MurgaGamesLauncher eemaldab Heroicu seaded ja mängudele spetsiifilised konfiguratsioonid ning käivitab äpi uuesti. Paigaldatud mängud, mängude prefiksid, allalaetud failid ja poodide sisselogimised jäävad alles."
         },
         "copy-report": "Kopeeri veateade",
         "unknown-game": "Tundmatu mäng",
         "boundary": {
-            "subtitle": "Heroic ei suutnud seda ekraani laadida. Uuesti laadimine tavaliselt parandab selle.",
+            "subtitle": "MurgaGamesLauncher ei suutnud seda ekraani laadida. Uuesti laadimine tavaliselt parandab selle.",
             "title": "Midagi läks valesti"
         },
         "page": {
-            "subtitle": "Ülejäänud Heroic veel töötab. Minge tagasi oma varamusse või proovige seda lehte uuesti.",
+            "subtitle": "Ülejäänud MurgaGamesLauncher veel töötab. Minge tagasi oma varamusse või proovige seda lehte uuesti.",
             "title": "See leht ei suutnud laadida"
         },
         "report-download-failed": "Ei suutnud teadet alla laadida. Proovige uuesti.",
@@ -1363,7 +1363,7 @@
             "importExport": "Impordi / ekspordi"
         },
         "open-config-file": "Ava konfiguratsioonifail",
-        "reset-heroic": "Lähtesta Heroic",
+        "reset-heroic": "Lähtesta MurgaGamesLauncher",
         "saves": {
             "label": "Salvestuste asukoht:",
             "warning": "Pilvesalvestuse funktsioon on beetaversioonis, enne sünkroonimist varundage oma salvestused (juhuks, kui midagi läheb valesti)",
@@ -1385,7 +1385,7 @@
                 "description": "Kukutab vahemälus olevad mängu- ja poeandmed, et Heroic saaks need uuesti tõmmata. Teie mängud, sisselogimised ja seaded jäävad alles."
             },
             "title": {
-                "resetHeroic": "Lähtesta Heroic",
+                "resetHeroic": "Lähtesta MurgaGamesLauncher",
                 "clearCache": "Tühjenda vahemälu",
                 "clearImagesCache": "Tühjenda piltide vahemälu"
             },
@@ -1490,7 +1490,7 @@
             "games_settings_defaults": "Vaikimisi seaded, mis rakenduvad äsja paigaldatud mängudele",
             "general": "Seadista oma käivitaja eelistused",
             "log": "Loe ja jaga Heroicu logisid",
-            "systeminfo": "Teie riistvara ja versioonid, mida Heroic kasutab",
+            "systeminfo": "Teie riistvara ja versioonid, mida MurgaGamesLauncher kasutab",
             "gamepad": "Kontrolleri navigatsioon, deadzone ja nuppude määramine",
             "importExport": "Tee varukoopia või taasta Heroicu seaded",
             "runners": "Poe integratsioonid ja jooksutajatele spetsiifilised valikud"

@@ -1,5 +1,6 @@
 {
-  "name": "heroic",
+  "name": "murgagameslauncher",
+  "productName": "MurgaGamesLauncher",
   "version": "3.0.0-beta.3",
   "versionNames": {
     "stable": "Caesar Clown",
@@ -9,14 +10,14 @@
   "main": "build/main/main.js",
   "homepage": "./",
   "license": "GPL-3.0-only",
-  "description": "An Open Source Launcher for GOG, Epic Games and Amazon Games",
+  "description": "MurgaGamesLauncher - an Open Source Launcher for GOG, Epic Games and Amazon Games (based on Heroic Games Launcher)",
   "repository": {
-    "type": "Github",
-    "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher"
+    "type": "git",
+    "url": "https://github.com/nicepro9096-prog/MurgaGamesLauncher"
   },
   "author": {
-    "name": "Heroic Games Launcher",
-    "email": "heroicgameslauncher@protonmail.com"
+    "name": "MurgaGamesLauncher",
+    "email": "murgagameslauncher@users.noreply.github.com"
   },
   "engines": {
     "node": ">=22"

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic önbelleği temizlendi.",
+            "message": "MurgaGamesLauncher önbelleği temizlendi.",
             "title": "Önbellek temizlendi"
         },
         "choose": "Seç",
@@ -143,8 +143,8 @@
                 "changelog": "Değişiklik günlüğünü aç",
                 "detail": "Güncellemeyi arka planda indirmek istiyor musunuz?",
                 "message": "Yeni bir sürüm var!",
-                "message-finished": "Heroic'i şimdi yeniden başlatmak istiyor musunuz?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "MurgaGamesLauncher'i şimdi yeniden başlatmak istiyor musunuz?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Güncelleme Tamamlandı",
                 "detailNoAutoupdate": "Otomatik güncellemeler paketleme formatınız için desteklenmiyor. Lütfen güncelleme yapmak için paket yöneticinizi kullanın."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Heroic'i sıfırlamak istediğinizden emin misiniz? Bu işlem tüm ayarları ve önbelleği kaldıracak ancak kurulu oyunlarınızı veya Epic kimlik bilgilerinizi kaldırmayacaktır. Heroic'in taşınabilir sürümlerinin (AppImage, WinPortable, ...) daha sonra el ile yeniden başlatılması gerekir.",
-                "title": "Heroic'i Sıfırla"
+                "message": "MurgaGamesLauncher'i sıfırlamak istediğinizden emin misiniz? Bu işlem tüm ayarları ve önbelleği kaldıracak ancak kurulu oyunlarınızı veya Epic kimlik bilgilerinizi kaldırmayacaktır. MurgaGamesLauncher'in taşınabilir sürümlerinin (AppImage, WinPortable, ...) daha sonra el ile yeniden başlatılması gerekir.",
+                "title": "MurgaGamesLauncher'i Sıfırla"
             }
         },
         "runexe": {
@@ -352,10 +352,10 @@
     },
     "Epic Games": "Epic Games",
     "error": {
-        "recovery": "Kütüphaneyi yenilemek genellikle sorunu çözer. Çözmezse sonraki adımlar önbelleği temizlemek veya Heroic'i sıfırlamaktır.",
+        "recovery": "Kütüphaneyi yenilemek genellikle sorunu çözer. Çözmezse sonraki adımlar önbelleği temizlemek veya MurgaGamesLauncher'i sıfırlamaktır.",
         "back-to-library": "Kütüphaneye Dön",
         "preparing-report": "Hazırlanıyor…",
-        "version-caption": "Heroic Sürümü",
+        "version-caption": "MurgaGamesLauncher Sürümü",
         "context": {
             "error": "Hata",
             "game": "Oyunlar",
@@ -526,7 +526,7 @@
         },
         "content": {
             "defaultInstallPath": "Bu, oyunlar kurulurken seçili gelen varsayılan yoldur.",
-            "settingsDefault": "Tüm Heroic ayarlarını ve oyunların varsayılanlarını gösterir.",
+            "settingsDefault": "Tüm MurgaGamesLauncher ayarlarını ve oyunların varsayılanlarını gösterir.",
             "settingsGame": "Bir oyunun tüm ayarlarını gösterir.",
             "downloadManager": "Şimdiki ve geçmiş indirmeleri gösterir.",
             "wineManager": "Wine, Proton, CrossOver vb. araçların farklı sürümlerini kurun.",
@@ -577,7 +577,7 @@
             "click-to-see-changelog": "Değişiklik günlüğünü görmek için tıklayın",
             "newReleases": "Güncelleme Mevcut!",
             "stable": "Kararlı",
-            "version": "Heroic Sürümü"
+            "version": "MurgaGamesLauncher Sürümü"
         },
         "save-sync": {
             "searching": "Doğru kayıt klasörü algılanmaya çalışılıyor (iptal etmek için tıklayın)"
@@ -721,7 +721,7 @@
         },
         "moved": "Taşıma Tamamlandı",
         "moving": "Oyun Taşınıyor",
-        "new-heroic-version": "Yeni bir Heroic sürümü yayınlandı!",
+        "new-heroic-version": "Yeni bir MurgaGamesLauncher sürümü yayınlandı!",
         "refresh": {
             "error": "Belki de Github API kısıtlamaları nedeniyle yukarı akıştan sürümler getirilemedi! Daha sonra tekrar deneyin."
         },
@@ -947,7 +947,7 @@
             },
             "descriptiveNames": {
                 "gog": "GOG kaydı",
-                "heroic": "Genel Heroic kaydı",
+                "heroic": "Genel MurgaGamesLauncher kaydı",
                 "game-log": "{{gameTitle}} oyun kaydı",
                 "legendary": "Epic Games / Legendary kaydı",
                 "nile": "Amazon / Nile kaydı",
@@ -1169,7 +1169,7 @@
         },
         "enableFSRHack-description": "Kare hızını artırmak için oyunu daha düşük çözünürlükte işleyip ölçeklendir",
         "offlinemode-description": "Bu oyunu mağazaya bağlanmadan başlat",
-        "checkForUpdatesOnStartup-description": "Uygulama her açıldığında yeni bir Heroic sürümü olup olmadığını denetle",
+        "checkForUpdatesOnStartup-description": "Uygulama her açıldığında yeni bir MurgaGamesLauncher sürümü olup olmadığını denetle",
         "disableUMU-description": "Proton'u umu başlatıcısı üzerinden değil, doğrudan başlat",
         "gamemode-description": "Oyun çalışırken sistemden oyuna öncelik vermesini iste",
         "alt-aurelia-bin": "Alternatif bir Aurelia çalıştırılabilir dosyası seçin",
@@ -1318,7 +1318,7 @@
             "name": "BattlEye AntiCheat Çalışma Zamanı",
             "hint": "BattlEye ile korunan oyunların gerektirdiği çalışma ortamını kur"
         },
-        "clear-cache": "Heroic Önbelleğini Temizle",
+        "clear-cache": "MurgaGamesLauncher Önbelleğini Temizle",
         "copiedToClipboard": "Panoya kopyalandı!",
         "copyToClipboard": "Tüm Ayarları Panoya Kopyala",
         "default_hint": "Bu bölümdeki değişiklikler, yalnızca oyunları yüklerken varsayılan değerler olarak geçerlidir. Zaten yüklü olan bir oyunun ayarlarını değiştirmek isterseniz, oyun sayfasındaki Ayarlar düğmesini kullanın.",
@@ -1358,7 +1358,7 @@
             "importExport": ""
         },
         "open-config-file": "Yapılandırma Dosyasını Aç",
-        "reset-heroic": "Heroic'i Sıfırla",
+        "reset-heroic": "MurgaGamesLauncher'i Sıfırla",
         "saves": {
             "label": "Save Location:",
             "warning": "Bulut Kayıtları özelliği Beta aşamasındadır, lütfen senkronize etmeden önce kayıtlarınızı yedekleyin (bir sorun çıkması ihtimaline karşı).",
@@ -1415,7 +1415,7 @@
                 "description": "Önbelleğe alınmış oyun ve mağaza verilerini siler, böylece Heroic bunları yeniden alır. Oyunlarınız, oturumlarınız ve ayarlarınız korunur."
             },
             "title": {
-                "resetHeroic": "Heroic'i Sıfırla",
+                "resetHeroic": "MurgaGamesLauncher'i Sıfırla",
                 "clearCache": "Ön Belleği Temizle",
                 "clearImagesCache": "Görsel önbelleğini temizle"
             },
@@ -1481,10 +1481,10 @@
             "legacySync": ""
         },
         "pageSubtitle": {
-            "log": "Heroic günlüklerini okuyun ve paylaşın",
+            "log": "MurgaGamesLauncher günlüklerini okuyun ve paylaşın",
             "games_settings_defaults": "Yeni kurulan oyunlara uygulanan varsayılanlar",
             "general": "Başlatıcı tercihlerinizi yapılandırın",
-            "systeminfo": "Donanımınız ve Heroic'in çalıştırdığı sürümler",
+            "systeminfo": "Donanımınız ve MurgaGamesLauncher'in çalıştırdığı sürümler",
             "advanced": "Çalıştırılabilir dosyalar, deneysel özellikler ve bakım",
             "gamepad": "",
             "importExport": "",
@@ -1746,7 +1746,7 @@
             "stores": "Epic, GOG ve Amazon gibi farklı mağazalarda oyunlara göz atın ve alışveriş yapın.",
             "version": "Mevcut Heroic sürümünüzü kontrol edin, en son değişiklik günlüğünü görmek için tıklayın ve yardım simgesinden bu tura erişin.",
             "welcome": {
-                "intro": "Heroic'e Hoşgeldiniz! Bu kenar çubuğu, uygulamayı keşfetmek için tüm gezinme seçeneklerini içerir.",
+                "intro": "MurgaGamesLauncher'e Hoşgeldiniz! Bu kenar çubuğu, uygulamayı keşfetmek için tüm gezinme seçeneklerini içerir.",
                 "title": "Kenar Çubuğunda Gezinme"
             },
             "wine": "Windows oyunlarını Linux veya macOS üzerinde çalıştırmak için Wine/Proton/GPTK'nın yeni sürümünü yönetin veya indirin.",
@@ -1755,7 +1755,7 @@
             "communityIntro": "",
             "general": "",
             "versionTitle": "",
-            "welcomeTitle": "Heroic'e hoşgeldiniz!",
+            "welcomeTitle": "MurgaGamesLauncher'e hoşgeldiniz!",
             "communitySectionTitle": "Topluluk",
             "generalTitle": "Genel"
         },
@@ -2219,7 +2219,7 @@
             "pick-file": ""
         },
         "summaryValue": "Değer",
-        "version": "Heroic Sürümü",
+        "version": "MurgaGamesLauncher Sürümü",
         "wine-versions": "Wine sürümü",
         "step7": {
             "applying": "",

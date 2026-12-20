@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Le cache d'Heroic a été supprimé.",
+            "message": "Le cache d'MurgaGamesLauncher a été supprimé.",
             "title": "Cache supprimé"
         },
         "choose": "Choisir",
@@ -143,8 +143,8 @@
                 "changelog": "Afficher la description des changements",
                 "detail": "Voulez-vous télécharger la mise à jour en arrière-plan ?",
                 "message": "Une nouvelle version de ce jeu est disponible !",
-                "message-finished": "Voulez-vous redémarrer Heroic maintenant ?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Voulez-vous redémarrer MurgaGamesLauncher maintenant ?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Mise à jour achevée",
                 "detailNoAutoupdate": "Les mises à jour automatiques ne sont pas prises en charge pour le format de votre paquet. Veuillez utiliser votre gestionnaire de paquets pour le mettre à jour."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Êtes-vous certain(e) de vouloir réinitialiser Heroic ? Cette action supprimera tous les paramètres et le cache, mais ne supprimera pas vos jeux installés ou vos identifiants Epic. Les versions portables (AppImage, WinPortable...) d'Heroic devront ensuite être redémarrées manuellement.",
-                "title": "Réinitialiser Heroic"
+                "message": "Êtes-vous certain(e) de vouloir réinitialiser MurgaGamesLauncher ? Cette action supprimera tous les paramètres et le cache, mais ne supprimera pas vos jeux installés ou vos identifiants Epic. Les versions portables (AppImage, WinPortable...) d'MurgaGamesLauncher devront ensuite être redémarrées manuellement.",
+                "title": "Réinitialiser MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -356,7 +356,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Version d'Heroic",
+        "version-caption": "Version d'MurgaGamesLauncher",
         "context": {
             "error": "Erreur",
             "game": "Jeux",
@@ -537,7 +537,7 @@
         },
         "content": {
             "defaultInstallPath": "C'est le répertoire présélectionné par défaut pour l'installation des jeux.",
-            "settingsDefault": "Affiche tous les paramètres d'Heroic et les configurations par défaut des jeux.",
+            "settingsDefault": "Affiche tous les paramètres d'MurgaGamesLauncher et les configurations par défaut des jeux.",
             "settingsGame": "Affiche tous les paramètres d'un jeu.",
             "downloadManager": "Affiche les téléchargement actuels et passés.",
             "wineManager": "Installe différentes versions de Wine, Proton, Crossover, etc...",
@@ -580,7 +580,7 @@
             "click-to-see-changelog": "Cliquer ici pour consulter les changements",
             "newReleases": "Une mise à jour est disponible !",
             "stable": "Stable",
-            "version": "Version d'Heroic"
+            "version": "Version d'MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Tentative de détection du répertoire de sauvegarde adéquat (cliquer ici pour annuler)"
@@ -724,7 +724,7 @@
         },
         "moved": "Déplacement effectué",
         "moving": "Jeu en cours de déplacement",
-        "new-heroic-version": "Une nouvelle version d'Heroic est disponible !",
+        "new-heroic-version": "Une nouvelle version d'MurgaGamesLauncher est disponible !",
         "refresh": {
             "error": "Heroic n'a pas pu récupérer les dernières versions, peut-être à cause de limitations dues à l'API de Github ! Veuillez réessayer plus tard."
         },
@@ -950,7 +950,7 @@
             },
             "descriptiveNames": {
                 "game-log": "Rapport de jeu pour {{gameTitle}}",
-                "heroic": "Rapport général sur Heroic",
+                "heroic": "Rapport général sur MurgaGamesLauncher",
                 "gog": "Rapport sur GOG",
                 "legendary": "Rapport sur Epic Games / Legendary",
                 "nile": "Rapport sur Amazon / Nile",
@@ -1329,7 +1329,7 @@
             "name": "Processus anti-triche BattlEye",
             "hint": ""
         },
-        "clear-cache": "Clear Heroic Cache",
+        "clear-cache": "Clear MurgaGamesLauncher Cache",
         "copiedToClipboard": "Copié dans le presse-papier !",
         "copyToClipboard": "Copier tous les paramètres dans le presse-papier",
         "default_hint": "Les changements faits dans cette section ne s'appliquent que comme valeurs par défaut lors de l'installation des jeux. Si vous voulez changer les paramètres d'un jeu déjà installé, utilisez le bouton « Options » sur la page dudit jeu.",
@@ -1369,7 +1369,7 @@
             "importExport": ""
         },
         "open-config-file": "Ouvrir le fichier de configuration",
-        "reset-heroic": "Réinitialiser Heroic",
+        "reset-heroic": "Réinitialiser MurgaGamesLauncher",
         "saves": {
             "label": "Emplacement de la sauvegarde :",
             "warning": "Les sauvegardes distantes est une fonctionnalité au stade bêta ; veuillez donc faire une autre copie de vos sauvegardes avant d'initier la synchronisation (au cas où quelque chose se passerait mal)",
@@ -1426,7 +1426,7 @@
                 "description": ""
             },
             "title": {
-                "resetHeroic": "Redémarrer Heroic",
+                "resetHeroic": "Redémarrer MurgaGamesLauncher",
                 "clearCache": "Effacer le cache",
                 "clearImagesCache": ""
             },
@@ -1756,7 +1756,7 @@
             "login": "Connectez-vous au compte de votre boutique pour accéder à votre ludothèque.",
             "settings": "Configurez Heroic, modifiez les paramètres par défaut des jeux, consultez les rapports d'événements et plus.",
             "welcome": {
-                "intro": "Bienvenue dans Heroic ! Cette barre latérale est votre outil principal de navigation sur toutes les pages.",
+                "intro": "Bienvenue dans MurgaGamesLauncher ! Cette barre latérale est votre outil principal de navigation sur toutes les pages.",
                 "title": "Navigation dans la barre latérale"
             },
             "stores": "Parcourez les différentes boutiques et achetez des jeux chez GOG, Epic ou Amazon.",
@@ -1768,7 +1768,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Bienvenue dans Heroic",
+            "welcomeTitle": "Bienvenue dans MurgaGamesLauncher",
             "generalTitle": "Général"
         },
         "skip": "Passer",
@@ -2230,7 +2230,7 @@
             "pick-file": ""
         },
         "summaryValue": "Valeur",
-        "version": "Version d'Heroic",
+        "version": "Version d'MurgaGamesLauncher",
         "wine-versions": "Version de Wine",
         "step7": {
             "applying": "",

@@ -90,7 +90,7 @@
         },
         "yes": "כן",
         "cache-cleared": {
-            "message": "המטמון של Heroic נמחק.",
+            "message": "המטמון של MurgaGamesLauncher נמחק.",
             "title": "המטמון של Heroic נמחק"
         },
         "warning": {
@@ -145,8 +145,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "האם אתה בטוח שברצונך לאפס את Heroic? פעולה זו תסיר את כל ההגדרות והמטמון, אך לא תסיר את המשחקים המותקנים שלך או את האישורים של Epic. גרסאות ניידות (AppImage, WinPortable,...) של Heroic צריכות להיות מופעלות מחדש באופן ידני לאחר מכן.",
-                "title": "איפוס Heroic"
+                "message": "האם אתה בטוח שברצונך לאפס את MurgaGamesLauncher? פעולה זו תסיר את כל ההגדרות והמטמון, אך לא תסיר את המשחקים המותקנים שלך או את האישורים של Epic. גרסאות ניידות (AppImage, WinPortable,...) של MurgaGamesLauncher צריכות להיות מופעלות מחדש באופן ידני לאחר מכן.",
+                "title": "איפוס MurgaGamesLauncher"
             }
         },
         "protocol": {
@@ -156,12 +156,12 @@
         },
         "info": {
             "update": {
-                "title": "לאוונצ'ר המשחקים הרואיק",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "עדכון הסתיים",
                 "message": "יש גרסה חדשה זמינה!",
                 "changelog": "פתח רשימת שינויים",
                 "detail": "אתם רוצים להוריד את האפדייט ברקע?",
-                "message-finished": "רוצים לפתוח מחדש את Heroic עכשיו?",
+                "message-finished": "רוצים לפתוח מחדש את MurgaGamesLauncher עכשיו?",
                 "detailNoAutoupdate": ""
             }
         },
@@ -325,7 +325,7 @@
             "beta": "בטה",
             "newReleases": "עדכון זמין!",
             "stable": "יציב",
-            "version": "גרסת Heroic",
+            "version": "גרסת MurgaGamesLauncher",
             "click-to-see-changelog": "לחצו כדי לראות רשימת שינויים"
         },
         "save-sync": {
@@ -400,7 +400,7 @@
         },
         "moved": "המעבר הסתיים",
         "moving": "מזיז את המשחק",
-        "new-heroic-version": "גרסה חדשה של Heroic הושקה!",
+        "new-heroic-version": "גרסה חדשה של MurgaGamesLauncher הושקה!",
         "refresh": {
             "error": "לא ניתן היה למצוא את רשימת הגרסאות ממעלה הזרם, אולי בגלל הגבלות של ה- Github API! נסו שוב מאוחר יותר."
         },
@@ -1166,7 +1166,7 @@
     "progress": "התקדמות",
     "search": "חיפוש משחקים",
     "settings": {
-        "clear-cache": "מחק מטמון של Heroic",
+        "clear-cache": "מחק מטמון של MurgaGamesLauncher",
         "copyToClipboard": "העתק את כל ההגדרות",
         "default_hint": "שינויים בסעיף זה חלים רק כערכי ברירת מחדל בעת התקנת משחקים. אם אתם רוצים לשנות את ההגדרות של משחק שכבר מותקן, השתמשו בלחצן ההגדרות בדף המשחק.",
         "eacRuntime": {
@@ -1204,7 +1204,7 @@
             "importExport": ""
         },
         "open-config-file": "פתח את קובץ התצורה",
-        "reset-heroic": "אפס את Heroic",
+        "reset-heroic": "אפס את MurgaGamesLauncher",
         "battlEyeRuntime": {
             "installing": "מתקין BattlEye Runtime...",
             "name": "BattlEye AntiCheat Runtime",
@@ -1247,7 +1247,7 @@
         },
         "advanced": {
             "title": {
-                "resetHeroic": "אפס את Heroic",
+                "resetHeroic": "אפס את MurgaGamesLauncher",
                 "clearCache": "",
                 "clearImagesCache": ""
             },
@@ -1465,7 +1465,7 @@
     },
     "error": {
         "recovery": "",
-        "version-caption": "גרסת Heroic",
+        "version-caption": "גרסת MurgaGamesLauncher",
         "context": {
             "error": "שגיאה",
             "store": "חנות",
@@ -2141,7 +2141,7 @@
             "pick-file": ""
         },
         "summaryValue": "ערך",
-        "version": "גרסת Heroic",
+        "version": "גרסת MurgaGamesLauncher",
         "wine-versions": "גרסת Wine",
         "step7": {
             "applying": "",

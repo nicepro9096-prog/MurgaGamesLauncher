@@ -140,8 +140,8 @@
                 "changelog": "Otvorite dnevnik promjena",
                 "detail": "Želite li preuzeti ažuriranje u pozadini?",
                 "message": "Dostupna je nova verzija!",
-                "message-finished": "Želite li sada ponovo pokrenuti Heroic?",
-                "title": "Heroic pokretač igara",
+                "message-finished": "Želite li sada ponovo pokrenuti MurgaGamesLauncher?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Ažuriranje završeno",
                 "detailNoAutoupdate": ""
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Jeste li sigurni da želite resetirati Heroic? Ovo će ukloniti sve postavke i memoriju, ali neće ukloniti vaše instalirane igre ili Epic akreditacije",
-                "title": "Resetujte Heroic"
+                "message": "Jeste li sigurni da želite resetirati MurgaGamesLauncher? Ovo će ukloniti sve postavke i memoriju, ali neće ukloniti vaše instalirane igre ili Epic akreditacije",
+                "title": "Resetujte MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -350,7 +350,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Heroic verzija",
+        "version-caption": "MurgaGamesLauncher verzija",
         "context": {
             "error": "Error",
             "store": "Store",
@@ -573,7 +573,7 @@
             "click-to-see-changelog": "Click to see changelog",
             "newReleases": "Dostupno ažuriranje!",
             "stable": "Stabilan",
-            "version": "Heroic verzija"
+            "version": "MurgaGamesLauncher verzija"
         },
         "save-sync": {
             "searching": "Trying to detect the correct save folder (click to cancel)"
@@ -717,7 +717,7 @@
         },
         "moved": "Premještanje završeno",
         "moving": "Igra se premješta",
-        "new-heroic-version": "Objavljena je nova Heroic verzija!",
+        "new-heroic-version": "Objavljena je nova MurgaGamesLauncher verzija!",
         "refresh": {
             "error": "Nije moguće dohvatiti izdanja iz uzvodnog izvora, možda zbog ograničenja Github API-ja! Pokušajte ponovo kasnije."
         },
@@ -1301,7 +1301,7 @@
             "name": "BattlEye AntiCheat Runtime",
             "hint": ""
         },
-        "clear-cache": "Obrišite Heroic predmemoriju",
+        "clear-cache": "Obrišite MurgaGamesLauncher predmemoriju",
         "copiedToClipboard": "Kopirano u međuspremnik!",
         "copyToClipboard": "Kopirajte sve postavke u međuspremnik",
         "default_hint": "Changes in this section only apply as default values when installing games. If you want to change the settings of an already installed game, use the Settings button in the game page.",
@@ -1341,7 +1341,7 @@
             "importExport": ""
         },
         "open-config-file": "Otvorite konfig. fajl",
-        "reset-heroic": "Resetujte Heroic",
+        "reset-heroic": "Resetujte MurgaGamesLauncher",
         "saves": {
             "label": "Sačuvaj lokaciju:",
             "warning": "Funkcija čuvanja u oblaku je u beta verziji, napravite sigurnosnu kopiju vaših sačuvanih podataka prije sinhronizacije (u slučaju da nešto krene po zlu)",
@@ -1350,7 +1350,7 @@
         },
         "advanced": {
             "title": {
-                "resetHeroic": "Resetujte Heroic",
+                "resetHeroic": "Resetujte MurgaGamesLauncher",
                 "clearCache": "",
                 "clearImagesCache": ""
             },
@@ -2163,7 +2163,7 @@
             "pick-file": "",
             "per-game": ""
         },
-        "version": "Heroic verzija",
+        "version": "MurgaGamesLauncher verzija",
         "wine-versions": "Wine verzija",
         "step7": {
             "applying": "",

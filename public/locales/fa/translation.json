@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "کش Heroic پاک شد.",
+            "message": "کش MurgaGamesLauncher پاک شد.",
             "title": "کش پاک شد"
         },
         "choose": "انتخاب",
@@ -140,8 +140,8 @@
                 "changelog": "باز کردن تغییرات جدید",
                 "detail": "آیا می خواهید در پس زمینه به روز رسانی را دانلود کنید؟",
                 "message": "نسخه جدید موجود است!",
-                "message-finished": "آیا می خواهید اکنون Heroic را مجددا اجرا کنید؟",
-                "title": "Heroic Games Launcher",
+                "message-finished": "آیا می خواهید اکنون MurgaGamesLauncher را مجددا اجرا کنید؟",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "به روز رسانی به پایان رسید",
                 "detailNoAutoupdate": ""
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "آیا از بازنشانی Heroic مطمئن هستید؟ این کار تمام تنظیمات و کش ها را پاک می کند اما بازی های نصب شده شما یا اعتبارهای Epic شما را پاک نمی کند. نسخه های پورتابل (AppImage, WinPortable, ...) نیازمند راه اندازی مجدد دستی پس از آن هستند.",
-                "title": "Reset Heroic"
+                "message": "آیا از بازنشانی MurgaGamesLauncher مطمئن هستید؟ این کار تمام تنظیمات و کش ها را پاک می کند اما بازی های نصب شده شما یا اعتبارهای Epic شما را پاک نمی کند. نسخه های پورتابل (AppImage, WinPortable, ...) نیازمند راه اندازی مجدد دستی پس از آن هستند.",
+                "title": "Reset MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -350,7 +350,7 @@
     "Epic Games": "اپیک گیمز",
     "error": {
         "recovery": "",
-        "version-caption": "Heroic Version",
+        "version-caption": "MurgaGamesLauncher Version",
         "context": {
             "error": "Error",
             "game": "بازی‌ها",
@@ -573,7 +573,7 @@
             "click-to-see-changelog": "برای نمایش تغییرات کلیک کنید",
             "newReleases": "به روزرسانی موجود است!",
             "stable": "پایدار",
-            "version": "Heroic Version"
+            "version": "MurgaGamesLauncher Version"
         },
         "save-sync": {
             "searching": "در حال تلاش برای یافتن پوشه ذخیره صحیح (برای انصراف کیک کنید)"
@@ -717,7 +717,7 @@
         },
         "moved": "انتقال کامل شد",
         "moving": "در حال انتقال بازی",
-        "new-heroic-version": "نسخه جدید Heroic منتشر شد!",
+        "new-heroic-version": "نسخه جدید MurgaGamesLauncher منتشر شد!",
         "refresh": {
             "error": "امکان دریافت نسخه از آپ استریم گیت هاب نیست! بعدا تلاش کنید."
         },
@@ -1301,7 +1301,7 @@
             "name": "ران تایم BattlEye AntiCheat",
             "hint": ""
         },
-        "clear-cache": "پاک کردن کش Heroic",
+        "clear-cache": "پاک کردن کش MurgaGamesLauncher",
         "copiedToClipboard": "در کليپ بورد کپی شد!",
         "copyToClipboard": "کپی کردن همه تنظیمات در کليپ بورد",
         "default_hint": "تغییرات در این قسمت فقط به عنوان مقدار پیش فرض در هنگام نصب بازی ها اعمال می شود. اگر می خواهید تنظیمات بازی نصب شده را تغییر دهید، از دکمه تنظیمات در صفحه بازی استفاده کنید.",
@@ -1341,7 +1341,7 @@
             "importExport": ""
         },
         "open-config-file": "باز کردن فایل پیکربندی",
-        "reset-heroic": "Reset Heroic",
+        "reset-heroic": "Reset MurgaGamesLauncher",
         "saves": {
             "label": "محل ذخیره:",
             "warning": "ویژگی ذخیره های ابری آزمایشی می باشد، لطفا قبل از هنگام سازی از ذخیره های خود نسخه پشتیبان تهیه کنید (در صورتی که مشکلی به وجود آید)",
@@ -1363,7 +1363,7 @@
                 "description": ""
             },
             "title": {
-                "resetHeroic": "Reset Heroic",
+                "resetHeroic": "Reset MurgaGamesLauncher",
                 "clearCache": "",
                 "clearImagesCache": ""
             },
@@ -2168,7 +2168,7 @@
             "pick-file": ""
         },
         "summaryValue": "مقدار",
-        "version": "Heroic Version",
+        "version": "MurgaGamesLauncher Version",
         "wine-versions": "نسخه Wine",
         "step7": {
             "applying": "",
