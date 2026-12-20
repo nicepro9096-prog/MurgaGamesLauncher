@@ -14,7 +14,7 @@ const meta = {
     docs: {
       description: {
         component:
-          'The recovery screen shown when the library fails to load. It offers the three escape hatches: refresh, clear the cache, reset Heroic.'
+          'The recovery screen shown when the library fails to load. It offers the three escape hatches: refresh, clear the cache, reset MurgaGamesLauncher.'
       }
     }
   }
@@ -32,10 +32,10 @@ export const OffersRecoveryActions: Story = {
       canvas.getByRole('button', { name: /Refresh Library/i })
     ).toBeInTheDocument()
     await expect(
-      canvas.getByRole('button', { name: /Clear Heroic Cache/i })
+      canvas.getByRole('button', { name: /Clear MurgaGamesLauncher cache/i })
     ).toBeInTheDocument()
     await expect(
-      canvas.getByRole('button', { name: /Reset Heroic/i })
+      canvas.getByRole('button', { name: /Reset MurgaGamesLauncher/i })
     ).toBeInTheDocument()
   }
 }

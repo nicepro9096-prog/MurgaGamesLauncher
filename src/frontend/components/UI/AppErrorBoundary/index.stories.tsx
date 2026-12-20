@@ -42,7 +42,7 @@ export const Shell: Story = {
       canvas.getByRole('heading', { name: /Something went wrong/i })
     ).toBeInTheDocument()
     await expect(
-      canvas.getByRole('button', { name: /Reload Heroic/i })
+      canvas.getByRole('button', { name: /Reload MurgaGamesLauncher/i })
     ).toBeInTheDocument()
     await expect(
       canvas.getByRole('button', { name: /Copy error report/i })
@@ -71,7 +71,7 @@ export const Page: Story = {
       canvas.getByRole('button', { name: /Copy error report/i })
     ).toBeInTheDocument()
     await expect(
-      canvas.queryByRole('button', { name: /Reload Heroic/i })
+      canvas.queryByRole('button', { name: /Reload MurgaGamesLauncher/i })
     ).not.toBeInTheDocument()
 
     const trigger = canvas.getByRole('button', { name: /More actions/i })
