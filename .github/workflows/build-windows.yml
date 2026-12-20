@@ -6,9 +6,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # TEMPORARY: validate this workflow before it lands on main.
-  pull_request:
-    branches: [main]
 
 permissions:
   contents: read
