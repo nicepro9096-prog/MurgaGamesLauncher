@@ -40,6 +40,8 @@ async function setPresence() {
     }
 
     const payload: PresencePayload = {
+      // Reported to GOG's presence API. Kept as the upstream identifier: GOG
+      // matches this value, so renaming it would break GOG presence/playtime.
       application_type: 'Heroic Games Launcher',
       force_update: false,
       presence: 'online',

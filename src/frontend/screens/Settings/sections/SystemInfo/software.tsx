@@ -5,6 +5,7 @@ import HeroicIcon from 'frontend/assets/heroic-icon.svg?react'
 
 import type { SystemInformation } from 'backend/utils/systeminfo'
 import { useTranslation } from 'react-i18next'
+import { APP_DISPLAY_NAME } from 'common/branding'
 
 interface Props {
   software: SystemInformation['softwareInUse']
@@ -23,7 +24,7 @@ function SoftwareInfo({ software }: Props) {
   } = software
 
   const rows = [
-    { key: 'Heroic', value: heroicVersion },
+    { key: APP_DISPLAY_NAME, value: heroicVersion },
     { key: 'Legendary', value: legendaryVersion },
     { key: 'Gogdl', value: gogdlVersion },
     { key: 'Comet', value: cometVersion },

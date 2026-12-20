@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroicのキャッシュを消去しました。",
+            "message": "MurgaGamesLauncherのキャッシュを消去しました。",
             "title": "キャッシュが消去されました"
         },
         "choose": "選択",
@@ -141,8 +141,8 @@
                 "changelog": "変更履歴を開く",
                 "detail": "バックグラウンドでアップデートをダウンロードしますか?",
                 "message": "新しいバージョンが利用可能になりました!",
-                "message-finished": "今すぐHeroicを再起動しますか?",
-                "title": "Heroicゲームランチャー",
+                "message-finished": "今すぐMurgaGamesLauncherを再起動しますか?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "アップデートが完了しました",
                 "detailNoAutoupdate": "お使いのパッケージ形式では、自動更新はサポートされていません。パッケージマネージャーを使用して更新してください。"
             }
@@ -160,8 +160,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Heroicをリセットしてもよろしいですか? この操作により、すべての設定とキャッシュが削除されますが、インストールされているゲームやEpic認証情報は削除されません。Heroicのポータブル版（AppImage、WinPortableなど）は、後で手動で再起動する必要があります。",
-                "title": "Heroicをリセット"
+                "message": "MurgaGamesLauncherをリセットしてもよろしいですか? この操作により、すべての設定とキャッシュが削除されますが、インストールされているゲームやEpic認証情報は削除されません。MurgaGamesLauncherのポータブル版（AppImage、WinPortableなど）は、後で手動で再起動する必要があります。",
+                "title": "MurgaGamesLauncherをリセット"
             }
         },
         "runexe": {
@@ -351,7 +351,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Heroicバージョン",
+        "version-caption": "MurgaGamesLauncherバージョン",
         "context": {
             "error": "Error",
             "game": "ゲーム",
@@ -537,7 +537,7 @@
         "content": {
             "downloadManager": "現在および過去のダウンロードを表示します。",
             "library": "所有しているすべてのゲームを表示します。",
-            "settingsDefault": "Heroicのすべての設定とゲームのデフォルト設定を表示します。",
+            "settingsDefault": "MurgaGamesLauncherのすべての設定とゲームのデフォルト設定を表示します。",
             "accessibility": "アクセシビリティの設定を表示します。",
             "customThemesPath": "Wikiをご覧ください。",
             "defaultInstallPath": "これは、ゲームのインストール時にあらかじめ選択されているデフォルトのパスです。",
@@ -575,7 +575,7 @@
             "click-to-see-changelog": "クリックして変更履歴を表示",
             "newReleases": "アップデートが利用可能です!",
             "stable": "安定版",
-            "version": "Heroicバージョン"
+            "version": "MurgaGamesLauncherバージョン"
         },
         "save-sync": {
             "searching": "正しいセーブデータフォルダの検出試行中（クリックしてキャンセル）"
@@ -719,7 +719,7 @@
         },
         "moved": "移動が完了されました",
         "moving": "ゲームを移動中",
-        "new-heroic-version": "新しいHeroicバージョンがリリースされました!",
+        "new-heroic-version": "新しいMurgaGamesLauncherバージョンがリリースされました!",
         "refresh": {
             "error": "おそらくGitHub APIの制限のため、アップストリームからリリースを取得できませんでした! しばらく待ってからもう一度お試しください。"
         },
@@ -945,7 +945,7 @@
             },
             "descriptiveNames": {
                 "game-log": "{{gameTitle}}のゲームログ",
-                "heroic": "一般のHeroicログ",
+                "heroic": "一般のMurgaGamesLauncherログ",
                 "gog": "GOGログ",
                 "legendary": "Epic Games / Legendaryログ",
                 "nile": "Amazon / Nileログ",
@@ -1311,7 +1311,7 @@
             "name": "BattlEyeアンチチートランタイム",
             "hint": ""
         },
-        "clear-cache": "Heroicのキャッシュを消去",
+        "clear-cache": "MurgaGamesLauncherのキャッシュを消去",
         "copiedToClipboard": "クリップボードにコピーしました!",
         "copyToClipboard": "すべての設定をクリップボードにコピー",
         "default_hint": "このセクションの変更は、ゲームのインストール時のデフォルト値としてのみ適用されます。すでにインストールされているゲームの設定を変更したい場合は、ゲームページの設定ボタンを使用してください。",
@@ -1351,7 +1351,7 @@
             "importExport": ""
         },
         "open-config-file": "構成ファイルを開く",
-        "reset-heroic": "Heroicをリセット",
+        "reset-heroic": "MurgaGamesLauncherをリセット",
         "saves": {
             "label": "Save Location:",
             "warning": "クラウドセーブ機能は実験的な機能です。同期する前にセーブデータをバックアップしてください（何か問題が発生した場合に備えて）",
@@ -1396,7 +1396,7 @@
         "advanced": {
             "details": "詳細",
             "title": {
-                "resetHeroic": "Reset Heroic",
+                "resetHeroic": "Reset MurgaGamesLauncher",
                 "clearCache": "キャッシュクリア",
                 "clearImagesCache": ""
             },
@@ -1740,7 +1740,7 @@
             "settings": "Heroicの設定、ゲームのデフォルト設定、ログの確認などを行います。",
             "stores": "Epic、GOG、Amazonなどのさまざまなストアでゲームを閲覧して購入できます。",
             "welcome": {
-                "intro": "Heroic へようこそ! このサイドバーには、アプリを探索するためのすべてのナビゲーションオプションが含まれています。",
+                "intro": "MurgaGamesLauncher へようこそ! このサイドバーには、アプリを探索するためのすべてのナビゲーションオプションが含まれています。",
                 "title": "サイドバーナビゲーション"
             },
             "wine": "LinuxまたはmacOSで Windowsゲームを実行するための Wine/Proton/GPTK の新しいバージョンの管理やダウンロードができます。",
@@ -1750,7 +1750,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Heroicへようこそ！",
+            "welcomeTitle": "MurgaGamesLauncherへようこそ！",
             "generalTitle": "一般"
         },
         "startTour": "ツアーを開始",
@@ -2212,7 +2212,7 @@
             "pick-file": ""
         },
         "summaryValue": "値",
-        "version": "Heroicバージョン",
+        "version": "MurgaGamesLauncherバージョン",
         "wine-versions": "Wineバージョン",
         "step7": {
             "applying": "",

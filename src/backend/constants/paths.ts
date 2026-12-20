@@ -1,5 +1,5 @@
 import { app } from 'electron'
-import { mkdirSync } from 'graceful-fs'
+import { existsSync, mkdirSync } from 'graceful-fs'
 import { homedir } from 'os'
 import { join, resolve } from 'path'
 import { env } from 'process'
@@ -35,9 +35,36 @@ if (process.env.CI === 'e2e') {
   }
 }
 
+// MurgaGamesLauncher is a rebrand of Heroic Games Launcher, but it deliberately
+// keeps using Heroic's data folders. Electron derives the `userData` path from
+// the app name, and that folder holds the GOG/itch.io/Amazon store sessions,
+// sideloaded games, game overrides, window state and the localStorage used for
+// themes. Pin it to the historical location so upgrading from Heroic (or from
+// an older MurgaGamesLauncher build) doesn't log users out or reset their
+// settings.
+const legacyUserDataFolders = [
+  join(configFolder, 'heroic'),
+  // Packaged Heroic builds used the product name for this path, which is a
+  // different folder on case-sensitive filesystems (Linux/macOS).
+  join(configFolder, 'Heroic')
+]
+if (
+  process.env.NODE_ENV !== 'test' &&
+  process.env.CI !== 'e2e' &&
+  typeof app.setPath === 'function'
+) {
+  const userDataFolder =
+    legacyUserDataFolders.find((folder) => existsSync(folder)) ??
+    legacyUserDataFolders[0]
+  app.setPath('userData', userDataFolder)
+}
+
 export const flatpakHome = env.XDG_DATA_HOME?.replace('/data', '') || homedir()
 export const userHome = homedir()
 
+// The folder names below are part of the on-disk format and are intentionally
+// not rebranded, otherwise existing configs, themes and game installs would be
+// lost.
 export const appFolder = join(configFolder, 'heroic')
 export const userDataPath = app.getPath('userData')
 export const toolsPath = join(appFolder, 'tools')

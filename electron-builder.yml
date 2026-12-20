@@ -1,5 +1,5 @@
-appId: com.heroicgameslauncher.hgl
-productName: Heroic
+appId: com.murgagames.launcher
+productName: MurgaGamesLauncher
 files:
   - build/**/*
   - node_modules/**/*
@@ -22,8 +22,10 @@ toolsets:
   # Static AppImage toolset: fuse3 runtime, no libfuse2 dependency.
   appimage: '1.0.3'
 
+# The scheme stays `heroic` on purpose: existing shortcuts and the
+# Epic/GOG/itch.io login redirects rely on it.
 protocols:
-  - name: heroic
+  - name: MurgaGamesLauncher
     schemes:
       - heroic
 
@@ -32,6 +34,7 @@ win:
   icon: build/win_icon.ico
   target:
     - nsis
+    - portable
   files:
     - build/bin/${arch}/win32/*
     - build/bin/x64/win32/nile.exe
@@ -74,7 +77,7 @@ linux:
   icon: build/icons
   desktop:
     entry:
-      Name: Heroic Games Launcher
+      Name: MurgaGamesLauncher
       Comment[de]: Ein OSS-Spielelauncher für GOG, Epic Games und Amazon Games
       Comment[pl]: Otwartoźródłowy launcher dla GOG, Epic Games i Amazon Games
       Comment[fr]: Un lanceur de jeux open source pour GOG, Epic Games et Amazon Games

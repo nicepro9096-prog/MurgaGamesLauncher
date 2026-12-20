@@ -4,6 +4,7 @@ import ContextProvider from 'frontend/state/ContextProvider'
 import { ChangelogModal } from '../../../ChangelogModal'
 import TourButton from 'frontend/components/Tour/TourButton'
 import { SIDEBAR_TOUR_ID } from '../SidebarTour'
+import { APP_DISPLAY_NAME } from 'common/branding'
 import './index.scss'
 
 type Release = {
@@ -93,7 +94,9 @@ export default React.memo(function HeroicVersion() {
           }}
         >
           <span className="heroicVersion__title">
-            <span>{t('info.heroic.version', 'Heroic version')}: </span>
+            <span>
+              {t('info.heroic.version', `${APP_DISPLAY_NAME} version`)}:{' '}
+            </span>
           </span>
           <strong>{version}</strong>
         </span>

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Cache Heroic golit.",
+            "message": "Cache MurgaGamesLauncher golit.",
             "title": "Cache golit"
         },
         "choose": "Alege",
@@ -140,8 +140,8 @@
                 "changelog": "Deschideți jurnalul de modificări",
                 "detail": "Doriți să descărcați actualizarea în fundal?",
                 "message": "Există o nouă versiune disponibilă!",
-                "message-finished": "Doriți să reporniți Heroic acum?",
-                "title": "Lansatorul de jocuri eroice",
+                "message-finished": "Doriți să reporniți MurgaGamesLauncher acum?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Actualizare Finalizată",
                 "detailNoAutoupdate": "Update-urile automate nu sunt suportate pentru acest format de pachet. Te rugăm să folosesti managerul tău de pachete pentru acest update."
             }
@@ -159,7 +159,7 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Sigur doriți să resetați Heroic? Acest lucru va elimina toate setările și stocarea în cache, dar nu va elimina jocurile dvs. instalate sau acreditările Epic. Versiunile portabile (AppImage, WinPortable, ...) ale Heroic trebuiesc restartate manual după aceea.",
+                "message": "Sigur doriți să resetați MurgaGamesLauncher? Acest lucru va elimina toate setările și stocarea în cache, dar nu va elimina jocurile dvs. instalate sau acreditările Epic. Versiunile portabile (AppImage, WinPortable, ...) ale MurgaGamesLauncher trebuiesc restartate manual după aceea.",
                 "title": "Resetează eroic"
             }
         },
@@ -526,7 +526,7 @@
             "downloadManager": "Arată descărcările actuale și din trecut",
             "library": "Arată toate jocurile deținute.",
             "login": "Conectați-vă la diferitele magazine.",
-            "settingsDefault": "Arată toate setările Heroic și cele implicite pentru jocuri.",
+            "settingsDefault": "Arată toate setările MurgaGamesLauncher și cele implicite pentru jocuri.",
             "settingsGame": "Arată toate setările pentru un joc.",
             "wineManager": "Instalează diferite versiuni pentru Wine, Proton, Crossover, etc."
         },

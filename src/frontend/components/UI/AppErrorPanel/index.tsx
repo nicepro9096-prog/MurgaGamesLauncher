@@ -18,10 +18,10 @@ import Icon from '../Icon'
 import Panel from '../Panel'
 import { isLogTooLarge } from '../AppErrorBoundary/logReport'
 import { scrubSensitive } from './scrub'
+import { APP_DISPLAY_NAME, APP_ISSUES_URL } from 'common/branding'
 import './index.css'
 
-const GITHUB_NEW_ISSUE_URL =
-  'https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/issues/new?template=bug_report.yaml'
+const GITHUB_NEW_ISSUE_URL = APP_ISSUES_URL
 const LOG_TAIL_LINES = 80
 
 export type AppErrorPanelVariant = 'page' | 'shell' | 'inline'
@@ -409,14 +409,14 @@ export default function AppErrorPanel({
     (log: string, systemInfo: string) =>
       scrubSensitive(
         [
-          '=== Heroic Games Launcher error report ===',
+          `=== ${APP_DISPLAY_NAME} error report ===`,
           '',
           technicalDetails,
           '',
           '=== System information ===',
           systemInfo || '(unavailable)',
           '',
-          '=== Heroic log ===',
+          `=== ${APP_DISPLAY_NAME} log ===`,
           log.trim() || '(no log file found)'
         ].join('\n')
       ),
@@ -440,7 +440,7 @@ export default function AppErrorPanel({
             )
           : t(
               'error.report-copied-no-log',
-              'Error report copied, without the Heroic log (none was found).'
+              `Error report copied, without the ${APP_DISPLAY_NAME} log (none was found).`
             )
       })
     } catch {
@@ -685,7 +685,7 @@ export default function AppErrorPanel({
 
         {variant === 'page' && heroicVersion && (
           <p className="AppError__caption">
-            {t('error.version-caption', 'Heroic {{version}}', {
+            {t('error.version-caption', `${APP_DISPLAY_NAME} {{version}}`, {
               version: heroicVersion
             })}
           </p>

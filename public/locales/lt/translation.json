@@ -142,8 +142,8 @@
                 "title-finished": "Atnaujinimas baigtas",
                 "detail": "Ar Jūs norite atsisiųsti atnaujinimą fone?",
                 "message": "Yra nauja pasiekiama versija!",
-                "message-finished": "Ar norite perleisti „Heroic“ dabar?",
-                "title": "„Heroic“ žaidimų paleidiklis/-ė",
+                "message-finished": "Ar norite perleisti „MurgaGamesLauncher“ dabar?",
+                "title": "MurgaGamesLauncher",
                 "detailNoAutoupdate": "Automatiniai atnaujinimai nėra palaikomi Jūsų pakavimo formatui. Prašome naudoti paketų tvarkytuvą, kad atnaujintumėte."
             }
         },
@@ -164,7 +164,7 @@
             }
         },
         "cache-cleared": {
-            "message": "„Heroic“ talpykla/podėlis išvalyta/-s.",
+            "message": "„MurgaGamesLauncher“ talpykla/podėlis išvalyta/-s.",
             "title": "Talpykla/Podėlis išvalyta/-s"
         },
         "changelog": "Keitinių žurnãlas",
@@ -175,8 +175,8 @@
         "customWine": "Pasirinkti „Wine“ ar „Proton“ dvejetainę",
         "reset-heroic": {
             "question": {
-                "title": "Atstatyti „Heroic“",
-                "message": "Ar Jūs tikrai norite atstatyti „Heroic“? Šis pašalins visus/-as nustatymus ir talpyklas/podėlius, bet nepašalins Jūsų įdiegtų žaidimų ar Jūsų „Epic“ kredencialų. Perkeliamos „Heroic“ versijos („AppImage“, „WinPortable“ ir t.t.) turi būti paleidžiamos iš naujo rankiniu būdu po vėliau."
+                "title": "Atstatyti „MurgaGamesLauncher“",
+                "message": "Ar Jūs tikrai norite atstatyti „MurgaGamesLauncher“? Šis pašalins visus/-as nustatymus ir talpyklas/podėlius, bet nepašalins Jūsų įdiegtų žaidimų ar Jūsų „Epic“ kredencialų. Perkeliamos „MurgaGamesLauncher“ versijos („AppImage“, „WinPortable“ ir t.t.) turi būti paleidžiamos iš naujo rankiniu būdu po vėliau."
             }
         },
         "cancel": "Atšaukti",
@@ -247,7 +247,7 @@
             "move": "Klaida perkeliant žaidimą",
             "reparing": "Klaida taisant"
         },
-        "new-heroic-version": "Nauja „Heroic“ versija buvo išleista!",
+        "new-heroic-version": "Nauja „MurgaGamesLauncher“ versija buvo išleista!",
         "refresh": {
             "error": "Nepavyko gauti leidinių iš išsiunčiamo srauto, galbūt dėl „Github API“ ribojimų! Pabandykite dar kartą vėlesniu laiku."
         },
@@ -418,7 +418,7 @@
             "accessibility": "Rodo prieinamumo nustatymus.",
             "downloadManager": "Rodo dabartinius ir buvusius atsisiuntimus.",
             "login": "Prisijungti prie kitų parduotuvių.",
-            "settingsDefault": "Rodo visus „Heroic“ nustatymus ir numatytąsias parinktis žaidimams.",
+            "settingsDefault": "Rodo visus „MurgaGamesLauncher“ nustatymus ir numatytąsias parinktis žaidimams.",
             "wineManager": "Įdiegia skirtingas „Wine“, „Proton“, „Crossover“ ir pan. versijas.",
             "customThemesPath": "Peržiūrėkite mūsų žinių aiškinamąjį puslapį.",
             "defaultInstallPath": "Šis yra numatytasis kelias, jau parinktas, kai įdiegiami žaidimai.",
@@ -502,7 +502,7 @@
         "version": "„Wine“ versija",
         "heroic": {
             "stable": "Stabilus",
-            "version": "„Heroic“ versija",
+            "version": "„MurgaGamesLauncher“ versija",
             "beta": "„Beta“",
             "newReleases": "Pasiekiamas atnaujinimas!",
             "click-to-see-changelog": "Spauskite, norint peržiūrėti keitinių žurnalą"
@@ -650,7 +650,7 @@
             "descriptiveNames": {
                 "game-log": "„{{gameTitle}}“ žaidimo žurnalas",
                 "gog": "„GOG“ žurnalas",
-                "heroic": "Bendras „Heroic“ žurnalas",
+                "heroic": "Bendras „MurgaGamesLauncher“ žurnalas",
                 "legendary": "„Epic Games“ / „Legendary“ žurnalas",
                 "nile": "„Amazon“ / „Nile“ žurnalas",
                 "zoom": "„Zoom“ žurnalas",
@@ -1022,7 +1022,7 @@
             },
             "title": {
                 "clearCache": "Išvalyti talpyklą/podėlį",
-                "resetHeroic": "Atstatyti „Heroic“",
+                "resetHeroic": "Atstatyti „MurgaGamesLauncher“",
                 "clearImagesCache": ""
             },
             "resetHeroic": {
@@ -1091,7 +1091,7 @@
             "hint": ""
         },
         "open-config-file": "Atidaryti konfigūracijos failą",
-        "clear-cache": "Išvalyti „Heroic“ talpyklą/podėlį",
+        "clear-cache": "Išvalyti „MurgaGamesLauncher“ talpyklą/podėlį",
         "gamescope": {
             "searchMsg": "Ieškoma „gamescope“ vykdomojo."
         },
@@ -1106,7 +1106,7 @@
         "offline": {
             "warning": "Šis žaidimas nurodomai nepalaiko neprisijungusią veikseną, įjunkite šį savo nuožiūrą. Žaidimas gali neveikti."
         },
-        "reset-heroic": "Atstatyti „Heroic“",
+        "reset-heroic": "Atstatyti „MurgaGamesLauncher“",
         "saves": {
             "warning": "Debesijos išsaugojimo funkcija yra „Beta“ stadijoje, prašome atlikti atsargines kopijas savo išsaugojimų prieš sinchronizuojant (tuo atveju, jeigu įvyktu kažkas blogai)",
             "not_supported": "Šis žaidimas nepalaiko debesijos išsaugojimų.",
@@ -1492,7 +1492,7 @@
     },
     "error": {
         "recovery": "",
-        "version-caption": "„Heroic“ versija",
+        "version-caption": "„MurgaGamesLauncher“ versija",
         "context": {
             "error": "Klaida",
             "store": "Parduotuvė",
@@ -1646,7 +1646,7 @@
         "sidebar": {
             "welcome": {
                 "title": "Šoninės juostos navigacija",
-                "intro": "Sveiki į – „Heroic“! Ši šoninė juosta sudaro visas naršymo parinktis, siekiant naršyti programą."
+                "intro": "Sveiki į – „MurgaGamesLauncher“! Ši šoninė juosta sudaro visas naršymo parinktis, siekiant naršyti programą."
             },
             "quit": "Išeikite iš programos saugiai.",
             "docs": "Persiskaitykite dokumentaciją dėl „Heroic“ naudojimo.",
@@ -1664,7 +1664,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Sveiki atvykę į „Heroic“!",
+            "welcomeTitle": "Sveiki atvykę į „MurgaGamesLauncher“!",
             "generalTitle": "Bendri"
         },
         "library": {
@@ -2148,7 +2148,7 @@
             "pick-file": ""
         },
         "summaryValue": "Reikšmė",
-        "version": "„Heroic“ versija",
+        "version": "„MurgaGamesLauncher“ versija",
         "wine-versions": "„Wine“ versija",
         "step7": {
             "applying": "",

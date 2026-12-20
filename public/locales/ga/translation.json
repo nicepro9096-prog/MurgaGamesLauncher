@@ -57,7 +57,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Glanadh an taisce Heroic.",
+            "message": "Glanadh an taisce MurgaGamesLauncher.",
             "title": "Glanadh an taisce"
         },
         "changelog": "Log Athruithe",
@@ -148,8 +148,8 @@
             "update": {
                 "detail": "Ar mhaith leat an nuashonrú a íoslódáil sa chúlra?",
                 "message": "Tá Leagan nua ar fáil!",
-                "message-finished": "Ar mhaith leat Heroic a atosú anois?",
-                "title": "Tosaitheoir Cluichí Heroic",
+                "message-finished": "Ar mhaith leat MurgaGamesLauncher a atosú anois?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Nuashonrú Críochnaithe",
                 "detailNoAutoupdate": "Ní thacaítear le nuashonruithe uathoibríocha le haghaidh formáid do phacáistíochta. Bain úsáid as do bhainisteoir pacáiste le nuashonrú a dhéanamh."
             }
@@ -168,8 +168,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "An bhfuil tú cinnte gur mian leat Heroic a athshocrú? Bainfidh sé seo na Socruithe agus an Taisceadh go léir ach ní bhainfidh sé do chluichí Suiteáilte ná do dhintiúir Epic. Ní mór leaganacha iniompartha (AppImage, WinPortable, ...) de Heroic a atosú de láimh ina dhiaidh sin.",
-                "title": "Athshocraigh Heroic"
+                "message": "An bhfuil tú cinnte gur mian leat MurgaGamesLauncher a athshocrú? Bainfidh sé seo na Socruithe agus an Taisceadh go léir ach ní bhainfidh sé do chluichí Suiteáilte ná do dhintiúir Epic. Ní mór leaganacha iniompartha (AppImage, WinPortable, ...) de MurgaGamesLauncher a atosú de láimh ina dhiaidh sin.",
+                "title": "Athshocraigh MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -281,7 +281,7 @@
             "downloadManager": "Taispeánann sé íoslódálacha reatha agus san am atá thart.",
             "library": "Taispeánann sé na cluichí go léir atá faoi úinéireacht.",
             "login": "Logáil isteach sna siopaí éagsúla.",
-            "settingsDefault": "Taispeánann sé gach socrú de Heroic agus réamhshocruithe do chluichí.",
+            "settingsDefault": "Taispeánann sé gach socrú de MurgaGamesLauncher agus réamhshocruithe do chluichí.",
             "settingsGame": "Taispeáin gach socrú le haghaidh cluiche.",
             "wineManager": "Suiteáil leaganacha éagsúla de Wine, Proton, Crossover, etc."
         },
@@ -487,7 +487,7 @@
             "descriptiveNames": {
                 "game-log": "Log cluiche {{gameTitle}}",
                 "gog": "Log GOG",
-                "heroic": "Log Heroic Ginearálta",
+                "heroic": "Log MurgaGamesLauncher Ginearálta",
                 "legendary": "Cluichí Epic / Logáil Finscéalta",
                 "nile": "Log Amazon / Níle",
                 "zoom": "Log súmáil",
@@ -674,7 +674,7 @@
         "esync-description": "Sioncrónú oidhreachta eventfd, nach n-úsáidtear ach ag leaganacha níos sine de Proton/Wine",
         "enableFSRHack-description": "Scálú suas scáileáin iomláin d’imreoirí DirectX (X11 amháin)",
         "offlinemode-description": "Seol an cluiche seo gan nascadh leis an siopa",
-        "checkForUpdatesOnStartup-description": "Cuardaigh leagan nua de Heroic gach uair a osclaítear an aip",
+        "checkForUpdatesOnStartup-description": "Cuardaigh leagan nua de MurgaGamesLauncher gach uair a osclaítear an aip",
         "disableUMU-description": "Seol Proton go díreach in áit dul tríd an seolaitheoir umu",
         "gamemode-description": "Iarr ar an gcóras tosaíocht a thabhairt don chluiche fad is atá sé ag rith",
         "alt-aurelia-bin": "Roghnaigh Binary Malartach Níle",
@@ -944,7 +944,7 @@
     },
     "Epic Games": "Epic Games",
     "error": {
-        "recovery": "De ghnáth, réitíonn sé sin an fhadhb má dhéantar an leabharlann a athnuachan. Mura n-oibríonn sé sin, is iad na chéad chéimeanna eile ná an taisce a ghlanadh nó Heroic a athshocrú.",
+        "recovery": "De ghnáth, réitíonn sé sin an fhadhb má dhéantar an leabharlann a athnuachan. Mura n-oibríonn sé sin, is iad na chéad chéimeanna eile ná an taisce a ghlanadh nó MurgaGamesLauncher a athshocrú.",
         "back-to-library": "Ar ais chuig an Leabharlann",
         "preparing-report": "Ag ullmhú…",
         "context": {
@@ -962,7 +962,7 @@
             "title": "Níl eolas suiteála ar fáil",
             "try-again": "Déan iarracht arís"
         },
-        "reload": "Athlódáil Heroic",
+        "reload": "Athlódáil MurgaGamesLauncher",
         "more-actions": "Tuilleadh gníomhartha",
         "unknown-runner": "Ruitheoir anaithnid",
         "report-downloaded": "Tuairisc earráide íoslódáilte. Ceangail í le do cheist ar GitHub.",
@@ -971,21 +971,21 @@
         "report-copied": "Cóipeáladh an tuairisc earráide. Greamaigh í i d’eisiúint ar GitHub.",
         "copy-failed": "Níorbh fhéidir cóipeáil. Bain triail as arís, nó oscail an fillteán logaí.",
         "reset-heroic": {
-            "message": "Baineann 'Athshocraigh Heroic' socruithe Heroic agus cumraíochtaí ar leith do gach cluiche amach, agus ansin atosaíonn sé an aip. Coinnítear cluichí atá suiteáilte, réimíreanna cluichí, comhaid a íoslódáladh, agus sonraí logála isteach do shiopaí."
+            "message": "Baineann 'Athshocraigh MurgaGamesLauncher' socruithe MurgaGamesLauncher agus cumraíochtaí ar leith do gach cluiche amach, agus ansin atosaíonn sé an aip. Coinnítear cluichí atá suiteáilte, réimíreanna cluichí, comhaid a íoslódáladh, agus sonraí logála isteach do shiopaí."
         },
         "copy-report": "Cóipeáil tuairisc earráide",
         "unknown-game": "Cluiche anaithnid",
         "boundary": {
-            "subtitle": "Níorbh fhéidir le Heroic an scáileán seo a luchtú go hiomlán. De ghnáth, réitíonn athluchtú an fhadhb.",
+            "subtitle": "Níorbh fhéidir le MurgaGamesLauncher an scáileán seo a luchtú go hiomlán. De ghnáth, réitíonn athluchtú an fhadhb.",
             "title": "Chuaigh rud éigin mícheart"
         },
         "page": {
-            "subtitle": "Tá an chuid eile de Heroic fós ag obair. Téigh ar ais chuig do leabharlann, nó bain triail as an leathanach seo arís.",
+            "subtitle": "Tá an chuid eile de MurgaGamesLauncher fós ag obair. Téigh ar ais chuig do leabharlann, nó bain triail as an leathanach seo arís.",
             "title": "Níorbh fhéidir an leathanach seo a luchtú"
         },
         "report-download-failed": "Níorbh fhéidir an tuairisc a íoslódáil. Bain triail as arís.",
         "open-log-folder": "Oscail an fillteán logaí",
-        "report-copied-no-log": "Tuairisc earráide cóipeáilte, gan logchomhad Heroic (níor aimsíodh ceann ar bith).",
+        "report-copied-no-log": "Tuairisc earráide cóipeáilte, gan logchomhad MurgaGamesLauncher (níor aimsíodh ceann ar bith).",
         "technical-details": "Sonraí teicniúla",
         "unknown-store": "Siopa anaithnid",
         "show-full-message": "Taispeáin an teachtaireacht iomlán",
@@ -1072,7 +1072,7 @@
             "click-to-see-changelog": "Cliceáil chun loga athruithe a fheiceáil",
             "newReleases": "Nuashonrú ar Fáil!",
             "stable": "Cobhsaí",
-            "version": "Leagan Heroic"
+            "version": "Leagan MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Ag iarraidh an fillteán sábhála ceart a bhrath (cliceáil chun cealú)"
@@ -1213,7 +1213,7 @@
         },
         "moved": "Críochnaithe ag Bogadh",
         "moving": "Cluiche Bogtha",
-        "new-heroic-version": "Scaoileadh leagan nua de Heroic!",
+        "new-heroic-version": "Scaoileadh leagan nua de MurgaGamesLauncher!",
         "refresh": {
             "error": "Níorbh fhéidir eisiúintí a fháil ón sruth suas, b'fhéidir mar gheall ar shrianta API Github! Déan iarracht arís ar ball."
         },
@@ -1344,7 +1344,7 @@
             },
             "title": {
                 "clearCache": "Glan an Taisce",
-                "resetHeroic": "Athshocraigh Heroic",
+                "resetHeroic": "Athshocraigh MurgaGamesLauncher",
                 "clearImagesCache": "Glan an taisce íomhánna"
             },
             "clearImagesCache": {
@@ -1407,7 +1407,7 @@
             "warning": "Ní cheadaíonn an cluiche seo mód as líne go sainráite, mar sin is ar do phriacal féin atá sé seo a chur air. Seans nach n-oibreoidh an cluiche."
         },
         "open-config-file": "Oscail Comhad Cumraíochta",
-        "reset-heroic": "Athshocraigh Heroic",
+        "reset-heroic": "Athshocraigh MurgaGamesLauncher",
         "saves": {
             "gog_linux_native_warning": "Ní thacaíonn cluichí dúchasacha Linux le gné Cloud Saves GOG. Bain úsáid as an leagan Windows ina ionad.",
             "not_supported": "Ní thacaíonn an cluiche seo le Sábhálacha Néal.",
@@ -1493,9 +1493,9 @@
             "games_settings_defaults": "Réamhshocruithe a chuirtear i bhfeidhm ar chluichí nua-shuiteáilte",
             "general": "Cumraigh do shainroghanna seolta",
             "log": "Léigh agus roinn logaí laochúla",
-            "systeminfo": "Do chrua-earraí agus na leaganacha a ritheann Heroic",
+            "systeminfo": "Do chrua-earraí agus na leaganacha a ritheann MurgaGamesLauncher",
             "gamepad": "Nascleanúint rialtóra, crios marbh agus mapáil cnaipí",
-            "importExport": "Cúltaca a dhéanamh de do chumraíocht Heroic nó í a athchóiriú",
+            "importExport": "Cúltaca a dhéanamh de do chumraíocht MurgaGamesLauncher nó í a athchóiriú",
             "runners": "Comhtháthaithe siopa agus roghanna a bhaineann go sonrach le rithneoirí"
         },
         "clear-images-cache": "Glan an taisce íomhánna",
@@ -1614,14 +1614,14 @@
             "stores": "Brabhsáil agus siopaigh cluichí i siopaí éagsúla lena n-áirítear Epic, GOG, agus Amazon.",
             "version": "Cliceáil ar an leagan chun an loga athruithe a léamh; athsheinnfidh an cnaipe leis an gcomhartha ceiste in aice leis an turas seo.",
             "welcome": {
-                "intro": "Fáilte go Heroic! Is í an barra taoibh seo an príomhmhodh nascleanúna agat ar gach scáileán.",
+                "intro": "Fáilte go MurgaGamesLauncher! Is í an barra taoibh seo an príomhmhodh nascleanúna agat ar gach scáileán.",
                 "title": "Nascleanúint Barra Taobh"
             },
             "wine": "Bainistigh nó íoslódáil leagan nua de Wine/Proton/GPTK le haghaidh cluichí Windows a rith ar Linux nó macOS.",
             "communityIntro": "Osclaíonn Community an doiciméadúchán do Heroic, an freastalaí Discord agus an leathanach 'Tacaigh linn'.",
             "general": "Is é Ginearálta an áit a bhfaigheann tú rochtain ar do Leabharlann, Siopaí Cluichí (lena n-áirítear logáil isteach), Margaí, Íoslódálacha, Inrochtaineacht agus Socruithe Laochra, agus Scoir ag an mbun.",
             "versionTitle": "Leagan agus cabhair",
-            "welcomeTitle": "Fáilte go dtí Heroic!",
+            "welcomeTitle": "Fáilte go dtí MurgaGamesLauncher!",
             "communitySectionTitle": "Pobal",
             "generalTitle": "Ginearálta"
         },
@@ -2145,7 +2145,7 @@
             "per-game": "Socruithe an chluiche"
         },
         "summaryValue": "Luach",
-        "version": "Leagan Heroic",
+        "version": "Leagan MurgaGamesLauncher",
         "wine-versions": "Leagan Wine",
         "step7": {
             "applying": "Ag cur cúltaca i bhfeidhm...",

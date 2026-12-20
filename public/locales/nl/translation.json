@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic cache is gewist!",
+            "message": "MurgaGamesLauncher cache is gewist!",
             "title": "Cache gewist"
         },
         "choose": "Selecteer",
@@ -140,8 +140,8 @@
                 "changelog": "Open changelog",
                 "detail": "Do you want to download the update in the background?",
                 "message": "Er is een nieuwe versie beschikbaar!",
-                "message-finished": "Do you want to restart Heroic now?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Do you want to restart MurgaGamesLauncher now?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Updaten Klaar",
                 "detailNoAutoupdate": "Automatiche updates worden niet ondersteund voor jouw verpakkingsformaat. Gebruik a.u.b. jouw package manager om te updaten."
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Are you sure you want to reset Heroic? This will remove all Settings and Caching but won't remove your Installed games or your Epic credentials. Portable versions (AppImage, WinPortable, ...) of heroic needs to be restarted manually afterwards.",
-                "title": "Reset Heroic"
+                "message": "Are you sure you want to reset MurgaGamesLauncher? This will remove all Settings and Caching but won't remove your Installed games or your Epic credentials. Portable versions (AppImage, WinPortable, ...) of heroic needs to be restarted manually afterwards.",
+                "title": "Reset MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -350,7 +350,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Heroic Version",
+        "version-caption": "MurgaGamesLauncher Version",
         "context": {
             "error": "Fout",
             "game": "Spellen",
@@ -523,7 +523,7 @@
             "downloadManager": "Toont huidige en vorige downloads.",
             "library": "Toont alle games in het bezit.",
             "login": "Log in op de verschillende winkels.",
-            "settingsDefault": "Toont alle instellingen van Heroic en standaardwaarden voor games.",
+            "settingsDefault": "Toont alle instellingen van MurgaGamesLauncher en standaardwaarden voor games.",
             "customThemesPath": "Lees onze wiki.",
             "defaultInstallPath": "Dit is het standaard pad dat voorgeselecteerd wordt bij het installeren van games.",
             "settingsGame": "Toon alle instellingen voor een game.",
@@ -573,7 +573,7 @@
             "click-to-see-changelog": "Click to see changelog",
             "newReleases": "Update Available!",
             "stable": "Stable",
-            "version": "Heroic Version"
+            "version": "MurgaGamesLauncher Version"
         },
         "save-sync": {
             "searching": "Trying to detect the correct save folder (click to cancel)"
@@ -717,7 +717,7 @@
         },
         "moved": "Klaar met verplaatsing",
         "moving": "Moving Game",
-        "new-heroic-version": "A new Heroic version was released!",
+        "new-heroic-version": "A new MurgaGamesLauncher version was released!",
         "refresh": {
             "error": "Couldn't fetch releases from upstream, maybe because of Github API restrictions! Try again later."
         },
@@ -944,7 +944,7 @@
             "descriptiveNames": {
                 "game-log": "Game logboek van {{gameTitle}}",
                 "gog": "GOG logboek",
-                "heroic": "Algemene Heroic logboek",
+                "heroic": "Algemene MurgaGamesLauncher logboek",
                 "legendary": "Epic Games / Legendarisch logboek",
                 "nile": "Amazon / Nile logboek",
                 "zoom": "Zoom logboek",
@@ -1306,7 +1306,7 @@
             "name": "BattlEye AntiCheat Runtime",
             "hint": ""
         },
-        "clear-cache": "Heroic-Cache legen",
+        "clear-cache": "MurgaGamesLauncher-Cache legen",
         "copiedToClipboard": "Gekopieerd naar Klembord!",
         "copyToClipboard": "Kopieer Alle Instellingen naar Klembord",
         "default_hint": "Aanpassingen in deze sectie worden alleen als standaardwaarden gebruikt bij het installeren van spellen. Als je de instellingen van een al-geïnstalleerd spel wil aanpassen, kun je de Instellingen knop in de game-pagina gebruiken.",
@@ -1346,7 +1346,7 @@
             "importExport": ""
         },
         "open-config-file": "Open Config Bestand",
-        "reset-heroic": "Reset Heroic",
+        "reset-heroic": "Reset MurgaGamesLauncher",
         "saves": {
             "label": "Save Location:",
             "warning": "Cloud Saves feature is in Beta, please backup your saves before syncing (in case something goes wrong)",
@@ -1368,7 +1368,7 @@
                 "description": ""
             },
             "title": {
-                "resetHeroic": "Heroic Resetten",
+                "resetHeroic": "MurgaGamesLauncher Resetten",
                 "clearCache": "Cache Leegmaken",
                 "clearImagesCache": ""
             },
@@ -1729,7 +1729,7 @@
             "stores": "Zoek en winkel spelletjes in verschillende winkels waaronder Epic, GOG, en Amazon.",
             "version": "Bekijk hier je huidige Heroic versie, klik erop om de laatste changelog te zien en benader deze tour vanuit het hulp-icoontje.",
             "welcome": {
-                "intro": "Welkom bij Heroic! Deze zijbalk bevat alle navigatie-opties om de app te verkennen.",
+                "intro": "Welkom bij MurgaGamesLauncher! Deze zijbalk bevat alle navigatie-opties om de app te verkennen.",
                 "title": "Zijbalk Navigatie"
             },
             "wine": "Beheer of download nieuwe versies van Wine/Proton/GPTK om Windows spellen te spelen op Linux of macOS.",
@@ -1737,7 +1737,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Welkom bij Heroic!",
+            "welcomeTitle": "Welkom bij MurgaGamesLauncher!",
             "generalTitle": "Algemeen"
         },
         "skip": "Overslaan",
@@ -2190,7 +2190,7 @@
             "pick-file": ""
         },
         "summaryValue": "Value",
-        "version": "Heroic Version",
+        "version": "MurgaGamesLauncher Version",
         "wine-versions": "Wine Versie",
         "step7": {
             "applying": "",

@@ -37,7 +37,7 @@ export default function ErrorComponent({ message }: { message: string }) {
                 onClick={() => window.api.clearCache(true)}
                 variant="ghost"
               >
-                {t('settings.clear-cache', 'Clear Heroic cache')}
+                {t('settings.clear-cache', 'Clear MurgaGamesLauncher cache')}
               </Button>
               <Button
                 fullWidth
@@ -45,13 +45,13 @@ export default function ErrorComponent({ message }: { message: string }) {
                 onClick={showResetDialog}
                 variant="danger"
               >
-                {t('settings.reset-heroic', 'Reset Heroic')}
+                {t('settings.reset-heroic', 'Reset MurgaGamesLauncher')}
               </Button>
             </div>
           }
           description={t(
             'error.recovery',
-            'Refreshing the library usually fixes it. Clearing the cache or resetting Heroic are the next steps if it does not.'
+            'Refreshing the library usually fixes it. Clearing the cache or resetting MurgaGamesLauncher are the next steps if it does not.'
           )}
           glyph={HeartCrack}
           title={message}

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic-hurtiglager tømt.",
+            "message": "MurgaGamesLauncher-hurtiglager tømt.",
             "title": "Hurtiglager tømt"
         },
         "choose": "Velg",
@@ -143,8 +143,8 @@
                 "changelog": "Åpne endringslogg",
                 "detail": "Vil du laste ned oppdateringen i bakgrunnen?",
                 "message": "Det er en ny versjon tilgjengelig!",
-                "message-finished": "Vil du starte Heroic på nytt nå?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Vil du starte MurgaGamesLauncher på nytt nå?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Oppgradering fullført",
                 "detailNoAutoupdate": "Automatiske oppdateringer støttes ikke for pakkeformatet ditt. Bruk pakkehåndteringsprogrammet ditt for å oppdatere."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Er du sikker på at du vil tilbakestille Heroic? Dette vil fjerne alle innstillinger og hurtigbufring, men vil ikke fjerne de installerte spillene dine eller Epic-legitimasjonen din. De portable versjonene av Heroic (AppImage, WinPortable, osv.) må startes på nytt manuelt i etterkant av dette.",
-                "title": "Tilbakestill Heroic"
+                "message": "Er du sikker på at du vil tilbakestille MurgaGamesLauncher? Dette vil fjerne alle innstillinger og hurtigbufring, men vil ikke fjerne de installerte spillene dine eller Epic-legitimasjonen din. De portable versjonene av MurgaGamesLauncher (AppImage, WinPortable, osv.) må startes på nytt manuelt i etterkant av dette.",
+                "title": "Tilbakestill MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -357,7 +357,7 @@
     "error": {
         "recovery": "",
         "back-to-library": "Tilbake til biblioteket",
-        "version-caption": "Heroic-versjon",
+        "version-caption": "MurgaGamesLauncher-versjon",
         "context": {
             "error": "Error",
             "store": "Butikk",
@@ -524,7 +524,7 @@
             "customThemesPath": "Sjekk wikien vår.",
             "library": "Viser alle eide spill.",
             "login": "Logg inn i de forskjellige butikkene.",
-            "settingsDefault": "Viser alle innstillinger for Heroic og standardinnstillinger for spill.",
+            "settingsDefault": "Viser alle innstillinger for MurgaGamesLauncher og standardinnstillinger for spill.",
             "defaultInstallPath": "Dette er standardstien som er forhåndsvalgt når du installerer spill.",
             "settingsGame": "Vis alle innstillinger for et spill.",
             "wineManager": "Installer forskjellige versjoner av Wine, Proton, Crossover, osv."
@@ -579,7 +579,7 @@
             "click-to-see-changelog": "Klikk for å se endringsloggen",
             "newReleases": "Oppdatering tilgjengelig!",
             "stable": "Stabil",
-            "version": "Heroic-versjon"
+            "version": "MurgaGamesLauncher-versjon"
         },
         "save-sync": {
             "searching": "Prøver å finne riktig savemappe (klikk for å avbryte)"
@@ -723,7 +723,7 @@
         },
         "moved": "Flytting fullført",
         "moving": "Flytter spill",
-        "new-heroic-version": "En ny Heroic-versjon ble utgitt!",
+        "new-heroic-version": "En ny MurgaGamesLauncher-versjon ble utgitt!",
         "refresh": {
             "error": "Kunne ikke hente utgivelser fra oppstrøms, kanskje på grunn av Github API-begrensninger! Prøv igjen senere."
         },
@@ -948,7 +948,7 @@
             },
             "descriptiveNames": {
                 "game-log": "Spillogg for {{gameTitle}}",
-                "heroic": "Generell Heroic-logg",
+                "heroic": "Generell MurgaGamesLauncher-logg",
                 "legendary": "Epic Games- / Legendary-logg",
                 "nile": "Amazon- / Nile-logg",
                 "gog": "GOG-logg",
@@ -1313,7 +1313,7 @@
             "name": "BattlEye AntiCheat Runtime",
             "hint": ""
         },
-        "clear-cache": "Tøm Heroic hurtigbuffer",
+        "clear-cache": "Tøm MurgaGamesLauncher hurtigbuffer",
         "copiedToClipboard": "Kopier til utklippstavle",
         "copyToClipboard": "Kopier alle innstillinger til utklippstavlen",
         "default_hint": "Endringer i denne seksjonen gjelder bare som standardverdier når spill installeres. Hvis du vil endre innstillingene til et spill som allerede er installert, bruk «Innstillinger»-knappen fra spillsiden.",
@@ -1353,7 +1353,7 @@
             "importExport": ""
         },
         "open-config-file": "Åpne konfigurasjonsfil",
-        "reset-heroic": "Tilbakestill Heroic",
+        "reset-heroic": "Tilbakestill MurgaGamesLauncher",
         "saves": {
             "label": "Lagre plassering:",
             "warning": "Skylagringsfunksjonen er i beta, vennligst sikkerhetskopier lagringsfilene dine før synkronisering (i tilfelle noe går galt)",
@@ -1377,7 +1377,7 @@
             "details": "Detaljer",
             "title": {
                 "clearCache": "Tøm hurtigbufferen",
-                "resetHeroic": "Tilbakestill Heroic",
+                "resetHeroic": "Tilbakestill MurgaGamesLauncher",
                 "clearImagesCache": ""
             },
             "resetHeroic": {
@@ -1744,13 +1744,13 @@
             "stores": "Bla gjennom og kjøp spill i flere butikker, inkludert Epic, GOG og Amazon.",
             "version": "Sjekk din nåværende Heroic-versjon, klikk på den for å se siste endringslogg, og få tilgang til denne omvisningen fra hjelpeikonet.",
             "welcome": {
-                "intro": "Velkommen til Heroic! Dette sidefeltet inneholder alle navigasjonsalternativene for å utforske appen.",
+                "intro": "Velkommen til MurgaGamesLauncher! Dette sidefeltet inneholder alle navigasjonsalternativene for å utforske appen.",
                 "title": "Sidefeltsnavigering"
             },
             "wine": "Administrer eller last ned ny versjon av Wine/Proton/GPTK for å kjøre Windows-spill på Linux eller macOS.",
             "communitySectionTitle": "Fellesskap",
             "generalTitle": "Generelle",
-            "welcomeTitle": "Vekommen til Heroic!",
+            "welcomeTitle": "Vekommen til MurgaGamesLauncher!",
             "communityIntro": "",
             "general": "",
             "versionTitle": ""
@@ -2199,7 +2199,7 @@
             "global-settings": "",
             "per-game": ""
         },
-        "version": "Heroic-versjon",
+        "version": "MurgaGamesLauncher-versjon",
         "wine-versions": "Wine-versjon",
         "step7": {
             "applying": "",

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Wyczyszczono pamięć podręczną Heroic.",
+            "message": "Wyczyszczono pamięć podręczną MurgaGamesLauncher.",
             "title": "Wyczyszczono pamięć podręczną"
         },
         "choose": "Wybierz",
@@ -143,8 +143,8 @@
                 "changelog": "Otwórz dziennik zmian",
                 "detail": "Czy chcesz pobrać aktualizację w tle?",
                 "message": "Dostępna jest nowa wersja!",
-                "message-finished": "Czy chcesz teraz uruchomić ponownie Heroic?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Czy chcesz teraz uruchomić ponownie MurgaGamesLauncher?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Aktualizacja zakończona",
                 "detailNoAutoupdate": "Automatyczne aktualizacje nie są wspierane dla twojego formatu pakietów. Użyj swojego menedżera pakietów do aktualizacji."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Czy na pewno chcesz zresetować Heroic? Usunie to wszystkie twoje ustawienia i wyczyści pamięć podręczną, lecz nie usunie zainstalowanych gier i danych logowania Epic. Wersje przenośne (AppImage, WinPortable, ...) muszą później zostać uruchomione ponownie ręcznie.",
-                "title": "Zresetuj Heroic"
+                "message": "Czy na pewno chcesz zresetować MurgaGamesLauncher? Usunie to wszystkie twoje ustawienia i wyczyści pamięć podręczną, lecz nie usunie zainstalowanych gier i danych logowania Epic. Wersje przenośne (AppImage, WinPortable, ...) muszą później zostać uruchomione ponownie ręcznie.",
+                "title": "Zresetuj MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -355,12 +355,12 @@
     },
     "Epic Games": "Epic Games",
     "error": {
-        "recovery": "Zazwyczaj w tej sytuacji pomaga odświeżenie biblioteki. Jeśli to nic nie zmieni, wyczyść pamięć podręczną lub zresetuj Heroic.",
+        "recovery": "Zazwyczaj w tej sytuacji pomaga odświeżenie biblioteki. Jeśli to nic nie zmieni, wyczyść pamięć podręczną lub zresetuj MurgaGamesLauncher.",
         "back-to-library": "Wróć do biblioteki",
         "preparing-report": "Przygotowywanie…",
-        "version-caption": "Heroic {{version}}",
+        "version-caption": "MurgaGamesLauncher {{version}}",
         "boundary": {
-            "subtitle": "Heroic nie mógł dokończyć ładowania tego ekranu. Zazwyczaj przeładowanie strony rozwiązuje ten problem.",
+            "subtitle": "MurgaGamesLauncher nie mógł dokończyć ładowania tego ekranu. Zazwyczaj przeładowanie strony rozwiązuje ten problem.",
             "title": "Coś poszło nie tak"
         },
         "copy-failed": "Nie udało się skopiować. Spróbuj ponownie lub otwórz folder logu.",
@@ -369,12 +369,12 @@
         "more-actions": "Więcej działań",
         "open-log-folder": "Otwórz folder logu",
         "page": {
-            "subtitle": "Pozostałe części Heroic nadal działają. Wróć do swojej biblioteki lub spróbuj załadować tę stronę ponownie.",
+            "subtitle": "Pozostałe części MurgaGamesLauncher nadal działają. Wróć do swojej biblioteki lub spróbuj załadować tę stronę ponownie.",
             "title": "Nie udało się załadować tej strony"
         },
-        "reload": "Przeładuj Heroic",
+        "reload": "Przeładuj MurgaGamesLauncher",
         "report-copied": "Skopiowano raport błędu. Wklej go do swojego zgłoszenia na GitHubie.",
-        "report-copied-no-log": "Skopiowano raport błędu bez logu Heroic (ponieważ nie znaleziono żadnego logu).",
+        "report-copied-no-log": "Skopiowano raport błędu bez logu MurgaGamesLauncher (ponieważ nie znaleziono żadnego logu).",
         "report-download-failed": "Nie udało się pobrać tego raportu. Spróbuj ponownie.",
         "report-downloaded": "Pobrano raport błędu. Załącz go do swojego zgłoszenia na GitHubie.",
         "report-issue": "Zgłoś na GitHubie",
@@ -396,7 +396,7 @@
             "trying-again": "Ponawianie…"
         },
         "reset-heroic": {
-            "message": "Opcja \"Zresetuj Heroic\" usuwa ustawienia Heroic i konfiguracje gier, a następnie ponownie uruchamia aplikację. Zainstalowane gry, ich prefiksy, pobrane pliki i dane logowania pozostaną zachowane."
+            "message": "Opcja \"Zresetuj MurgaGamesLauncher\" usuwa ustawienia MurgaGamesLauncher i konfiguracje gier, a następnie ponownie uruchamia aplikację. Zainstalowane gry, ich prefiksy, pobrane pliki i dane logowania pozostaną zachowane."
         },
         "unknown-game": "Nieznana gra",
         "unknown-runner": "Nieznane środowisko",
@@ -548,7 +548,7 @@
             "customThemesPath": "Sprawdź naszą wiki.",
             "defaultInstallPath": "To jest domyślna ścieżka wybrana podczas instalowania gier.",
             "downloadManager": "Pokazuje obecne i przeszłe pobrania.",
-            "settingsDefault": "Pokazuje wszystkie opcje Heroic i domyślne opcje gier.",
+            "settingsDefault": "Pokazuje wszystkie opcje MurgaGamesLauncher i domyślne opcje gier.",
             "wineManager": "Zainstaluj inne wersje Wine, Protona, Crossover, itp."
         },
         "msync": "Zadaniem Msync jest zmniejszenie narzutu wydajności spowodowanego przez wineserver w grach intensywnie wykorzystujących CPU. Włączenie może podnieść wydajność na obsługiwanych kernelach Linuksa.",
@@ -581,7 +581,7 @@
             "click-to-see-changelog": "Kliknij, aby zobaczyć listę zmian",
             "newReleases": "Dostępna aktualizacja!",
             "stable": "Stabilna",
-            "version": "Wersja Heroic"
+            "version": "Wersja MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Próba wykrycia właściwego folderu z zapisami (kliknij, aby anulować)"
@@ -726,7 +726,7 @@
         },
         "moved": "Przenoszenie zakończone",
         "moving": "Przenoszenie gry",
-        "new-heroic-version": "Pojawiła się nowa wersja Heroic!",
+        "new-heroic-version": "Pojawiła się nowa wersja MurgaGamesLauncher!",
         "refresh": {
             "error": "Nie udało się pobrać nowej wersji, prawdopodobnie z powodu ograniczeń API Githuba! Spróbuj ponownie później."
         },
@@ -953,7 +953,7 @@
             "descriptiveNames": {
                 "game-log": "Plik logu gry {{gameTitle}}",
                 "gog": "Log GOG",
-                "heroic": "Ogólny log Heroic",
+                "heroic": "Ogólny log MurgaGamesLauncher",
                 "legendary": "Log Epic Games / Legendary",
                 "nile": "Log Amazon / Nile",
                 "zoom": "Log Zoom",
@@ -1175,7 +1175,7 @@
         "esync-description": "Przestarzała synchronizacja eventfd, używana tylko przez starsze kompilacje Protona/Wine",
         "enableFSRHack-description": "Pełnoekranowe skalowanie dla gier DirectX (przestarzałe, tylko X11)",
         "offlinemode-description": "Uruchom tę grę bez łączenia się ze sklepem",
-        "checkForUpdatesOnStartup-description": "Sprawdzaj dostępność nowej wersji Heroic po uruchomieniu aplikacji",
+        "checkForUpdatesOnStartup-description": "Sprawdzaj dostępność nowej wersji MurgaGamesLauncher po uruchomieniu aplikacji",
         "disableUMU-description": "Uruchamiaj Protona bezpośrednio, pomijając launcher umu",
         "gamemode-description": "Poproś system o nadanie priorytetu grze, gdy jest uruchomiona",
         "alt-aurelia-bin": "Wybierz alternatywny plik wykonywalny Aurelia",
@@ -1324,7 +1324,7 @@
             "name": "Środowisko BattlEye AntiCheat (przestarzałe)",
             "hint": "Przestarzałe środowisko uruchomieniowe dla gier chronionych przez BattlEye"
         },
-        "clear-cache": "Wyczyść pamięć podręczną Heroic",
+        "clear-cache": "Wyczyść pamięć podręczną MurgaGamesLauncher",
         "copiedToClipboard": "Skopiowano do schowka!",
         "copyToClipboard": "Kopiuj wszystkie ustawienia do schowka",
         "default_hint": "Zmiany w tej sekcji mają zastosowanie jako wartości domyślne tylko podczas instalacji gier. Jeśli chcesz zmienić ustawienia już zainstalowanej gry, użyj przycisku Ustawienia na stronie gry.",
@@ -1364,7 +1364,7 @@
             "gamepad": "Kontroler"
         },
         "open-config-file": "Otwórz plik konfiguracyjny",
-        "reset-heroic": "Zresetuj Heroic",
+        "reset-heroic": "Zresetuj MurgaGamesLauncher",
         "saves": {
             "label": "Lokalizacja zapisów gry:",
             "warning": "Zapisy w chmurze są w fazie Beta, zrób kopię swoich zapisów przed synchronizacją (na wypadek niepowodzenia)",
@@ -1422,7 +1422,7 @@
             },
             "details": "Szczegóły",
             "title": {
-                "resetHeroic": "Zresetuj Heroic",
+                "resetHeroic": "Zresetuj MurgaGamesLauncher",
                 "clearCache": "Wyczyść pamięć podręczną",
                 "clearImagesCache": "Wyczyść pamięć podręczną obrazów"
             },
@@ -1490,9 +1490,9 @@
             "advanced": "Zachowanie, funkcje eksperymentalne i konserwacja",
             "games_settings_defaults": "Ustawienia stosowane dla nowo instalowanych gier",
             "general": "Skonfiguruj swoje preferencje launchera",
-            "log": "Czytaj i udostępnij logi Heroic",
-            "systeminfo": "Twój sprzęt i wersje, na których działa Heroic",
-            "importExport": "Skopiuj lub przywróć swoją konfigurację Heroic",
+            "log": "Czytaj i udostępnij logi MurgaGamesLauncher",
+            "systeminfo": "Twój sprzęt i wersje, na których działa MurgaGamesLauncher",
+            "importExport": "Skopiuj lub przywróć swoją konfigurację MurgaGamesLauncher",
             "runners": "Integracje ze sklepami i opcje dot. konkretnych środowisk",
             "gamepad": "Nawigacja kontrolerem, martwa strefa i mapowanie przycisków"
         },
@@ -1752,14 +1752,14 @@
             "settings": "Dostosuj ustawienia Heroica, domyślne dla gier, sprawdź logi i inne.",
             "version": "Kliknij wersję, aby przeczytać listę zmian; przycisk ze znakiem zapytania obok niej odtworzy ten przewodnik.",
             "welcome": {
-                "intro": "Witamy w Heroic! Ten pasek boczny to Twoja główna nawigacja na każdym ekranie.",
+                "intro": "Witamy w MurgaGamesLauncher! Ten pasek boczny to Twoja główna nawigacja na każdym ekranie.",
                 "title": "Nawigacja na pasku bocznym"
             },
             "wine": "Zarządzaj lub pobierz nowe wersje Wine/Proton/GPTK, aby uruchamiać gry z Windowsa na Linuksie lub macOS.",
             "communityIntro": "Społeczność otwiera dokumentację Heroic, serwer Discorda i stronę Wesprzyj nas.",
             "general": "W menu Główne masz dostęp do swojej biblioteki, sklepów z grami (w tym logowania do nich), promocji, pobrań, ułatwień dostępu i ustawień Heroic, a także znajdującego się na dole przycisku Wyjdź.",
             "versionTitle": "Wersja i pomoc",
-            "welcomeTitle": "Witaj w Heroic",
+            "welcomeTitle": "Witaj w MurgaGamesLauncher",
             "communitySectionTitle": "Społeczność",
             "generalTitle": "Główne"
         },
@@ -2226,7 +2226,7 @@
             "summary": "Podsumowanie"
         },
         "summaryValue": "Wartość",
-        "version": "Wersja Heroic",
+        "version": "Wersja MurgaGamesLauncher",
         "wine-versions": "Wersje Wine",
         "apply": "Zastosuj kopię zapasową",
         "applying": "Stosowanie zmian...",

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic gyorsítótár törölve.",
+            "message": "MurgaGamesLauncher gyorsítótár törölve.",
             "title": "Gyorsítótár törölve"
         },
         "choose": "Kiválasztás",
@@ -144,7 +144,7 @@
                 "detail": "A háttérben töltöd le a frissítést?",
                 "message": "Új verzió érhető el!",
                 "message-finished": "Újraindítod most a Heroicot?",
-                "title": "Heroic Games Launcher",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Frissítés befejezve",
                 "detailNoAutoupdate": "Az automatikus frissítések nem támogatottak a csomag formátumához. Használd a csomagkezelőt a frissítéshez."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Biztos, hogy visszaállítod a Heroicot? Ez törölni fogja a gyorsítótárat és az összes beállítást, de a telepített játékokat vagy az Epic-fiókodat nem. A Heroic hordozható verzióit (AppImage, WinPortable, …) ezután kézileg újra kell indítani.",
-                "title": "Heroic visszaállítása"
+                "message": "Biztos, hogy visszaállítod a Heroicot? Ez törölni fogja a gyorsítótárat és az összes beállítást, de a telepített játékokat vagy az Epic-fiókodat nem. A MurgaGamesLauncher hordozható verzióit (AppImage, WinPortable, …) ezután kézileg újra kell indítani.",
+                "title": "MurgaGamesLauncher visszaállítása"
             }
         },
         "runexe": {
@@ -355,10 +355,10 @@
     },
     "Epic Games": "Epic Games",
     "error": {
-        "recovery": "A könyvtár frissítése általában megoldja a problémát. Ha mégsem, a gyorsítótár törlése vagy a Heroic alaphelyzetbe állítása a következő lépés.",
+        "recovery": "A könyvtár frissítése általában megoldja a problémát. Ha mégsem, a gyorsítótár törlése vagy a MurgaGamesLauncher alaphelyzetbe állítása a következő lépés.",
         "back-to-library": "Vissza a könyvtárhoz",
         "boundary": {
-            "subtitle": "A Heroic nem tudta befejezni a képernyő betöltését. Az újratöltés többnyire megoldja.",
+            "subtitle": "A MurgaGamesLauncher nem tudta befejezni a képernyő betöltését. Az újratöltés többnyire megoldja.",
             "title": "Valami elromlott"
         },
         "copy-failed": "Nem sikerült a másolás. Próbáld újra, vagy nyisd meg a naplómappát.",
@@ -367,20 +367,20 @@
         "more-actions": "További műveletek",
         "open-log-folder": "Naplómappa megnyitása",
         "page": {
-            "subtitle": "A Heroic további része továbbra is működik. Lépj vissza a könyvtárba, vagy próbáld újra ezt a lapot.",
+            "subtitle": "A MurgaGamesLauncher további része továbbra is működik. Lépj vissza a könyvtárba, vagy próbáld újra ezt a lapot.",
             "title": "Nem sikerült az oldal betöltése"
         },
         "preparing-report": "Előkészítés…",
-        "reload": "Heroic újratöltése",
+        "reload": "MurgaGamesLauncher újratöltése",
         "report-copied": "Hibajelentés másolva. Illeszd be a jegyedbe a GitHubon.",
-        "report-copied-no-log": "Hibajelentés másolva, a Heroic naplója nélkül (nem található).",
+        "report-copied-no-log": "Hibajelentés másolva, a MurgaGamesLauncher naplója nélkül (nem található).",
         "report-download-failed": "Nem sikerült a jelentés letöltése. Próbáld újra.",
         "report-downloaded": "Hibajelentés letöltve. Mellékeld a jegyedhez a GitHubon.",
         "report-issue": "Jelentés a GitHubon",
         "retry-page": "Lap újbóli kipróbálása",
         "show-full-message": "Teljes üzenet megjelenítése",
         "technical-details": "Műszaki részletek",
-        "version-caption": "Heroic {{version}}",
+        "version-caption": "MurgaGamesLauncher {{version}}",
         "context": {
             "error": "Hiba",
             "game": "Játékok",
@@ -397,7 +397,7 @@
         },
         "unknown-runner": "Ismeretlen futtató",
         "reset-heroic": {
-            "message": "A Heroic alaphelyzetbe állítása eltávolítja a Heroic beállításait és az egyedi játékbeállításokat, majd újraindítja az alkalmazást. A telepített játékok, a játék-környezetmappák, a letöltött fájlok és az áruházbejelentkezések megmaradnak."
+            "message": "A MurgaGamesLauncher alaphelyzetbe állítása eltávolítja a MurgaGamesLauncher beállításait és az egyedi játékbeállításokat, majd újraindítja az alkalmazást. A telepített játékok, a játék-környezetmappák, a letöltött fájlok és az áruházbejelentkezések megmaradnak."
         },
         "unknown-game": "Ismeretlen játék",
         "unknown-store": "Ismeretlen áruház"
@@ -540,7 +540,7 @@
         },
         "content": {
             "defaultInstallPath": "A játékok telepítésénél előre kiválasztott, alapértelmezett elérési út.",
-            "settingsDefault": "Megjeleníti a Heroic összes beállítását és a játékok alapértelmezéseit.",
+            "settingsDefault": "Megjeleníti a MurgaGamesLauncher összes beállítását és a játékok alapértelmezéseit.",
             "settingsGame": "A játék összes beállításának megjelenítése.",
             "wineManager": "A Wine, Proton, Crossover stb. különböző verzióinak telepítése",
             "accessibility": "Megjeleníti az akadálymentességi beállításokat.",
@@ -579,7 +579,7 @@
             "click-to-see-changelog": "Kattints a változásnapló megnyitásához",
             "newReleases": "Frissítés érhető el!",
             "stable": "Stabil",
-            "version": "Heroic verziója"
+            "version": "MurgaGamesLauncher verziója"
         },
         "save-sync": {
             "searching": "Megfelelő mentési mappa keresése (kattints a megszakításhoz)"
@@ -723,7 +723,7 @@
         },
         "moved": "Áthelyezés befejezve",
         "moving": "Játék áthelyezése",
-        "new-heroic-version": "Egy új Heroic-verzió jelent meg.",
+        "new-heroic-version": "Egy új MurgaGamesLauncher-verzió jelent meg.",
         "refresh": {
             "error": "Nem sikerült lekérni a kiadásokat a forrástól, lehet, hogy a GitHub API-korlátozásai miatt. Próbáld újra később."
         },
@@ -951,7 +951,7 @@
                 "legendary": "Epic Games / Legendary napló",
                 "game-log": "A(z) {{gameTitle}} játéknaplója",
                 "gog": "GOG napló",
-                "heroic": "Általános Heroic napló",
+                "heroic": "Általános MurgaGamesLauncher napló",
                 "nile": "Amazon- / Nile-napló",
                 "zoom": "Zoom-napló",
                 "itchio": "itch.io-napló",
@@ -1172,7 +1172,7 @@
         "esync-description": "Régi eventfd-szinkronizáció, csak régebbi Proton-/Wine-verziók használják",
         "enableFSRHack-description": "Régi teljes képernyős felskálázás DirectX-es játékokhoz (csak X11)",
         "offlinemode-description": "Játék elindítása az áruházhoz való csatlakozás nélkül",
-        "checkForUpdatesOnStartup-description": "Új Heroic-verzió keresése az alkalmazás minden indításakor",
+        "checkForUpdatesOnStartup-description": "Új MurgaGamesLauncher-verzió keresése az alkalmazás minden indításakor",
         "disableUMU-description": "A Proton közvetlen indítása az umu launcher használata helyett",
         "gamemode-description": "A játék folyamatának előnyben részesítése a rendszerben futás közben",
         "alt-aurelia-bin": "Alternatív Aurelia bináris választása",
@@ -1321,7 +1321,7 @@
             "name": "BattlEye AntiCheat futtatókörnyezet (régi)",
             "hint": "Régi futtatókörnyezet a BattlEye-védelemmel ellátott játékokhoz"
         },
-        "clear-cache": "Heroic gyorsítótár törlése",
+        "clear-cache": "MurgaGamesLauncher gyorsítótár törlése",
         "copiedToClipboard": "Vágólapra másolva.",
         "copyToClipboard": "Összes beállítás másolása a vágólapra",
         "default_hint": "A szakasz változtatásai csak alapértelmezett értékként lesznek használva a játékok telepítésekor. Ha egy már telepített játék beállításait módosítanád, akkor használd a játéklap Beállítások gombját.",
@@ -1361,7 +1361,7 @@
             "importExport": "Importálás / Exportálás"
         },
         "open-config-file": "Beállítófájl megnyitása",
-        "reset-heroic": "A Heroic visszaállítása",
+        "reset-heroic": "A MurgaGamesLauncher visszaállítása",
         "saves": {
             "label": "Save Location:",
             "warning": "A felhőmentés funkciója béta állapotú, szinkronizálás előtt készíts biztonsági mentést a mentéseidről (ha esetleg valami rosszul sikerülne)",
@@ -1415,7 +1415,7 @@
                 "description": "A játékokkal és áruházakkal kapcsolatos gyorsítótárazott adatok törlése, hogy a Heroic újra letöltse őket. A játékaid, bejelentkezési adataid és beállításaid megmaradnak."
             },
             "title": {
-                "resetHeroic": "A Heroic visszaállítása",
+                "resetHeroic": "A MurgaGamesLauncher visszaállítása",
                 "clearCache": "Gyorsítótár törlése",
                 "clearImagesCache": "Képek gyorsítótárának törlése"
             },
@@ -1487,10 +1487,10 @@
             "advanced": "Viselkedés, kísérleti funkciók és karbantartás",
             "games_settings_defaults": "Az újonnan telepített játékokra alkalmazott alapértelmezett beállítások",
             "general": "Az indítóprogram beállításainak testreszabása",
-            "log": "A Heroic naplóinak megtekintése és megosztása",
-            "systeminfo": "A hardvered és a Heroic által használt verziók",
+            "log": "A MurgaGamesLauncher naplóinak megtekintése és megosztása",
+            "systeminfo": "A hardvered és a MurgaGamesLauncher által használt verziók",
             "gamepad": "Kontrolleres navigáció, holtzóna és gombkiosztás",
-            "importExport": "A Heroic-beállítások biztonsági mentése vagy visszaállítása",
+            "importExport": "A MurgaGamesLauncher-beállítások biztonsági mentése vagy visszaállítása",
             "runners": "Áruházintegrációk és futtatóspecifikus beállítások"
         },
         "clear-images-cache": "Képek gyorsítótárának törlése",
@@ -2222,7 +2222,7 @@
             "pick-file": "Biztonsági mentés kiválasztása"
         },
         "summaryValue": "Érték",
-        "version": "Heroic verziója",
+        "version": "MurgaGamesLauncher verziója",
         "wine-versions": "Wine-verziók",
         "step7": {
             "applying": "Biztonsági mentés alkalmazása…",

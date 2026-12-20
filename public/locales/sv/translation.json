@@ -140,8 +140,8 @@
                 "changelog": "Visa ändringsloggen",
                 "detail": "Vill du hämta uppdateringen i bakgrunden?",
                 "message": "En ny version finns tillgänglig!",
-                "message-finished": "Vill du starta om Heroic nu?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Vill du starta om MurgaGamesLauncher nu?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Uppdatering slutförd",
                 "detailNoAutoupdate": "Automatiska uppdateringar stöds inte för ditt paketformat. Uppdatera med pakethanteraren."
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Är du säker på att du vill återställa Heroic? Alla inställningar och cachedata tas bort, men installerade spel och dina Epic-inloggningsuppgifter behålls. Portabla versioner (AppImage, WinPortable, ...) av Heroic måste startas om manuellt efteråt.",
-                "title": "Återställ Heroic"
+                "message": "Är du säker på att du vill återställa MurgaGamesLauncher? Alla inställningar och cachedata tas bort, men installerade spel och dina Epic-inloggningsuppgifter behålls. Portabla versioner (AppImage, WinPortable, ...) av MurgaGamesLauncher måste startas om manuellt efteråt.",
+                "title": "Återställ MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -349,10 +349,10 @@
     },
     "Epic Games": "Epic Games",
     "error": {
-        "recovery": "Oftast räcker det att uppdatera biblioteket. Om problemet kvarstår kan du rensa cacheminnet eller återställa Heroic.",
+        "recovery": "Oftast räcker det att uppdatera biblioteket. Om problemet kvarstår kan du rensa cacheminnet eller återställa MurgaGamesLauncher.",
         "back-to-library": "Tillbaka till biblioteket",
         "preparing-report": "Förbereder…",
-        "version-caption": "Heroic-version",
+        "version-caption": "MurgaGamesLauncher-version",
         "context": {
             "error": "Fel",
             "game": "Games",
@@ -531,7 +531,7 @@
         },
         "content": {
             "defaultInstallPath": "Det här är den standardsökväg som väljs när spel installeras.",
-            "settingsDefault": "Visar alla Heroic-inställningar och standardinställningar för spel.",
+            "settingsDefault": "Visar alla MurgaGamesLauncher-inställningar och standardinställningar för spel.",
             "settingsGame": "Visar alla inställningar för ett spel.",
             "downloadManager": "Visar pågående och tidigare hämtningar.",
             "wineManager": "Installera olika versioner av Wine, Proton, CrossOver med mera.",
@@ -574,7 +574,7 @@
             "click-to-see-changelog": "Klicka för att se ändringsloggen",
             "newReleases": "Uppdatering tillgänglig!",
             "stable": "Stabil",
-            "version": "Heroic-version"
+            "version": "MurgaGamesLauncher-version"
         },
         "save-sync": {
             "searching": "Försöker hitta rätt mapp för sparfiler (klicka för att avbryta)"
@@ -718,7 +718,7 @@
         },
         "moved": "Flytten slutförd",
         "moving": "Flyttar spel",
-        "new-heroic-version": "En ny version av Heroic är tillgänglig!",
+        "new-heroic-version": "En ny version av MurgaGamesLauncher är tillgänglig!",
         "refresh": {
             "error": "Det gick inte att hämta utgåvor från källan, möjligen på grund av begränsningar i GitHub-API:t. Försök igen senare."
         },
@@ -945,7 +945,7 @@
             "descriptiveNames": {
                 "game-log": "Spellogg för {{gameTitle}}",
                 "gog": "GOG-logg",
-                "heroic": "Allmän Heroic-logg",
+                "heroic": "Allmän MurgaGamesLauncher-logg",
                 "legendary": "Epic Games-/Legendary-logg",
                 "nile": "Amazon-/Nile-logg",
                 "zoom": "Zoom-logg",
@@ -1160,7 +1160,7 @@
         },
         "enableFSRHack-description": "Rendera spelet med lägre upplösning och skala upp bilden för att höja bildfrekvensen",
         "offlinemode-description": "Starta spelet utan att ansluta till spelbutiken",
-        "checkForUpdatesOnStartup-description": "Sök efter en ny Heroic-version varje gång appen öppnas",
+        "checkForUpdatesOnStartup-description": "Sök efter en ny MurgaGamesLauncher-version varje gång appen öppnas",
         "disableUMU-description": "Starta Proton direkt i stället för via umu-startprogrammet",
         "gamemode-description": "Be systemet prioritera spelet medan det körs",
         "alt-aurelia-bin": "Välj en alternativ körbar fil för Aurelia",
@@ -1349,7 +1349,7 @@
             "importExport": ""
         },
         "open-config-file": "Öppna konfigurationsfilen",
-        "reset-heroic": "Återställ Heroic",
+        "reset-heroic": "Återställ MurgaGamesLauncher",
         "saves": {
             "label": "Plats för sparfiler:",
             "warning": "Molnsparfunktionen är i betaversion. Säkerhetskopiera dina sparfiler innan du synkroniserar dem, ifall något går fel.",
@@ -1406,7 +1406,7 @@
                 "description": "Tar bort cachelagrade spel- och butiksdata så att Heroic hämtar dem igen. Dina spel, inloggningar och inställningar behålls."
             },
             "title": {
-                "resetHeroic": "Återställ Heroic",
+                "resetHeroic": "Återställ MurgaGamesLauncher",
                 "clearCache": "Rensa cache",
                 "clearImagesCache": "Rensa bildcache"
             },
@@ -1472,10 +1472,10 @@
         },
         "open-game-settings-file-hint": "Klicka för att öppna spelets inställningsfil",
         "pageSubtitle": {
-            "log": "Läs och dela Heroic-loggar",
+            "log": "Läs och dela MurgaGamesLauncher-loggar",
             "games_settings_defaults": "Standardvärden som tillämpas på nyinstallerade spel",
             "general": "Anpassa inställningarna för startprogrammet",
-            "systeminfo": "Din maskinvara och versionerna av Heroic och dess komponenter",
+            "systeminfo": "Din maskinvara och versionerna av MurgaGamesLauncher och dess komponenter",
             "advanced": "Beteende, experimentella funktioner och underhåll",
             "gamepad": "",
             "importExport": "",
@@ -1739,14 +1739,14 @@
             "stores": "Här kan du bläddra bland och köpa spel från bland annat Epic, GOG och Amazon.",
             "version": "Här ser du vilken version av Heroic du använder. Klicka på versionsnumret för att läsa den senaste ändringsloggen. Du kan starta den här rundturen igen via hjälpikonen.",
             "welcome": {
-                "intro": "Välkommen till Heroic! I sidofältet hittar du programmets olika delar.",
+                "intro": "Välkommen till MurgaGamesLauncher! I sidofältet hittar du programmets olika delar.",
                 "title": "Navigera med sidofältet"
             },
             "wine": "Hantera eller hämta nya versioner av Wine, Proton och GPTK för att köra Windows-spel på Linux eller macOS.",
             "communityIntro": "",
             "general": "",
             "versionTitle": "",
-            "welcomeTitle": "Välkommen till Heroic!",
+            "welcomeTitle": "Välkommen till MurgaGamesLauncher!",
             "communitySectionTitle": "Gemenskap",
             "generalTitle": "Allmänt"
         },
@@ -2203,7 +2203,7 @@
             "pick-file": ""
         },
         "summaryValue": "Värde",
-        "version": "Heroic-version",
+        "version": "MurgaGamesLauncher-version",
         "wine-versions": "Wine-versioner",
         "step7": {
             "applying": "",

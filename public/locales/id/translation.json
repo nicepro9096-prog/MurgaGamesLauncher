@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Tembolok Heroic telah dibersihkan.",
+            "message": "Tembolok MurgaGamesLauncher telah dibersihkan.",
             "title": "Tembolok telah dibersihkan"
         },
         "choose": "Pilih",
@@ -140,8 +140,8 @@
                 "changelog": "Buka log perubahan",
                 "detail": "Apakah Anda ingin mengunduh pembaruan di latar belakang?",
                 "message": "There is a new Version available!",
-                "message-finished": "Apakah Anda ingin memulai ulang Heroic sekarang?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Apakah Anda ingin memulai ulang MurgaGamesLauncher sekarang?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Pembaruan Selesai",
                 "detailNoAutoupdate": "Pembaruan otomatis tidak didukung untuk format paket Anda. Silakan gunakan pengelola paket Anda untuk memperbarui."
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Anda yakin ingin menyetel ulang Heroic? Ini akan menghapus semua Pengaturan dan Tembolok tetapi tidak akan menghapus permainan yang Terpasang atau kredensial Epic Anda. Versi portable (AppImage, WinPortable, ...) dari Heroic perlu dijalankan ulang secara manual setelah melakukan proses ini.",
-                "title": "Reset Heroic"
+                "message": "Anda yakin ingin menyetel ulang MurgaGamesLauncher? Ini akan menghapus semua Pengaturan dan Tembolok tetapi tidak akan menghapus permainan yang Terpasang atau kredensial Epic Anda. Versi portable (AppImage, WinPortable, ...) dari MurgaGamesLauncher perlu dijalankan ulang secara manual setelah melakukan proses ini.",
+                "title": "Reset MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -350,7 +350,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Versi Heroic",
+        "version-caption": "Versi MurgaGamesLauncher",
         "context": {
             "error": "Kesalahan",
             "game": "Games",
@@ -528,7 +528,7 @@
             "downloadManager": "Menampilkan unduhan saat ini dan sebelumnya.",
             "library": "Menampilkan semua game yang dimiliki.",
             "login": "Masuk ke berbagai toko.",
-            "settingsDefault": "Menampilkan semua pengaturan Heroic dan pengaturan default untuk game.",
+            "settingsDefault": "Menampilkan semua pengaturan MurgaGamesLauncher dan pengaturan default untuk game.",
             "settingsGame": "Tampilkan semua pengaturan untuk sebuah game.",
             "wineManager": "Instal berbagai versi Wine, Proton, Crossover, dan lainnya."
         },
@@ -574,7 +574,7 @@
             "click-to-see-changelog": "Klik untuk melihat catatan perubahan",
             "newReleases": "Pembaruan Tersedia!",
             "stable": "Stabil",
-            "version": "Versi Heroic"
+            "version": "Versi MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Mencoba untuk melacak folder penyimpanan yang sesuai (klik untuk membatalkan)"
@@ -718,7 +718,7 @@
         },
         "moved": "Selesai Memindahkan",
         "moving": "Memindahkan Gim",
-        "new-heroic-version": "Versi Heroic yang baru telah dirilis!",
+        "new-heroic-version": "Versi MurgaGamesLauncher yang baru telah dirilis!",
         "refresh": {
             "error": "Tidak dapat mengambil rilis dari sumber, ini mungkin karena pembatasan API Github! Coba lagi nanti."
         },
@@ -944,7 +944,7 @@
             "descriptiveNames": {
                 "game-log": "Log game dari {{gameTitle}}",
                 "gog": "Log GOG",
-                "heroic": "Log umum Heroic",
+                "heroic": "Log umum MurgaGamesLauncher",
                 "legendary": "Log Epic Games / Legendary",
                 "nile": "Log Amazon / Nile",
                 "zoom": "Log Zoom",
@@ -1302,7 +1302,7 @@
             "name": "BattlEye AntiCheat Runtime",
             "hint": ""
         },
-        "clear-cache": "Hapus Tembolok Heroic",
+        "clear-cache": "Hapus Tembolok MurgaGamesLauncher",
         "copiedToClipboard": "Disalin ke Papan Klip!",
         "copyToClipboard": "Salin Semua Pengaturan ke Papan Klip",
         "default_hint": "Perubahan di bagian ini hanya berlaku sebagai nilai bawaan saat menginstal gim. Jika Anda ingin mengubah pengaturan gim yang sudah terinstal, gunakan tombol Pengaturan di halaman gim.",
@@ -1342,7 +1342,7 @@
             "importExport": ""
         },
         "open-config-file": "Buka Berkas Pengaturan",
-        "reset-heroic": "Reset Heroic",
+        "reset-heroic": "Reset MurgaGamesLauncher",
         "saves": {
             "label": "Lokasi Penyimpanan:",
             "warning": "Fitur Cloud Saves masih dalam versi Beta, harap buat rekam cadang penyimpanan Anda sebelum menyinkronkan (jaga-jaga bila terjadi kesalahan)",
@@ -1367,7 +1367,7 @@
                 "description": ""
             },
             "title": {
-                "resetHeroic": "Reset Heroic",
+                "resetHeroic": "Reset MurgaGamesLauncher",
                 "clearCache": "Hapus Cache",
                 "clearImagesCache": ""
             },
@@ -1717,7 +1717,7 @@
             "stores": "Jelajahi dan beli game di berbagai toko termasuk Epic, GOG, dan Amazon.",
             "version": "Periksa versi Heroic Anda saat ini, klik untuk melihat catatan perubahan terbaru, dan akses tur ini dari ikon bantuan.",
             "welcome": {
-                "intro": "Selamat datang di Heroic! Bilah sisi ini berisi semua opsi navigasi untuk menjelajahi aplikasi.",
+                "intro": "Selamat datang di MurgaGamesLauncher! Bilah sisi ini berisi semua opsi navigasi untuk menjelajahi aplikasi.",
                 "title": "Navigasi Bilah Sisi"
             },
             "wine": "Kelola atau unduh versi baru Wine/Proton/GPTK untuk menjalankan game Windows di Linux atau macOS.",
@@ -1725,7 +1725,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Selamat datang di Heroic!",
+            "welcomeTitle": "Selamat datang di MurgaGamesLauncher!",
             "generalTitle": "Umum"
         },
         "skip": "Lewati",
@@ -2196,7 +2196,7 @@
             "pick-file": ""
         },
         "summaryValue": "Nilai",
-        "version": "Versi Heroic",
+        "version": "Versi MurgaGamesLauncher",
         "wine-versions": "Versi Wine",
         "step7": {
             "applying": "",

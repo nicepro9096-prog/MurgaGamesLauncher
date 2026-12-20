@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Đã xoá bộ nhớ đệm của Heroic.",
+            "message": "Đã xoá bộ nhớ đệm của MurgaGamesLauncher.",
             "title": "Đã xoá bộ nhớ đệm"
         },
         "choose": "Chọn",
@@ -140,8 +140,8 @@
                 "changelog": "Mở changelog",
                 "detail": "Bạn có muốn tải xuống bản cập nhật ở chế độ nền không?",
                 "message": "Đã có Phiên Bản mới!",
-                "message-finished": "Bạn có muốn khởi động lại Heroic ngay bây giờ không?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Bạn có muốn khởi động lại MurgaGamesLauncher ngay bây giờ không?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Cập nhật đã hoàn tất",
                 "detailNoAutoupdate": "Cập nhật tự động không được hỗ trợ cho định dạng đóng gói của bạn. Vui lòng sử dụng trình quản lý gói của bạn để cập nhật."
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Bạn có chắc chắn muốn thiết lập lại Heroic không? Thao tác này sẽ xóa tất cả Cài Đặt và Bộ Nhớ Đệm nhưng sẽ không xóa Trò chơi đã cài đặt hoặc thông tin xác thực Epic của bạn. Các phiên bản di động (AppImage, WinPortable, ...) của Heroic cần được khởi động lại theo cách thủ công sau đó.",
-                "title": "Đặt Lại Heroic"
+                "message": "Bạn có chắc chắn muốn thiết lập lại MurgaGamesLauncher không? Thao tác này sẽ xóa tất cả Cài Đặt và Bộ Nhớ Đệm nhưng sẽ không xóa Trò chơi đã cài đặt hoặc thông tin xác thực Epic của bạn. Các phiên bản di động (AppImage, WinPortable, ...) của MurgaGamesLauncher cần được khởi động lại theo cách thủ công sau đó.",
+                "title": "Đặt Lại MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -351,7 +351,7 @@
     "error": {
         "recovery": "",
         "back-to-library": "Trở lại thư viện",
-        "version-caption": "Phiên bản Heroic",
+        "version-caption": "Phiên bản MurgaGamesLauncher",
         "context": {
             "error": "Error",
             "store": "Cửa Hàng",
@@ -527,7 +527,7 @@
             "downloadManager": "Hiển thị các lượt tải xuống hiện tại và trước đây.",
             "library": "Hiển thị tất cả các trò chơi thuộc sở hữu.",
             "login": "Đăng nhập vào các cửa hàng khác nhau.",
-            "settingsDefault": "Hiển thị tất cả các cài đặt của Heroic và mặc định cho trò chơi.",
+            "settingsDefault": "Hiển thị tất cả các cài đặt của MurgaGamesLauncher và mặc định cho trò chơi.",
             "settingsGame": "Hiển thị tất cả các cài đặt cho một trò chơi.",
             "wineManager": "Cài đặt các phiên bản khác nhau của Wine, Proton, Crossover, v.v."
         },
@@ -573,7 +573,7 @@
             "click-to-see-changelog": "Bấm vào để xem nhật ký thay đổi",
             "newReleases": "Cập Nhật Có Sẵn!",
             "stable": "Ổn Định",
-            "version": "Phiên Bản Heroic"
+            "version": "Phiên Bản MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Đang cố gắng phát hiện đúng thư mục lưu (bấm để hủy)"
@@ -717,7 +717,7 @@
         },
         "moved": "Đã Di Chuyển Xong",
         "moving": "Đang Di Chuyển Trò Chơi",
-        "new-heroic-version": "Một phiên bản Heroic mới đã được phát hành!",
+        "new-heroic-version": "Một phiên bản MurgaGamesLauncher mới đã được phát hành!",
         "refresh": {
             "error": "Không thể tìm nạp các bản phát hành từ thượng nguồn, có thể do các hạn chế của API Github! Hãy thử lại sau."
         },
@@ -943,7 +943,7 @@
             "descriptiveNames": {
                 "game-log": "Nhật ký trò chơi của {{gameTitle}}",
                 "gog": "Nhật ký GOG",
-                "heroic": "Tổng Quan Nhật Ký Heroic",
+                "heroic": "Tổng Quan Nhật Ký MurgaGamesLauncher",
                 "legendary": "Nhật ký",
                 "nile": "Nhật ký",
                 "zoom": "Nhật ký Zoom",
@@ -1301,7 +1301,7 @@
             "name": "BattlEye AntiCheat Runtime",
             "hint": ""
         },
-        "clear-cache": "Xóa Bộ Nhớ Đệm Của Heroic",
+        "clear-cache": "Xóa Bộ Nhớ Đệm Của MurgaGamesLauncher",
         "copiedToClipboard": "Đã sao chép vào Bộ Nhớ Tạm!",
         "copyToClipboard": "Sao Chép Toàn Bộ Cài Đặt vào Bộ Nhớ Tạm",
         "default_hint": "Những thay đổi trong phần này chỉ áp dụng làm giá trị mặc định khi cài đặt trò chơi. Nếu bạn muốn thay đổi cài đặt của trò chơi đã cài đặt, hãy sử dụng nút Cài đặt trong trang trò chơi.",
@@ -1341,7 +1341,7 @@
             "importExport": ""
         },
         "open-config-file": "Mở Tệp Cấu Hình",
-        "reset-heroic": "Đặt Lại Heroic",
+        "reset-heroic": "Đặt Lại MurgaGamesLauncher",
         "saves": {
             "label": "Save Location:",
             "warning": "Tính năng Cloud Saves đang ở giai đoạn Beta, vui lòng sao lưu các bản lưu của bạn trước khi đồng bộ hóa (phòng trường hợp có sự cố)",
@@ -1364,7 +1364,7 @@
             },
             "details": "Chi Tiết",
             "title": {
-                "resetHeroic": "Đặt Lại Heroic",
+                "resetHeroic": "Đặt Lại MurgaGamesLauncher",
                 "clearCache": "Xóa Bộ Nhớ Đệm",
                 "clearImagesCache": ""
             },
@@ -1699,7 +1699,7 @@
             "stores": "Duyệt và mua trò chơi trong các cửa hàng khác nhau bao gồm Epic, GOG và Amazon.",
             "version": "Kiểm tra phiên bản Heroic hiện tại của bạn, nhấp vào phiên bản đó để xem nhật ký thay đổi mới nhất và truy cập chuyến tham quan này từ biểu tượng trợ giúp.",
             "welcome": {
-                "intro": "Chào mừng đến với Heroic! Thanh bên này chứa tất cả các tùy chọn điều hướng để khám phá ứng dụng.",
+                "intro": "Chào mừng đến với MurgaGamesLauncher! Thanh bên này chứa tất cả các tùy chọn điều hướng để khám phá ứng dụng.",
                 "title": "Điều Hướng Thanh Bên"
             },
             "wine": "Quản lý hoặc tải xuống phiên bản Wine/Proton/GPTK mới để chạy trò chơi Windows trên Linux hoặc macOS.",
@@ -1707,7 +1707,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Chào mừng đến Heroic!",
+            "welcomeTitle": "Chào mừng đến MurgaGamesLauncher!",
             "generalTitle": "Tổng quan"
         },
         "skip": "Bỏ Qua",
@@ -2185,7 +2185,7 @@
             "pick-file": ""
         },
         "summaryValue": "Value",
-        "version": "Phiên bản Heroic",
+        "version": "Phiên bản MurgaGamesLauncher",
         "wine-versions": "Phiên bản Wine",
         "step7": {
             "applying": "",

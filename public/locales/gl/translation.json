@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Limpouse a caché de Heroic.",
+            "message": "Limpouse a caché de MurgaGamesLauncher.",
             "title": "Caché borrada"
         },
         "choose": "Escoller",
@@ -143,8 +143,8 @@
                 "changelog": "Open changelog",
                 "detail": "Queres descargar a actualización en segundo plano?",
                 "message": "Hai unha nova versión dispoñible!",
-                "message-finished": "Queres reiniciar Heroic agora?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Queres reiniciar MurgaGamesLauncher agora?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Actualización completada",
                 "detailNoAutoupdate": "As actualizacións automáticas non están dispoñibles para o teu formato de paquete. Por favor, empregue o seu xestor de paquetes para actualizalo."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Seguro que queres reiniciar Heroic? Isto eliminará todos os axustes e a caché pero non borrará os teus xogos instalados ou as túas credenciais de Epic. As versións portables (AppImage, WinPortable, ...) de Heroic deberán ser reiniciadas despois manualmente.",
-                "title": "Restabelecer Heroic"
+                "message": "Seguro que queres reiniciar MurgaGamesLauncher? Isto eliminará todos os axustes e a caché pero non borrará os teus xogos instalados ou as túas credenciais de Epic. As versións portables (AppImage, WinPortable, ...) de MurgaGamesLauncher deberán ser reiniciadas despois manualmente.",
+                "title": "Restabelecer MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -356,7 +356,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Versión de Heroic",
+        "version-caption": "Versión de MurgaGamesLauncher",
         "context": {
             "error": "Error",
             "store": "Store",
@@ -531,7 +531,7 @@
             "downloadManager": "Amosa as descargas actuais e as pasadas.",
             "library": "Amosa todos os xogos.",
             "login": "Inicia sesión nas diferentes tendas.",
-            "settingsDefault": "Amosa todos os axustes de Heroic e os predeterminados para os xogos.",
+            "settingsDefault": "Amosa todos os axustes de MurgaGamesLauncher e os predeterminados para os xogos.",
             "settingsGame": "Amosa todos os axustes dun xogo.",
             "wineManager": "Instala diferentes versións de Wine, Protonm Crossover, etc."
         },
@@ -579,7 +579,7 @@
             "click-to-see-changelog": "Fai clic para ver o rexistro de cambios",
             "newReleases": "Actualización dispoñible!",
             "stable": "Estable",
-            "version": "Versión de Heroic"
+            "version": "Versión de MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Intentando detectar o cartafol de gardado correcto (fai clic para cancelar)"
@@ -723,7 +723,7 @@
         },
         "moved": "Movemento rematado",
         "moving": "Movendo xogo",
-        "new-heroic-version": "Hai unha nova versión de Heroic!",
+        "new-heroic-version": "Hai unha nova versión de MurgaGamesLauncher!",
         "refresh": {
             "error": "Non se puido conseguir o listado de versións, pode ser polas restricións da API de GitHub! Inténtao de novo máis tarde."
         },
@@ -949,7 +949,7 @@
             "descriptiveNames": {
                 "game-log": "Rexistros de {{gameTitle}}",
                 "gog": "Rexistros de GOG",
-                "heroic": "Rexistros xerais de Heroic",
+                "heroic": "Rexistros xerais de MurgaGamesLauncher",
                 "legendary": "Rexistros de Epic Games / Legendary",
                 "nile": "Rexistros de Amazon / Nile",
                 "zoom": "Rexistro de Zoom",
@@ -1318,7 +1318,7 @@
             "name": "Runtime do antitrampas BattlEye",
             "hint": ""
         },
-        "clear-cache": "Limpar caché de Heroic",
+        "clear-cache": "Limpar caché de MurgaGamesLauncher",
         "copiedToClipboard": "Copiado ao portapapeis!",
         "copyToClipboard": "Copiar todas as configuracións ao portapapeis",
         "default_hint": "Os cambios nesta sección só se aplican aos valores predefinidos cando se instala un xogo. Se queres cambiar a configuración de un xogo xa instalado, usa o botón de Configuración na páxina do xogo.",
@@ -1358,7 +1358,7 @@
             "importExport": ""
         },
         "open-config-file": "Abrir arquivo de configuración",
-        "reset-heroic": "Restabelecer Heroic",
+        "reset-heroic": "Restabelecer MurgaGamesLauncher",
         "saves": {
             "label": "Save Location:",
             "warning": "A función de gardado na nube está en Beta. Por favor, fai unha copia de seguridade dos gardados antes de sincronizalos (no caso de que algo vaia mal)",
@@ -1380,7 +1380,7 @@
                 "description": ""
             },
             "title": {
-                "resetHeroic": "Restablecer Heroic",
+                "resetHeroic": "Restablecer MurgaGamesLauncher",
                 "clearCache": "Limpar caché",
                 "clearImagesCache": ""
             },
@@ -1711,7 +1711,7 @@
             "stores": "Navega e compra xogos en diferentes tendas incluíndo Epic, GOG e Amazon.",
             "version": "Comproba a túa versión actual de Heroic, fai clic para ver o último rexistro de cambios, e accede a este tour desde o botón de axuda.",
             "welcome": {
-                "intro": "Benvido/a a Heroic! Esta barra lateral contén todas as opcións de navegación para explorar a app.",
+                "intro": "Benvido/a a MurgaGamesLauncher! Esta barra lateral contén todas as opcións de navegación para explorar a app.",
                 "title": "Navegación da barra lateral"
             },
             "wine": "Manexa ou descarga novas versións de Wine/Proton/GPTK para executar xogos de Windows en Linux ou macOS.",
@@ -1719,7 +1719,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Benvido/a a Heroic!",
+            "welcomeTitle": "Benvido/a a MurgaGamesLauncher!",
             "generalTitle": "Xeral"
         },
         "skip": "Saltar",
@@ -2220,7 +2220,7 @@
             "pick-file": ""
         },
         "summaryValue": "Valor",
-        "version": "Versión de Heroic",
+        "version": "Versión de MurgaGamesLauncher",
         "wine-versions": "Versión de Wine",
         "step7": {
             "applying": "",

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic:in välimuisti tyhjennettiin.",
+            "message": "MurgaGamesLauncher:in välimuisti tyhjennettiin.",
             "title": "Välimuisti tyhjennetty"
         },
         "choose": "Valitse",
@@ -140,8 +140,8 @@
                 "changelog": "Avaa muutosloki",
                 "detail": "Haluatko ladata päivityksen taustalla?",
                 "message": "Uusi versio on tarjolla!",
-                "message-finished": "Haluatko uudelleenkäynnistää Heroic:in nyt?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Haluatko uudelleenkäynnistää MurgaGamesLauncher:in nyt?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Päivitys valmis",
                 "detailNoAutoupdate": "Automaattiset päivitykset eivät ole tuettuja tässä pakettimuodossa. Ole hyvä ja käytä paketinhallintaa päivittääksesi ohjelman."
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Oletko varma Heroic:in asetusten nollaamisesta? Tämä poistaa kaikki asetukset sekä välimuistin, mutta ei kuitenkaan asentamiasi pelejä eikä Epic -kirjautumisiasi. Portattavat julkaisut (AppImage, WinPortable, ...) Heroic:ista vaativat manuaalisen uudelleenkäynnistyksen jälkeenpäin.",
-                "title": "Nollaa Heroic"
+                "message": "Oletko varma MurgaGamesLauncher:in asetusten nollaamisesta? Tämä poistaa kaikki asetukset sekä välimuistin, mutta ei kuitenkaan asentamiasi pelejä eikä Epic -kirjautumisiasi. Portattavat julkaisut (AppImage, WinPortable, ...) MurgaGamesLauncher:ista vaativat manuaalisen uudelleenkäynnistyksen jälkeenpäin.",
+                "title": "Nollaa MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -350,7 +350,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Heroic-versio",
+        "version-caption": "MurgaGamesLauncher-versio",
         "context": {
             "error": "Error",
             "game": "Pelit",
@@ -523,7 +523,7 @@
             "login": "Sisäänkirjaudu eri kauppoihin.",
             "defaultInstallPath": "Tämä on ennalta valittu vakiopolku pelejä asennettaessa.",
             "settingsGame": "Näytä pelille kaikki asetukset.",
-            "settingsDefault": "Näyttää kaikki Heroic:in asetukset sekä pelien vakiot niille.",
+            "settingsDefault": "Näyttää kaikki MurgaGamesLauncher:in asetukset sekä pelien vakiot niille.",
             "wineManager": "Asenna eri versioita; Wine, Proton, Crossover, jne."
         },
         "button": {
@@ -573,7 +573,7 @@
             "click-to-see-changelog": "Napsauta katsoaksesi muutoskirjaukset",
             "newReleases": "Päivitys saatavilla!",
             "stable": "Vakaa",
-            "version": "Heroic-versio"
+            "version": "MurgaGamesLauncher-versio"
         },
         "save-sync": {
             "searching": "Yritetään tunnistaa oikeaa tallennuskansiota (napsauta keskeyttääksesi)"
@@ -717,7 +717,7 @@
         },
         "moved": "Siirto valmis",
         "moving": "Peliä siirretään",
-        "new-heroic-version": "Tuore Heroic-versio julkaistu!",
+        "new-heroic-version": "Tuore MurgaGamesLauncher-versio julkaistu!",
         "refresh": {
             "error": "Päätahon julkaisutietoja ei saatu noudettua, mahdollisesti Github:in API-rajoitusten takia! Kokeile myöhemmin uudelleen."
         },
@@ -947,7 +947,7 @@
                 "gog": "GOG lokitiedot",
                 "zoom": "Zoom lokitiedot",
                 "game-log": "Pelin {{gameTitle}} lokitiedot",
-                "heroic": "Yleiset Heroic lokitiedot",
+                "heroic": "Yleiset MurgaGamesLauncher lokitiedot",
                 "itchio": "",
                 "steam": "",
                 "humble": ""
@@ -1347,7 +1347,7 @@
             "importExport": ""
         },
         "open-config-file": "Avaa asetustiedosto",
-        "reset-heroic": "Nollaa Heroic",
+        "reset-heroic": "Nollaa MurgaGamesLauncher",
         "saves": {
             "label": "Save Location:",
             "warning": "Pilvitallennus on vielä keskeneräisessä beta-vaiheessa, varmuuskopioithan tallennuksesi ennen yhdentämistä (mikäli jokin menee vikaan)",
@@ -1398,7 +1398,7 @@
                 "description": ""
             },
             "title": {
-                "resetHeroic": "Nollaa Heroic",
+                "resetHeroic": "Nollaa MurgaGamesLauncher",
                 "clearCache": "Tyhjennä välimuisti",
                 "clearImagesCache": ""
             },
@@ -1722,7 +1722,7 @@
         "sidebar": {
             "welcome": {
                 "title": "Sivupalkin navigaatio",
-                "intro": "Tervetuloa Heroic:iin! Tämä sivupalkki sisältää kaikki navigointivaihtoehdot sovelluksen tutkimiseen."
+                "intro": "Tervetuloa MurgaGamesLauncher:iin! Tämä sivupalkki sisältää kaikki navigointivaihtoehdot sovelluksen tutkimiseen."
             },
             "quit": "Poistu sovelluksesta turvallisesti.",
             "docs": "Lue dokumentaatiota saadaksesi apua Heroic:in käyttöön.",
@@ -2191,7 +2191,7 @@
             "pick-file": ""
         },
         "summaryValue": "Arvo",
-        "version": "Heroic-versio",
+        "version": "MurgaGamesLauncher-versio",
         "wine-versions": "Wine-versio",
         "step7": {
             "applying": "",

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Mezipaměť Heroic vymazána.",
+            "message": "Mezipaměť MurgaGamesLauncher vymazána.",
             "title": "Mezipaměť vymazána"
         },
         "choose": "Vyberte",
@@ -143,8 +143,8 @@
                 "changelog": "Otevřít seznam změn",
                 "detail": "Chcete stáhnout aktualizaci na pozadí?",
                 "message": "K dispozici je nová verze!",
-                "message-finished": "Chcete restartovat Heroic nyní?",
-                "title": "Heroic Games Launcher",
+                "message-finished": "Chcete restartovat MurgaGamesLauncher nyní?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Aktualizace dokončena",
                 "detailNoAutoupdate": "Automatické aktualizace nejsou pro váš formát balíčku podporovány. K aktualizaci použijte správce balíčků."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Jste si jistí, že chcete resetovat Heroic? Tím se odstraní všechna nastavení a mezipaměť, ale neodstraní se nainstalované hry ani přihlašovací údaje Epic. Přenosné verze (AppImage, WinPortable, ...) je poté nutné restartovat ručně.",
-                "title": "Resetovat Heroic"
+                "message": "Jste si jistí, že chcete resetovat MurgaGamesLauncher? Tím se odstraní všechna nastavení a mezipaměť, ale neodstraní se nainstalované hry ani přihlašovací údaje Epic. Přenosné verze (AppImage, WinPortable, ...) je poté nutné restartovat ručně.",
+                "title": "Resetovat MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -355,10 +355,10 @@
     },
     "Epic Games": "Epic Games",
     "error": {
-        "recovery": "Obvykle stačí knihovnu aktualizovat. Pokud to nepomůže, dalším krokem je vymazání mezipaměti nebo resetování aplikace Heroic.",
+        "recovery": "Obvykle stačí knihovnu aktualizovat. Pokud to nepomůže, dalším krokem je vymazání mezipaměti nebo resetování aplikace MurgaGamesLauncher.",
         "back-to-library": "Zpět do knihovny",
         "preparing-report": "Připravuji…",
-        "version-caption": "Heroic {{version}}",
+        "version-caption": "MurgaGamesLauncher {{version}}",
         "context": {
             "error": "Chyba",
             "game": "Games",
@@ -374,7 +374,7 @@
             "title": "Informace o instalaci nejsou k dispozici",
             "try-again": "Zkusit znovu"
         },
-        "reload": "Obnovit Heroic",
+        "reload": "Obnovit MurgaGamesLauncher",
         "more-actions": "Další akce",
         "unknown-runner": "Neznámý běžec",
         "report-downloaded": "Zpráva o chybě byla stažena. Přiložte ji ke svému hlášení na GitHubu.",
@@ -382,21 +382,21 @@
         "report-copied": "Zpráva o chybě byla zkopírována. Vložte ji do svého hlášení na GitHubu.",
         "copy-failed": "Kopírování se nezdařilo. Zkuste to znovu nebo otevřete složku s protokoly.",
         "reset-heroic": {
-            "message": "Funkce „Resetovat Heroic“ odstraní nastavení aplikace Heroic a konfigurace jednotlivých her a následně aplikaci restartuje. Nainstalované hry, předpony her, stažené soubory a přihlašovací údaje do obchodů zůstanou zachovány."
+            "message": "Funkce „Resetovat MurgaGamesLauncher“ odstraní nastavení aplikace MurgaGamesLauncher a konfigurace jednotlivých her a následně aplikaci restartuje. Nainstalované hry, předpony her, stažené soubory a přihlašovací údaje do obchodů zůstanou zachovány."
         },
         "copy-report": "Zkopírovat hlášení o chybě",
         "unknown-game": "Neznámá hra",
         "boundary": {
-            "subtitle": "Heroic nedokázal dokončit načítání této obrazovky. Problém se obvykle vyřeší opětovným načtením.",
+            "subtitle": "MurgaGamesLauncher nedokázal dokončit načítání této obrazovky. Problém se obvykle vyřeší opětovným načtením.",
             "title": "Došlo k chybě"
         },
         "page": {
-            "subtitle": "Zbytek stránky Heroic stále funguje. Vraťte se do své knihovny nebo to zkuste znovu na této stránce.",
+            "subtitle": "Zbytek stránky MurgaGamesLauncher stále funguje. Vraťte se do své knihovny nebo to zkuste znovu na této stránce.",
             "title": "Tuto stránku se nepodařilo načíst"
         },
         "report-download-failed": "Zprávu se nepodařilo stáhnout. Zkuste to znovu.",
         "open-log-folder": "Otevřít složku s protokoly",
-        "report-copied-no-log": "Zpráva o chybě byla zkopírována, bez protokolu Heroic (nebyl nalezen).",
+        "report-copied-no-log": "Zpráva o chybě byla zkopírována, bez protokolu MurgaGamesLauncher (nebyl nalezen).",
         "technical-details": "Technické údaje",
         "unknown-store": "Neznámý obchod",
         "show-full-message": "Zobrazit celou zprávu",
@@ -582,7 +582,7 @@
             "click-to-see-changelog": "Kliknutím zobrazíte seznam změn",
             "newReleases": "K dispozici je aktualizace!",
             "stable": "Stabilní",
-            "version": "Verze Heroic"
+            "version": "Verze MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "Pokus o zjištění správné složky uložení (klikněte pro zrušení)"
@@ -726,7 +726,7 @@
         },
         "moved": "Přesun dokončen",
         "moving": "Přesouvám hru",
-        "new-heroic-version": "Byla vydána nová verze Heroic!",
+        "new-heroic-version": "Byla vydána nová verze MurgaGamesLauncher!",
         "refresh": {
             "error": "Nepodařilo se načíst vydání z upstreamu, možná kvůli omezením Github API! Zkuste to později."
         },
@@ -952,7 +952,7 @@
             },
             "descriptiveNames": {
                 "gog": "Protokol GOG",
-                "heroic": "Obecný protokol Heroic",
+                "heroic": "Obecný protokol MurgaGamesLauncher",
                 "game-log": "Protokol hry {{gameTitle}}",
                 "legendary": "Protokol Epic Games / Legendary",
                 "nile": "Protokol Amazon / Nile",
@@ -1176,7 +1176,7 @@
         "esync-description": "Starší synchronizace eventfd, používaná pouze ve starších verzích Protonu/Wine",
         "enableFSRHack-description": "Starší způsob upscalování na celou obrazovku pro hry využívající DirectX (pouze X11)",
         "offlinemode-description": "Spustit tuto hru bez připojení k obchodu",
-        "checkForUpdatesOnStartup-description": "Při každém spuštění aplikace se podívejte, zda není k dispozici nová verze Heroic",
+        "checkForUpdatesOnStartup-description": "Při každém spuštění aplikace se podívejte, zda není k dispozici nová verze MurgaGamesLauncher",
         "disableUMU-description": "Spustit Proton přímo, místo abyste ho spouštěli přes spouštěč umu",
         "gamemode-description": "Požádat systém, aby během spuštění hry upřednostnil její běh",
         "alt-aurelia-bin": "Vyberte alternativní binární soubor Nile",
@@ -1325,7 +1325,7 @@
             "name": "BattlEye AntiCheat Runtime",
             "hint": "Starší runtime pro hry chráněné systémem BattlEye"
         },
-        "clear-cache": "Vymazat mezipaměť Heroic",
+        "clear-cache": "Vymazat mezipaměť MurgaGamesLauncher",
         "copiedToClipboard": "Zkopírováno do schránky!",
         "copyToClipboard": "Kopírovat všechna nastavení do schránky",
         "default_hint": "Změny v této části platí pouze jako výchozí hodnoty při instalaci her. Pokud chcete změnit nastavení již nainstalované hry, použijte tlačítko Nastavení na stránce hry.",
@@ -1365,7 +1365,7 @@
             "gamepad": "Gamepad"
         },
         "open-config-file": "Otevřít soubor konfigurace",
-        "reset-heroic": "Resetovat Heroic",
+        "reset-heroic": "Resetovat MurgaGamesLauncher",
         "saves": {
             "label": "Umístění pro ukládání:",
             "warning": "Funkce Cloud Saves je v Beta verzi, před synchronizací si prosím uložená data zálohujte (pro případ, že by se něco pokazilo)",
@@ -1410,7 +1410,7 @@
         "advanced": {
             "details": "Podrobnosti",
             "title": {
-                "resetHeroic": "Resetovat Heroic",
+                "resetHeroic": "Resetovat MurgaGamesLauncher",
                 "clearCache": "Vymazat mezipaměť",
                 "clearImagesCache": "Vymazat mezipaměť obrázků"
             },
@@ -1491,9 +1491,9 @@
             "advanced": "Binární soubory, experimentální funkce a údržba",
             "games_settings_defaults": "Výchozí nastavení pro nově nainstalované hry",
             "general": "Nastavte si předvolby spouštěče",
-            "log": "Přečtěte si a sdílejte logy z Heroic",
-            "systeminfo": "Váš hardware a verze, na které běží Heroic",
-            "importExport": "Zálohujte nebo obnovte nastavení Heroic",
+            "log": "Přečtěte si a sdílejte logy z MurgaGamesLauncher",
+            "systeminfo": "Váš hardware a verze, na které běží MurgaGamesLauncher",
+            "importExport": "Zálohujte nebo obnovte nastavení MurgaGamesLauncher",
             "runners": "Integrace obchodů a možnosti specifické pro běžce",
             "gamepad": "Ovládání, mrtvá zóna a přiřazení tlačítek"
         },
@@ -1751,7 +1751,7 @@
             "version": "Kliknutím na verzi si můžete přečíst seznam změn; tlačítko s otazníkem vedle ní spustí tuto prohlídku znovu.",
             "welcome": {
                 "title": "Postranní navigace",
-                "intro": "Vítejte v Heroic! Tento postranní panel slouží jako hlavní navigace na každé obrazovce."
+                "intro": "Vítejte v MurgaGamesLauncher! Tento postranní panel slouží jako hlavní navigace na každé obrazovce."
             },
             "wine": "Spravujte nebo stáhněte novou verzi Wine/Proton/GPTK pro spuštění Windows her na Linuxu nebo macOS.",
             "settings": "Nastavte si nastavení aplikace Heroic, výchozí hodnoty her, zkontrolujte protokoly a další.",
@@ -1761,7 +1761,7 @@
             "communityIntro": "Komunita spouští dokumentaci k Heroic, server na Discordu a stránku „Podpořte nás“.",
             "general": "V sekci „Obecné“ máte přístup ke své knihovně, herním obchodům (včetně přihlášení), nabídkám, staženým souborům, nastavením přístupnosti a nastavením Heroic; v dolní části se nachází tlačítko „Ukončit“.",
             "versionTitle": "Verze a nápověda",
-            "welcomeTitle": "Vítejte v Heroic",
+            "welcomeTitle": "Vítejte v MurgaGamesLauncher",
             "communitySectionTitle": "Komunita",
             "generalTitle": "Obecné"
         },
@@ -2226,7 +2226,7 @@
             "summary": "Shrnutí"
         },
         "summaryValue": "Hodnota",
-        "version": "Verze Heroic",
+        "version": "Verze MurgaGamesLauncher",
         "wine-versions": "Verze Wine",
         "apply": "Použít zálohu",
         "applying": "Probíhá...",

@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "Heroic 快取已清理。",
+            "message": "MurgaGamesLauncher 快取已清理。",
             "title": "清理快取"
         },
         "choose": "請選擇",
@@ -140,8 +140,8 @@
                 "changelog": "開啟更新日誌",
                 "detail": "您想在背景下載更新嗎？",
                 "message": "目前有新版本可用！",
-                "message-finished": "您想立即重啟 Heroic 嗎？",
-                "title": "Heroic Games Launcher",
+                "message-finished": "您想立即重啟 MurgaGamesLauncher 嗎？",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "更新完成",
                 "detailNoAutoupdate": ""
             }
@@ -159,8 +159,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Are you sure you want to reset Heroic? This will remove all Settings and Caching but won't remove your Installed games or your Epic credentials. Portable versions (AppImage, WinPortable, ...) of heroic needs to be restarted manually afterwards.",
-                "title": "重置 Heroic"
+                "message": "Are you sure you want to reset MurgaGamesLauncher? This will remove all Settings and Caching but won't remove your Installed games or your Epic credentials. Portable versions (AppImage, WinPortable, ...) of heroic needs to be restarted manually afterwards.",
+                "title": "重置 MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -350,7 +350,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Heroic 版本",
+        "version-caption": "MurgaGamesLauncher 版本",
         "context": {
             "error": "錯誤",
             "store": "商店",
@@ -573,7 +573,7 @@
             "click-to-see-changelog": "點擊查看更新日誌",
             "newReleases": "Update Available!",
             "stable": "Stable",
-            "version": "Heroic 版本"
+            "version": "MurgaGamesLauncher 版本"
         },
         "save-sync": {
             "searching": "Trying to detect the correct save folder (click to cancel)"
@@ -717,7 +717,7 @@
         },
         "moved": "移動完成",
         "moving": "移動遊戲中",
-        "new-heroic-version": "A new Heroic version was released!",
+        "new-heroic-version": "A new MurgaGamesLauncher version was released!",
         "refresh": {
             "error": "不能從上遊獲取releases，可能是因為 Github API 的限制！請稍後再試。"
         },
@@ -1301,7 +1301,7 @@
             "name": "BattlEye AntiCheat Runtime",
             "hint": ""
         },
-        "clear-cache": "清理 Heroic 快取",
+        "clear-cache": "清理 MurgaGamesLauncher 快取",
         "copiedToClipboard": "已複製到剪貼簿！",
         "copyToClipboard": "複製所有設定至剪貼簿",
         "default_hint": "Changes in this section only apply as default values when installing games. If you want to change the settings of an already installed game, use the Settings button in the game page.",
@@ -1341,7 +1341,7 @@
             "importExport": ""
         },
         "open-config-file": "開啟配置檔案",
-        "reset-heroic": "重置 Heroic",
+        "reset-heroic": "重置 MurgaGamesLauncher",
         "saves": {
             "label": "Save Location:",
             "warning": "雲端存檔功能處於測試階段，請在同步前備份您的存檔（以防出現問題）",
@@ -1364,7 +1364,7 @@
             },
             "details": "內容",
             "title": {
-                "resetHeroic": "重置 Heroic",
+                "resetHeroic": "重置 MurgaGamesLauncher",
                 "clearCache": "清理快取",
                 "clearImagesCache": ""
             },
@@ -2184,7 +2184,7 @@
             "pick-file": ""
         },
         "summaryValue": "數值",
-        "version": "Heroic 版本",
+        "version": "MurgaGamesLauncher 版本",
         "wine-versions": "Wine 版本",
         "step7": {
             "applying": "",

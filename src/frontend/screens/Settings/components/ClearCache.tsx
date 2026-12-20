@@ -84,7 +84,7 @@ const ClearCache = () => {
           icon={<Icon glyph={Brush} size="md" />}
           onClick={async () => clearHeroicCache()}
         >
-          {t('settings.clear-cache', 'Clear Heroic cache')}
+          {t('settings.clear-cache', 'Clear MurgaGamesLauncher cache')}
         </Button>
       </SettingRow>
       <SettingRow

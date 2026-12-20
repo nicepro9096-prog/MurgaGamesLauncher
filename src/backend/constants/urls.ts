@@ -1,10 +1,12 @@
+import { APP_RELEASES_API_URL, APP_RELEASES_URL } from 'common/branding'
+
 export const epicLoginUrl = 'https://legendary.gl/epiclogin'
 export const sidInfoUrl =
   'https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/How-To:-Epic-Alternative-Login'
-export const heroicGithubURL =
-  'https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest'
-export const GITHUB_API =
-  'https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases'
+// Update checks point at this rebrand's repository. Pointing them at upstream
+// Heroic would offer users a Heroic installer that replaces this app.
+export const heroicGithubURL = `${APP_RELEASES_URL}/latest`
+export const GITHUB_API = APP_RELEASES_API_URL
 export const supportURL =
   'https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/blob/main/Support.md'
 export const discordLink = 'https://discord.gg/rHJ2uqdquK'

@@ -10,14 +10,20 @@ const ResetHeroic = () => {
 
   return (
     <SettingRow
-      label={t('settings.advanced.title.resetHeroic', 'Reset Heroic')}
+      label={t(
+        'settings.advanced.title.resetHeroic',
+        'Reset MurgaGamesLauncher'
+      )}
       labelAfter={
         <InfoTooltip
           content={t(
             'settings.advanced.resetHeroic.help',
             "This will remove all settings and caching but won't remove your installed games or your Epic credentials. Portable versions (AppImage, WinPortable, ...) of Heroic needs to be restarted manually afterwards."
           )}
-          label={t('settings.advanced.title.resetHeroic', 'Reset Heroic')}
+          label={t(
+            'settings.advanced.title.resetHeroic',
+            'Reset MurgaGamesLauncher'
+          )}
         />
       }
       description={t(
@@ -30,7 +36,7 @@ const ResetHeroic = () => {
         icon={<Icon glyph={Trash2} size="md" />}
         onClick={showResetDialog}
       >
-        {t('settings.reset-heroic', 'Reset Heroic')}
+        {t('settings.reset-heroic', 'Reset MurgaGamesLauncher')}
       </Button>
     </SettingRow>
   )

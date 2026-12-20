@@ -78,6 +78,7 @@ import {
 } from './wine/manager/utils'
 import { readdir, lstat } from 'fs/promises'
 import { getHeroicVersion } from './utils/systeminfo/heroicVersion'
+import { APP_DISPLAY_NAME, APP_REPOSITORY_URL } from 'common/branding'
 import { backendEvents } from './backend_events'
 import { wikiGameInfoStore } from './wiki_game_info/electronStore'
 import { clearImagesCache } from './images_cache'
@@ -252,11 +253,11 @@ async function isEpicServiceOffline(
 
 const showAboutWindow = () => {
   app.setAboutPanelOptions({
-    applicationName: 'Heroic Games Launcher',
+    applicationName: APP_DISPLAY_NAME,
     applicationVersion: getHeroicVersion(),
     copyright: 'GPL V3',
     iconPath: windowIcon,
-    website: 'https://heroicgameslauncher.com'
+    website: APP_REPOSITORY_URL
   })
   return app.showAboutPanel()
 }
@@ -815,7 +816,7 @@ const getLatestReleases = async (): Promise<Release[]> => {
   if (process.env.CI === 'e2e') return []
 
   const newReleases: Release[] = []
-  logInfo('Checking for new Heroic Updates', LogPrefix.Backend)
+  logInfo(`Checking for new ${APP_DISPLAY_NAME} updates`, LogPrefix.Backend)
 
   try {
     const { data: releases } = await axiosClient.get<Release[]>(GITHUB_API)
@@ -842,7 +843,7 @@ const getLatestReleases = async (): Promise<Release[]> => {
         title: t('Update available!'),
         body: t(
           'notify.new-heroic-version',
-          'A new Heroic version was released!'
+          `A new ${APP_DISPLAY_NAME} version was released!`
         )
       })
     }
@@ -850,7 +851,7 @@ const getLatestReleases = async (): Promise<Release[]> => {
     return newReleases
   } catch (error) {
     logError(
-      ['Error when checking for Heroic updates', error],
+      [`Error when checking for ${APP_DISPLAY_NAME} updates`, error],
       LogPrefix.Backend
     )
     return []
@@ -872,7 +873,7 @@ const getCurrentChangelog = async (): Promise<Release | null> => {
     return release as Release
   } catch (error) {
     logError(
-      ['Error when checking for current Heroic changelog:', error],
+      [`Error when checking for current ${APP_DISPLAY_NAME} changelog:`, error],
       LogPrefix.Backend
     )
     return null
@@ -1498,7 +1499,8 @@ function focusGameWindow() {
             '  $p = Get-Process | Where-Object {',
             '    $_.MainWindowHandle -ne 0 -and',
             '    $_.ProcessName -ne "Heroic" -and',
-            '    $_.ProcessName -ne "HeroicGamesLauncher"',
+            '    $_.ProcessName -ne "HeroicGamesLauncher" -and',
+            '    $_.ProcessName -ne "MurgaGamesLauncher"',
             '  } | Sort-Object StartTime -Descending | Select-Object -First 1;',
             '  if ($p -and [Microsoft.VisualBasic.Interaction]::AppActivate($p.Id)) { break };',
             '  Start-Sleep -Milliseconds 500',
@@ -1518,7 +1520,7 @@ function focusGameWindow() {
         'osascript',
         [
           '-e',
-          'tell application "System Events" to set frontmost of (first process whose visible is true and name is not "Heroic") to true'
+          'tell application "System Events" to set frontmost of (first process whose visible is true and name is not "Heroic" and name is not "MurgaGamesLauncher") to true'
         ],
         { timeout: 3000, stdio: 'ignore' }
       )
@@ -1799,7 +1801,7 @@ export const writeConfig = async (
   config: Partial<AppSettings>
 ) => {
   logInfo(
-    `Writing config for ${appName === 'default' ? 'Heroic' : appName}`,
+    `Writing config for ${appName === 'default' ? APP_DISPLAY_NAME : appName}`,
     LogPrefix.Backend
   )
   const oldConfig =

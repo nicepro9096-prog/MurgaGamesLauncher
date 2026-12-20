@@ -41,7 +41,7 @@
     },
     "box": {
         "cache-cleared": {
-            "message": "S'ha buidat la memòria cau de l'Heroic.",
+            "message": "S'ha buidat la memòria cau de l'MurgaGamesLauncher.",
             "title": "S'ha buidat la memòria cau"
         },
         "choose": "Tria",
@@ -143,8 +143,8 @@
                 "changelog": "Obre el registre de canvis",
                 "detail": "Vols baixar l'actualització en segon pla?",
                 "message": "Hi ha una versió nova disponible.",
-                "message-finished": "Vols reiniciar l'Heroic ara?",
-                "title": "Llançador de jocs Heroic",
+                "message-finished": "Vols reiniciar l'MurgaGamesLauncher ara?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "L'actualització s'ha completat",
                 "detailNoAutoupdate": "El format del paquet no és compatible amb les actualitzacions automàtiques. Utilitza el gestor de paquets per a actualitzar-lo."
             }
@@ -162,8 +162,8 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Segur que vols restablir el Heroic? Se suprimirà tota la configuració i la memòria cau, però no suprimirà els jocs instal·lats ni les credencials de l'Epic. Les versions portables (AppImage, WinPortable, ...) del Heroic s'hauran de reiniciar manualment després.",
-                "title": "Restableix l'Heroic"
+                "message": "Segur que vols restablir el MurgaGamesLauncher? Se suprimirà tota la configuració i la memòria cau, però no suprimirà els jocs instal·lats ni les credencials de l'Epic. Les versions portables (AppImage, WinPortable, ...) del MurgaGamesLauncher s'hauran de reiniciar manualment després.",
+                "title": "Restableix l'MurgaGamesLauncher"
             }
         },
         "runexe": {
@@ -356,7 +356,7 @@
     "Epic Games": "Epic Games",
     "error": {
         "recovery": "",
-        "version-caption": "Versió del Heroic",
+        "version-caption": "Versió del MurgaGamesLauncher",
         "context": {
             "error": "Error",
             "game": "Jocs",
@@ -540,7 +540,7 @@
             "open": "Obre l'ajuda"
         },
         "content": {
-            "settingsDefault": "Mostra tots els paràmetres de l'Heroic i els predefinits dels jocs.",
+            "settingsDefault": "Mostra tots els paràmetres de l'MurgaGamesLauncher i els predefinits dels jocs.",
             "settingsGame": "Mostra tots els paràmetres d'un joc.",
             "accessibility": "Mostra la configuració d'accessibilitat.",
             "customThemesPath": "Consulta la nostra wiki.",
@@ -580,7 +580,7 @@
             "click-to-see-changelog": "Fes-hi clic per a veure el registre de canvis",
             "newReleases": "Hi ha una actualització disponible",
             "stable": "Estable",
-            "version": "Versió del Heroic"
+            "version": "Versió del MurgaGamesLauncher"
         },
         "save-sync": {
             "searching": "S'està provant de detectar la carpeta correcta de partides desades (fes clic per a cancel·lar)"
@@ -724,7 +724,7 @@
         },
         "moved": "Ha finalitzat el desplaçament",
         "moving": "S'està movent el joc...",
-        "new-heroic-version": "Hi ha una nova versió de l'Heroic!",
+        "new-heroic-version": "Hi ha una nova versió de l'MurgaGamesLauncher!",
         "refresh": {
             "error": "No s'ha pogut aconseguir el llistat de versions, potser per les restriccions de l'API del GitHub. Prova-ho més tard."
         },
@@ -951,7 +951,7 @@
             "descriptiveNames": {
                 "game-log": "Registre de joc de {{gameTitle}}",
                 "gog": "Registre del GOG",
-                "heroic": "Registre general de l'Heroic",
+                "heroic": "Registre general de l'MurgaGamesLauncher",
                 "legendary": "Registre de l'Epic Games/Legendary",
                 "nile": "Registre d'Amazon/Nile",
                 "zoom": "Registre del Zoom",
@@ -1316,7 +1316,7 @@
             "name": "Entorn d'execució anti-trampes del BattlEye",
             "hint": ""
         },
-        "clear-cache": "Esborra la memòria cau del Heroic",
+        "clear-cache": "Esborra la memòria cau del MurgaGamesLauncher",
         "copiedToClipboard": "S'ha copiat al porta-retalls.",
         "copyToClipboard": "Copia tota la configuració al porta-retalls",
         "default_hint": "Els canvis en aquesta secció només s'apliquen als valors predefinits quan s'instal·li un joc. Si vols canviar la configuració d'un joc que ja s'hagi instal·lat, fes servir el botó de configuració de la pàgina del joc.",
@@ -1356,7 +1356,7 @@
             "importExport": ""
         },
         "open-config-file": "Obre el fitxer de configuració",
-        "reset-heroic": "Restableix l'Heroic",
+        "reset-heroic": "Restableix l'MurgaGamesLauncher",
         "saves": {
             "label": "Ubicació de les desades:",
             "warning": "La funció de desar al núvol està en versió beta. Fes una còpia de seguretat de les partides desades abans de sincronitzar-les, per si res sortís malament.",
@@ -1400,7 +1400,7 @@
         },
         "advanced": {
             "title": {
-                "resetHeroic": "Restableix l'Heroic",
+                "resetHeroic": "Restableix l'MurgaGamesLauncher",
                 "clearCache": "Buida la memòria cau",
                 "clearImagesCache": ""
             },
@@ -1747,7 +1747,7 @@
             "version": "Comprova la versió actual de l'Heroic, fes-hi clic per a veure'n el registre de canvis i accedeix a aquesta visita des del botó d'ajuda.",
             "welcome": {
                 "title": "Barra lateral de navegació",
-                "intro": "Us donem la benvinguda a l'Heroic! Aquesta barra lateral conté totes les opcions de navegació per a explorar l'aplicació."
+                "intro": "Us donem la benvinguda a l'MurgaGamesLauncher! Aquesta barra lateral conté totes les opcions de navegació per a explorar l'aplicació."
             },
             "wine": "Gestiona o baixa les versions noves del Wine/Proton/GPTK per a executar jocs de Windows en màquines Linux o macOS.",
             "stores": "Cerca i compra jocs de diferents botigues com ara Epic, GOG o Amazon.",
@@ -1755,7 +1755,7 @@
             "general": "",
             "versionTitle": "",
             "communitySectionTitle": "",
-            "welcomeTitle": "Us donem la benvinguda a l'Heroic!",
+            "welcomeTitle": "Us donem la benvinguda a l'MurgaGamesLauncher!",
             "generalTitle": "General"
         },
         "skip": "Salta",
@@ -2217,7 +2217,7 @@
             "pick-file": ""
         },
         "summaryValue": "Valor",
-        "version": "Versió del Heroic",
+        "version": "Versió del MurgaGamesLauncher",
         "wine-versions": "Versió del Wine",
         "step7": {
             "applying": "",

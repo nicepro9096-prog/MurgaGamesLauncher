@@ -140,8 +140,8 @@
                 "changelog": "Dəyişikliklər jurnalını açın",
                 "detail": "Güncəlləməni arxa planda yükləmək istəyirsiniz?",
                 "message": "Yeni Versiya mövcuddur!",
-                "message-finished": "İndi Heroic-i yenidən başlatmaq istəyirsiniz?",
-                "title": "Qəhrəmanlıq Oyunları Başlatıcısı",
+                "message-finished": "İndi MurgaGamesLauncher-i yenidən başlatmaq istəyirsiniz?",
+                "title": "MurgaGamesLauncher",
                 "title-finished": "Yeniləmə Tamamlandı",
                 "detailNoAutoupdate": ""
             }
@@ -159,7 +159,7 @@
         },
         "reset-heroic": {
             "question": {
-                "message": "Heroic'i sıfırlamaq istədiyinizə əminsiniz? Bu, bütün Parametrləri və Keşləməni siləcək, lakin Quraşdırılmış oyunları və ya Epic etimadnaməsini silməyəcək",
+                "message": "MurgaGamesLauncher'i sıfırlamaq istədiyinizə əminsiniz? Bu, bütün Parametrləri və Keşləməni siləcək, lakin Quraşdırılmış oyunları və ya Epic etimadnaməsini silməyəcək",
                 "title": "Qəhrəmanı sıfırlayın"
             }
         },
@@ -717,7 +717,7 @@
         },
         "moved": "Hərəkət tamamlandı",
         "moving": "Hərəkətli Oyun",
-        "new-heroic-version": "Yeni \"Heroic\" versiyası təqdim edildi!",
+        "new-heroic-version": "Yeni \"MurgaGamesLauncher\" versiyası təqdim edildi!",
         "refresh": {
             "error": "Github API məhdudiyyətlərinə görə ola bilsin ki, yuxarıdan buraxılışları əldə etmək mümkün olmadı! Biraz sonra yenidən cəhd edin."
         },

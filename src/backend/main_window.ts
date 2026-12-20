@@ -8,6 +8,7 @@ import {
 } from 'electron'
 import { mainPreloadPath } from './constants/paths'
 import { configStore } from './constants/key_value_stores'
+import { APP_DISPLAY_NAME } from 'common/branding'
 
 let mainWindow: BrowserWindow | null = null
 
@@ -81,6 +82,7 @@ export const createMainWindow = () => {
   // Create the browser window.
   mainWindow = new BrowserWindow({
     ...windowProps,
+    title: APP_DISPLAY_NAME,
     minHeight: 345,
     minWidth: 600,
     show: false,

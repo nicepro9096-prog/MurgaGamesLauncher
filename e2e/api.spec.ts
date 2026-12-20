@@ -5,7 +5,7 @@ import { electronTest } from './helpers'
 declare const window: { api: typeof import('../src/preload/api').default }
 
 electronTest('renders the first page', async (app, page) => {
-  await expect(page).toHaveTitle('Heroic Games Launcher')
+  await expect(page).toHaveTitle('MurgaGamesLauncher')
 })
 
 electronTest('gets heroic, legendary, and gog versions', async (app, page) => {
